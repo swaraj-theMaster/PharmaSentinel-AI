@@ -1,0 +1,7 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Validates cloud-connected backend health, Firestore/RTDB/Auth, and Besu chain status (read-only).
+$ErrorActionPreference = 'Stop'
+& "$PSScriptRoot\cloud-config-check.ps1"
+$st = Invoke-RestMethod -Uri 'http://127.0.0.1:8000/api/v1/system/status' -TimeoutSec 10
+Write-Host ($st | ConvertTo-Json -Depth 5)

@@ -1,0 +1,56 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Stage 14: build the SIGNED Android release APK (run by the project owner in their own PowerShell window).
+#   scripts\android-build-release.ps1 -ApiBaseUrl https://<public-api-host>/api/v1
+# * Asks for the keystore password with a hidden prompt; it exists only in this PowerShell process while Gradle runs,
+#   is removed afterwards and the Gradle daemons are stopped. It never appears in files, logs or command history.
+# * Uses the Android Firebase app config (private file config\android-cloud.json, separate from the web config).
+# * Output: <private>\android\release\PharmaSentinel-AI-v<version>.apk (+ .sha256). Verify: scripts\android-verify-apk.ps1
+param(
+  [Parameter(Mandatory = $true)][string]$ApiBaseUrl,
+  [string]$Private = (Join-Path $env:USERPROFILE 'PharmaSentinelPrivate')
+)
+$ErrorActionPreference = 'Stop'
+$Root = Split-Path -Parent $PSScriptRoot
+if ($ApiBaseUrl -notmatch '^https://[A-Za-z0-9.-]+(:\d+)?/api/v1$') { throw 'ApiBaseUrl must be https://<host>/api/v1 (the real public API address).' }
+$ks = Join-Path $Private 'android\pharmasentinel-release.p12'
+if (-not (Test-Path $ks)) { throw "No release keystore at $ks - run scripts\android-create-keystore.ps1 first." }
+$cfg = Get-Content (Join-Path $Private 'config\android-cloud.json') -Raw | ConvertFrom-Json
+if ($cfg.FIREBASE_PROJECT_ID -ne 'your-firebase-project-id' -or $cfg.FIREBASE_APP_ID -notmatch ':android:') { throw 'android-cloud.json is not the Android app of your-firebase-project-id' }
+$version = ((Select-String -Path (Join-Path $Root 'frontend\pubspec.yaml') -Pattern '^version:\s*([0-9.]+)\+').Matches[0].Groups[1].Value)
+
+$defs = @('--dart-define=APP_MODE=api', '--dart-define=APP_ENV=cloud', "--dart-define=API_BASE_URL=$ApiBaseUrl", '--dart-define=REFRESH_SECONDS=120')
+foreach ($k in 'FIREBASE_PROJECT_ID', 'FIREBASE_WEB_API_KEY', 'FIREBASE_DATABASE_URL', 'FIREBASE_MESSAGING_SENDER_ID', 'FIREBASE_APP_ID') {
+  $defs += "--dart-define=$k=$($cfg.$k)"
+}
+
+$sec = Read-Host -AsSecureString 'Keystore password (hidden)'
+$bstr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($sec)
+try {
+  $env:PHARMA_ANDROID_KEYSTORE = $ks
+  $env:PHARMA_ANDROID_KEY_ALIAS = 'pharmasentinel'
+  $env:PHARMA_ANDROID_KEYSTORE_PASSWORD = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($bstr)
+  Push-Location (Join-Path $Root 'frontend')
+  try {
+    $old = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
+    flutter build apk --release @defs
+    $code = $LASTEXITCODE; $ErrorActionPreference = $old
+    & (Join-Path $Root 'frontend\android\gradlew.bat') -p (Join-Path $Root 'frontend\android') --stop | Out-Null
+  } finally { Pop-Location }
+} finally {
+  [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($bstr)
+  Remove-Item Env:PHARMA_ANDROID_KEYSTORE_PASSWORD -ErrorAction SilentlyContinue
+  Remove-Item Env:PHARMA_ANDROID_KEYSTORE, Env:PHARMA_ANDROID_KEY_ALIAS -ErrorAction SilentlyContinue
+}
+if ($code) { throw "flutter build apk failed ($code)" }
+
+$apk = Join-Path $Root 'frontend\build\app\outputs\flutter-apk\app-release.apk'
+$outDir = Join-Path $Private 'android\release'
+New-Item -ItemType Directory -Force $outDir | Out-Null
+$dest = Join-Path $outDir "PharmaSentinel-AI-v$version.apk"
+Copy-Item $apk $dest -Force
+$hash = (Get-FileHash $dest -Algorithm SHA256).Hash.ToLower()
+"$hash  PharmaSentinel-AI-v$version.apk" | Set-Content -Encoding ascii (Join-Path $outDir 'SHA256SUMS.txt')
+Write-Host "[ok] Signed APK: $dest" -ForegroundColor Green
+Write-Host "     SHA-256: $hash" -ForegroundColor Green
+Write-Host '     Next: scripts\android-verify-apk.ps1' -ForegroundColor Green

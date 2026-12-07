@@ -1,0 +1,29 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Stage 13 (prepared for Phase F+G - NOT approved yet): deploy the staged web build to Firebase classic Hosting.
+#   scripts\hosting-deploy.ps1 -Project your-firebase-project-id -ConfirmProject your-firebase-project-id -IHaveApproval
+# Safeguards: only Hosting is deployed (separate config file, never rules / databases); the project id is fixed
+# and typed twice; .firebaserc (which points to the DEMO project) is never used; the staged build must exist and
+# must have passed the bundle scan; the CSP placeholder must be filled. Rollback: docs/PHASE_F_G_PLAN.md.
+param([string]$Project, [string]$ConfirmProject, [switch]$IHaveApproval)
+$ErrorActionPreference = 'Stop'
+$Root = Split-Path -Parent $PSScriptRoot
+$Fb = Join-Path $Root 'firebase'
+$Allowed = 'your-firebase-project-id'
+if (-not $IHaveApproval) { throw 'Hosting deployment needs the user''s explicit written approval (-IHaveApproval).' }
+if ($Project -ne $Allowed -or $ConfirmProject -ne $Allowed) { throw "Project must be '$Allowed', typed twice." }
+$staged = Join-Path $Fb 'firebase.hosting.staged.json'
+if (-not (Test-Path $staged)) { throw 'No staged Hosting config - run scripts\hosting-build.ps1 -ApiBaseUrl https://.../api/v1 first.' }
+if ((Get-Content $staged -Raw).Contains('__API_ORIGIN__')) { throw 'CSP placeholder not filled.' }
+$scan = Join-Path $Fb 'hosting-public\.bundle-scan.json'
+if (-not (Test-Path $scan) -or -not ((Get-Content $scan -Raw | ConvertFrom-Json).ok)) { throw 'Bundle scan missing or failed.' }
+# re-scan right before publishing (detects any change after the build)
+& (Join-Path $Root 'backend\.venv\Scripts\python.exe') (Join-Path $PSScriptRoot 'web_bundle_scan.py') (Join-Path $Fb 'hosting-public') --expect-project $Allowed | Out-Null
+if ($LASTEXITCODE) { throw 'Re-scan failed - not deploying.' }
+. "$PSScriptRoot\common.ps1"
+Push-Location $Fb
+try {
+  & $FirebaseCli deploy --only hosting --project $Allowed --config firebase.hosting.staged.json --non-interactive
+  if ($LASTEXITCODE) { throw 'firebase deploy failed' }
+} finally { Pop-Location }
+Write-Host "[ok] Deployed to https://$Allowed.web.app (record the release in docs/ACTIVE_TASK_CHECKPOINT.md)." -ForegroundColor Green

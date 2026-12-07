@@ -1,0 +1,43 @@
+{
+ "role": "driver",
+ "items": [
+  {
+   "key": "profile",
+   "label": "Driver profile and fictional licence reference",
+   "done": true,
+   "route": "/driver/truck",
+   "hint": "Saved during registration."
+  },
+  {
+   "key": "documents",
+   "label": "Fictional driving documents uploaded",
+   "done": true,
+   "route": "/driver/documents",
+   "hint": "Upload the sample driving licence (and vehicle papers if requested)."
+  },
+  {
+   "key": "truck",
+   "label": "Truck details, capacity and refrigeration",
+   "done": true,
+   "route": "/driver/truck",
+   "hint": "Edit them on My truck while no delivery is active."
+  },
+  {
+   "key": "duty",
+   "label": "On duty (available for jobs)",
+   "done": false,
+   "route": "/driver/truck",
+   "hint": "Switch yourself on duty when you are ready to accept transport requests."
+  }
+ ],
+ "done": 3,
+ "total": 4,
+ "complete": false,
+ "next": {
+  "key": "duty",
+  "label": "On duty (available for jobs)",
+  "done": false,
+  "route": "/driver/truck",
+  "hint": "Switch yourself on duty when you are ready to accept transport requests."
+ }
+}

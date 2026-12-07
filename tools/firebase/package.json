@@ -1,0 +1,8 @@
+{
+  "name": "pharmasentinel-local-firebase-tools",
+  "private": true,
+  "version": "1.0.0",
+  "devDependencies": {
+    "firebase-tools": "15.37.0"
+  }
+}

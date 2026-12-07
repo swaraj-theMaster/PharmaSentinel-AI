@@ -1,0 +1,144 @@
+{
+ "batch": {
+  "id": "BAT-01",
+  "productId": "PRD-01",
+  "manufacturerId": "ORG-M01",
+  "batchNumber": "TRM-2610-A",
+  "manufacturedAt": "2026-10-05T00:00:00Z",
+  "expiresAt": "2028-10-04T00:00:00Z",
+  "totalUnits": 1200,
+  "cartonCount": 12,
+  "status": "in_distribution",
+  "plannedWarehouseFacilityId": "FAC-W01",
+  "qrPayload": "BAT-01",
+  "ledgerStatus": "not_integrated",
+  "ledgerTxRef": null,
+  "createdAt": null,
+  "createdBy": null,
+  "productSpec": null
+ },
+ "product": {
+  "id": "PRD-01",
+  "name": "Tramadol HCl 50 mg tablets",
+  "strength": "50 mg",
+  "form": "Tablet"
+ },
+ "manufacturer": {
+  "id": "ORG-M01",
+  "name": "Sentinel Demo Pharmaceuticals",
+  "registrationRef": "DEMO-MFG-0101"
+ },
+ "batchQrPayload": "BAT-01",
+ "labels": [
+  {
+   "packageId": "PKG-001",
+   "qrId": "QR-PKG-001",
+   "qrPayload": "QR-PKG-001",
+   "sequence": 1,
+   "cartonCount": 12,
+   "units": 100,
+   "state": "in_transit"
+  },
+  {
+   "packageId": "PKG-002",
+   "qrId": "QR-PKG-002",
+   "qrPayload": "QR-PKG-002",
+   "sequence": 2,
+   "cartonCount": 12,
+   "units": 100,
+   "state": "in_transit"
+  },
+  {
+   "packageId": "PKG-003",
+   "qrId": "QR-PKG-003",
+   "qrPayload": "QR-PKG-003",
+   "sequence": 3,
+   "cartonCount": 12,
+   "units": 100,
+   "state": "in_transit"
+  },
+  {
+   "packageId": "PKG-004",
+   "qrId": "QR-PKG-004",
+   "qrPayload": "QR-PKG-004",
+   "sequence": 4,
+   "cartonCount": 12,
+   "units": 100,
+   "state": "in_transit"
+  },
+  {
+   "packageId": "PKG-005",
+   "qrId": "QR-PKG-005",
+   "qrPayload": "QR-PKG-005",
+   "sequence": 5,
+   "cartonCount": 12,
+   "units": 100,
+   "state": "reserved"
+  },
+  {
+   "packageId": "PKG-006",
+   "qrId": "QR-PKG-006",
+   "qrPayload": "QR-PKG-006",
+   "sequence": 6,
+   "cartonCount": 12,
+   "units": 100,
+   "state": "reserved"
+  },
+  {
+   "packageId": "PKG-007",
+   "qrId": "QR-PKG-007",
+   "qrPayload": "QR-PKG-007",
+   "sequence": 7,
+   "cartonCount": 12,
+   "units": 100,
+   "state": "reserved"
+  },
+  {
+   "packageId": "PKG-008",
+   "qrId": "QR-PKG-008",
+   "qrPayload": "QR-PKG-008",
+   "sequence": 8,
+   "cartonCount": 12,
+   "units": 100,
+   "state": "reserved"
+  },
+  {
+   "packageId": "PKG-009",
+   "qrId": "QR-PKG-009",
+   "qrPayload": "QR-PKG-009",
+   "sequence": 9,
+   "cartonCount": 12,
+   "units": 100,
+   "state": "reserved"
+  },
+  {
+   "packageId": "PKG-010",
+   "qrId": "QR-PKG-010",
+   "qrPayload": "QR-PKG-010",
+   "sequence": 10,
+   "cartonCount": 12,
+   "units": 100,
+   "state": "reserved"
+  },
+  {
+   "packageId": "PKG-011",
+   "qrId": "QR-PKG-011",
+   "qrPayload": "QR-PKG-011",
+   "sequence": 11,
+   "cartonCount": 12,
+   "units": 100,
+   "state": "reserved"
+  },
+  {
+   "packageId": "PKG-012",
+   "qrId": "QR-PKG-012",
+   "qrPayload": "QR-PKG-012",
+   "sequence": 12,
+   "cartonCount": 12,
+   "units": 100,
+   "state": "reserved"
+  }
+ ],
+ "watermark": "ACADEMIC DEMO – NOT A REAL PRODUCT LABEL",
+ "note": "Traceability reference only. A QR code does not prove that a product is genuine."
+}

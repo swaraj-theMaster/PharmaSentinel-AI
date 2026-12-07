@@ -1,0 +1,47 @@
+[
+ {
+  "facilityId": "FAC-W01",
+  "batch": {
+   "id": "BAT-01",
+   "productId": "PRD-01",
+   "manufacturerId": "ORG-M01",
+   "batchNumber": "TRM-2610-A",
+   "manufacturedAt": "2026-10-05T00:00:00Z",
+   "expiresAt": "2028-10-04T00:00:00Z",
+   "totalUnits": 1200,
+   "cartonCount": 12,
+   "status": "in_distribution",
+   "plannedWarehouseFacilityId": "FAC-W01",
+   "qrPayload": "BAT-01",
+   "ledgerStatus": "not_integrated",
+   "ledgerTxRef": null,
+   "createdAt": null,
+   "createdBy": null,
+   "productSpec": null
+  },
+  "product": {
+   "id": "PRD-01",
+   "manufacturerId": "ORG-M01",
+   "name": "Tramadol HCl 50 mg tablets",
+   "category": "Opioid analgesic (high-risk)",
+   "strength": "50 mg",
+   "form": "Tablet",
+   "shelfLifeDays": 730,
+   "prescriptionRequired": true,
+   "storageProfileId": "SP-AMB",
+   "status": null,
+   "productCode": null,
+   "unitsPerCarton": null,
+   "specVersion": null
+  },
+  "availableUnits": 600,
+  "reservedUnits": 200,
+  "heldUnits": 0,
+  "expiredUnits": 0,
+  "cartons": 8,
+  "openedCartons": 0,
+  "heldCartons": 0,
+  "dispensedUnits": 0,
+  "originalUnits": 800
+ }
+]

@@ -1,0 +1,220 @@
+[
+ {
+  "id": "EVT-15",
+  "actorLabel": "Imran Shaikh (demo driver)",
+  "action": "Scanned 4 cartons and started journey JRN-01",
+  "entityType": "journey",
+  "entityId": "JRN-01",
+  "occurredAt": "2026-11-28T02:55:00Z",
+  "organizationIds": [
+   "ORG-W01",
+   "ORG-D01",
+   "ORG-M01"
+  ],
+  "driverIds": [
+   "DRV-01"
+  ]
+ },
+ {
+  "id": "EVT-16",
+  "actorLabel": "Coromandel Demo Distributors",
+  "action": "Requested 300 units of Tramadol 50 mg (ORD-05)",
+  "entityType": "order",
+  "entityId": "ORD-05",
+  "occurredAt": "2026-11-27T22:30:00Z",
+  "organizationIds": [
+   "ORG-D02",
+   "ORG-W01"
+  ],
+  "driverIds": []
+ },
+ {
+  "id": "EVT-14",
+  "actorLabel": "Demo Community Pharmacy",
+  "action": "Requested 200 units of Tramadol 50 mg (ORD-03)",
+  "entityType": "order",
+  "entityId": "ORD-03",
+  "occurredAt": "2026-11-27T08:30:00Z",
+  "organizationIds": [
+   "ORG-P01",
+   "ORG-D01"
+  ],
+  "driverIds": []
+ },
+ {
+  "id": "EVT-13",
+  "actorLabel": "Sentinel Demo Pharmaceuticals",
+  "action": "Dispatched batch BAT-02 (6 cartons) to Bhiwandi Storage Hub",
+  "entityType": "shipment",
+  "entityId": "SHP-02",
+  "occurredAt": "2026-11-27T06:30:00Z",
+  "organizationIds": [
+   "ORG-M01",
+   "ORG-W01"
+  ],
+  "driverIds": []
+ },
+ {
+  "id": "EVT-12",
+  "actorLabel": "Imran Shaikh (demo driver)",
+  "action": "Accepted 4 cartons of TRQ-01 with truck TRK-01",
+  "entityType": "allocation",
+  "entityId": "ALC-01",
+  "occurredAt": "2026-11-26T10:30:00Z",
+  "organizationIds": [
+   "ORG-W01",
+   "ORG-D01"
+  ],
+  "driverIds": [
+   "DRV-01"
+  ]
+ },
+ {
+  "id": "EVT-11",
+  "actorLabel": "Western Demo Storage Hub",
+  "action": "Broadcast transport request TRQ-01 for 6 cartons",
+  "entityType": "transport_request",
+  "entityId": "TRQ-01",
+  "occurredAt": "2026-11-26T09:30:00Z",
+  "organizationIds": [
+   "ORG-W01",
+   "ORG-D01"
+  ],
+  "driverIds": [
+   "DRV-01"
+  ]
+ },
+ {
+  "id": "EVT-10",
+  "actorLabel": "Western Demo Storage Hub",
+  "action": "Accepted ORD-01 and reserved 6 cartons (FEFO)",
+  "entityType": "order",
+  "entityId": "ORD-01",
+  "occurredAt": "2026-11-26T08:30:00Z",
+  "organizationIds": [
+   "ORG-D01",
+   "ORG-W01"
+  ],
+  "driverIds": []
+ },
+ {
+  "id": "EVT-06",
+  "actorLabel": "Demo Community Pharmacy",
+  "action": "Recorded 6 units dispensed (simulated identity check)",
+  "entityType": "dispensing",
+  "entityId": "DSP-04",
+  "occurredAt": "2026-11-26T04:30:00Z",
+  "organizationIds": [
+   "ORG-P01"
+  ],
+  "driverIds": []
+ },
+ {
+  "id": "EVT-09",
+  "actorLabel": "Deccan Demo Distributors",
+  "action": "Requested 600 units of Tramadol 50 mg (ORD-01)",
+  "entityType": "order",
+  "entityId": "ORD-01",
+  "occurredAt": "2026-11-26T04:30:00Z",
+  "organizationIds": [
+   "ORG-D01",
+   "ORG-W01"
+  ],
+  "driverIds": []
+ },
+ {
+  "id": "EVT-08",
+  "actorLabel": "Sentinel Demo Pharmaceuticals",
+  "action": "Created batch BAT-03 (5 cartons, alprazolam)",
+  "entityType": "batch",
+  "entityId": "BAT-03",
+  "occurredAt": "2026-11-22T04:30:00Z",
+  "organizationIds": [
+   "ORG-M01"
+  ],
+  "driverIds": []
+ },
+ {
+  "id": "EVT-07",
+  "actorLabel": "Sentinel Demo Pharmaceuticals",
+  "action": "Created batch BAT-02 (6 cartons, insulin glargine)",
+  "entityType": "batch",
+  "entityId": "BAT-02",
+  "occurredAt": "2026-11-20T04:30:00Z",
+  "organizationIds": [
+   "ORG-M01"
+  ],
+  "driverIds": []
+ },
+ {
+  "id": "EVT-05",
+  "actorLabel": "Demo Community Pharmacy",
+  "action": "Confirmed receipt of SHP-06 (1 carton of BAT-04)",
+  "entityType": "shipment",
+  "entityId": "SHP-06",
+  "occurredAt": "2026-11-10T04:30:00Z",
+  "organizationIds": [
+   "ORG-D01",
+   "ORG-P01",
+   "ORG-M01"
+  ],
+  "driverIds": [
+   "DRV-01"
+  ]
+ },
+ {
+  "id": "EVT-04",
+  "actorLabel": "Western Demo Storage Hub",
+  "action": "Confirmed receipt of BAT-01 (12 cartons)",
+  "entityType": "shipment",
+  "entityId": "SHP-03",
+  "occurredAt": "2026-10-08T06:00:00Z",
+  "organizationIds": [
+   "ORG-M01",
+   "ORG-W01"
+  ],
+  "driverIds": []
+ },
+ {
+  "id": "EVT-03",
+  "actorLabel": "Deccan Demo Distributors",
+  "action": "Confirmed receipt of SHP-05 (4 cartons of BAT-04)",
+  "entityType": "shipment",
+  "entityId": "SHP-05",
+  "occurredAt": "2026-01-10T09:00:00Z",
+  "organizationIds": [
+   "ORG-W01",
+   "ORG-D01",
+   "ORG-M01"
+  ],
+  "driverIds": [
+   "DRV-01"
+  ]
+ },
+ {
+  "id": "EVT-02",
+  "actorLabel": "Western Demo Storage Hub",
+  "action": "Confirmed receipt of BAT-04 (4 cartons)",
+  "entityType": "shipment",
+  "entityId": "SHP-04",
+  "occurredAt": "2025-12-15T07:00:00Z",
+  "organizationIds": [
+   "ORG-M01",
+   "ORG-W01"
+  ],
+  "driverIds": []
+ },
+ {
+  "id": "EVT-01",
+  "actorLabel": "Sentinel Demo Pharmaceuticals",
+  "action": "Dispatched batch BAT-04 (4 cartons) to Bhiwandi Storage Hub",
+  "entityType": "shipment",
+  "entityId": "SHP-04",
+  "occurredAt": "2025-12-14T00:00:00Z",
+  "organizationIds": [
+   "ORG-M01",
+   "ORG-W01"
+  ],
+  "driverIds": []
+ }
+]

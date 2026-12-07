@@ -1,0 +1,24 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Stage 13 Phase D: EMERGENCY - remove public exposure immediately (safe to run any time, also when nothing runs).
+#   1. Tailscale Funnel off (if Tailscale is installed)   2. stop the gateway on 8088
+# The API, Firestore data and the blockchain are NOT touched (use scripts\stop-public.ps1 for a full stop).
+param([switch]$KeepApi)
+$ErrorActionPreference = 'Continue'
+$ts = (Get-Command tailscale -ErrorAction SilentlyContinue).Source
+if (-not $ts -and (Test-Path 'C:\Program Files\Tailscale\tailscale.exe')) { $ts = 'C:\Program Files\Tailscale\tailscale.exe' }
+if ($ts) {
+  & $ts funnel reset 2>$null
+  & $ts serve reset 2>$null
+  Write-Host '[ok] Tailscale Funnel/Serve configuration reset (public URL closed).' -ForegroundColor Green
+} else {
+  Write-Host '[info] Tailscale is not installed - no tunnel can be open.' -ForegroundColor Cyan
+}
+foreach ($c in @(Get-NetTCPConnection -State Listen -LocalPort 8088 -ErrorAction SilentlyContinue)) {
+  Stop-Process -Id $c.OwningProcess -ErrorAction SilentlyContinue
+}
+Start-Sleep 1
+if (Get-NetTCPConnection -State Listen -LocalPort 8088 -ErrorAction SilentlyContinue) {
+  Write-Host '[warn] gateway still listening on 8088' -ForegroundColor Yellow; exit 1
+}
+Write-Host '[ok] Gateway stopped - no public traffic can reach the API.' -ForegroundColor Green

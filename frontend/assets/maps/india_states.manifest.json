@@ -1,0 +1,30 @@
+{
+ "asset": "assets/maps/india_states.geojson",
+ "assetSha256": "3a357f60dd3a06a0d10d9dcec5d0746b8d32b68f72ff27762448401ca578e812",
+ "assetBytes": 365173,
+ "version": "india-states-2021-psc1-s2",
+ "regions": 36,
+ "codeScheme": "psc-1",
+ "source": {
+  "name": "DataMeet Community Maps \u2013 India State Boundaries (States/Admin2)",
+  "repository": "https://github.com/datameet/maps",
+  "path": "States/Admin2.*",
+  "commit": "b3fbbde595310b397a55d718e0958ce249a4fa1f",
+  "files": {
+   "Admin2.shp": "b61ebc11a7487ce1c340d55fc9d0c1a2b63af1f73191fef691c11693c726130d",
+   "Admin2.shx": "dc428a44ed20384b02c3c5971f2b200b15d429923b6cc770cae940d0af21016a",
+   "Admin2.dbf": "4ec2f9b83263c85781bc9abf0d281d441b5e02377be124bda6b5d87bd9dc4ccd",
+   "Admin2.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+  },
+  "lineage": "Community derivative of Survey of India boundaries; states/UTs updated to the Jan 2020 status (PR #50); J&K and Ladakh updated 'as per latest SOI Map' (PR #70, Aug 2021); Ladakh features merged (PR #73, Oct 2021)."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "basis": "DataMeet maps README: 'Unless explicitly stated, all datasets in this repository is shared under CC BY 4.0' (repository code: MIT).",
+  "attribution": "India state boundaries by DataMeet India community (CC BY 4.0), derived from Survey of India boundaries; simplified for PharmaSentinel AI."
+ },
+ "changes": "Topology-aware simplification with mapshaper 0.6 (-simplify 2% keep-shapes planar -clean), coordinates rounded to 0.001\u00b0, canonical state codes added, original names kept as sourceName.",
+ "disclaimer": "Simplified display map for an academic prototype. Not an official Survey of India map; boundaries are shown at small scale and are not authoritative.",
+ "builtAt": "2026-12-01T14:27:38+00:00"
+}

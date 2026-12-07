@@ -1,0 +1,309 @@
+{
+ "driver": {
+  "id": "DRV-03",
+  "userId": "USR-DRV03",
+  "displayName": "Meena Iyer (demo)",
+  "demoLicenseRef": "DEMO-DL-0003",
+  "verificationStatus": "submitted",
+  "available": true,
+  "truckId": "TRK-03"
+ },
+ "truck": {
+  "id": "TRK-03",
+  "driverId": "DRV-03",
+  "registrationNo": "MH-04-DEMO-0003",
+  "vehicleType": "Refrigerated van",
+  "capacityCartons": 4,
+  "available": false,
+  "activeShipmentId": "SHP-08",
+  "refrigerated": true
+ },
+ "openRequests": [],
+ "active": {
+  "shipment": {
+   "id": "SHP-08",
+   "leg": "warehouse_to_distributor",
+   "sourceFacilityId": "FAC-W01",
+   "destinationFacilityId": "FAC-D01",
+   "status": "assigned",
+   "packageIds": [
+    "PKG-007",
+    "PKG-008",
+    "PKG-009",
+    "PKG-010"
+   ],
+   "receivedPackageIds": [],
+   "orderId": "ORD-06",
+   "allocationId": "ALC-04",
+   "driverId": "DRV-03",
+   "truckId": "TRK-03",
+   "dispatchedAt": null,
+   "expectedAt": null,
+   "receivedAt": null,
+   "createdBy": "USR-DRV03",
+   "pickupStartedAt": null,
+   "pickedUpAt": null,
+   "journeyId": null,
+   "arrivedAt": null,
+   "receivedBy": null,
+   "writtenOffPackageIds": null,
+   "lossCaseId": null
+  },
+  "source": {
+   "id": "FAC-W01",
+   "organizationId": "ORG-W01",
+   "name": "Bhiwandi Storage Hub",
+   "stateCode": "MH",
+   "city": "Bhiwandi",
+   "capacityCartons": 2000
+  },
+  "destination": {
+   "id": "FAC-D01",
+   "organizationId": "ORG-D01",
+   "name": "Bengaluru Depot",
+   "stateCode": "KA",
+   "city": "Bengaluru",
+   "capacityCartons": 800
+  },
+  "batchIds": [
+   "BAT-01"
+  ],
+  "driver": {
+   "id": "DRV-03",
+   "userId": "USR-DRV03",
+   "displayName": "Meena Iyer (demo)",
+   "demoLicenseRef": "DEMO-DL-0003",
+   "verificationStatus": "submitted",
+   "available": true,
+   "truckId": "TRK-03"
+  },
+  "truck": {
+   "id": "TRK-03",
+   "driverId": "DRV-03",
+   "registrationNo": "MH-04-DEMO-0003",
+   "vehicleType": "Refrigerated van",
+   "capacityCartons": 4,
+   "available": false,
+   "activeShipmentId": "SHP-08",
+   "refrigerated": true
+  },
+  "journey": null
+ },
+ "history": [],
+ "eligibility": {
+  "policyId": "demo_policy_v1",
+  "eligible": false,
+  "checks": [
+   {
+    "id": "account_active",
+    "label": "Driver account is active",
+    "passed": true,
+    "detail": "Active"
+   },
+   {
+    "id": "licence_on_file",
+    "label": "Driving licence on file",
+    "passed": true,
+    "detail": "DEMO-DL-0003 · Submitted. Not verified – accepted by the demo policy."
+   },
+   {
+    "id": "truck_free",
+    "label": "Truck has no active job",
+    "passed": false,
+    "detail": "Truck MH-04-DEMO-0003 already has an active job (SHP-08). One active job per driver and truck."
+   },
+   {
+    "id": "on_duty",
+    "label": "Available for work",
+    "passed": true,
+    "detail": "You are marked as available."
+   }
+  ]
+ },
+ "manifest": [
+  {
+   "package": {
+    "id": "PKG-007",
+    "batchId": "BAT-01",
+    "qrId": "QR-PKG-007",
+    "initialUnits": 100,
+    "remainingUnits": 100,
+    "ownerOrgId": "ORG-W01",
+    "custodianType": "facility",
+    "custodianId": "FAC-W01",
+    "state": "reserved",
+    "dispensedUnits": null,
+    "openedAt": null,
+    "exhaustedAt": null,
+    "holdKind": null,
+    "holdReason": null,
+    "heldAt": null,
+    "holdShipmentId": null,
+    "holdAlertIds": [],
+    "holdDecision": null,
+    "holdReleasedAt": null,
+    "holdCaseId": null,
+    "qualityReviewFlag": null,
+    "writtenOffUnits": null,
+    "writtenOffAt": null,
+    "lossDisposition": null
+   },
+   "batch": {
+    "id": "BAT-01",
+    "productId": "PRD-01",
+    "manufacturerId": "ORG-M01",
+    "batchNumber": "TRM-2610-A",
+    "manufacturedAt": "2026-10-05T00:00:00Z",
+    "expiresAt": "2028-10-04T00:00:00Z",
+    "totalUnits": 1200,
+    "cartonCount": 12,
+    "status": "in_distribution",
+    "plannedWarehouseFacilityId": "FAC-W01",
+    "qrPayload": "BAT-01",
+    "ledgerStatus": "not_integrated",
+    "ledgerTxRef": null,
+    "createdAt": null,
+    "createdBy": null,
+    "productSpec": null
+   }
+  },
+  {
+   "package": {
+    "id": "PKG-008",
+    "batchId": "BAT-01",
+    "qrId": "QR-PKG-008",
+    "initialUnits": 100,
+    "remainingUnits": 100,
+    "ownerOrgId": "ORG-W01",
+    "custodianType": "facility",
+    "custodianId": "FAC-W01",
+    "state": "reserved",
+    "dispensedUnits": null,
+    "openedAt": null,
+    "exhaustedAt": null,
+    "holdKind": null,
+    "holdReason": null,
+    "heldAt": null,
+    "holdShipmentId": null,
+    "holdAlertIds": [],
+    "holdDecision": null,
+    "holdReleasedAt": null,
+    "holdCaseId": null,
+    "qualityReviewFlag": null,
+    "writtenOffUnits": null,
+    "writtenOffAt": null,
+    "lossDisposition": null
+   },
+   "batch": {
+    "id": "BAT-01",
+    "productId": "PRD-01",
+    "manufacturerId": "ORG-M01",
+    "batchNumber": "TRM-2610-A",
+    "manufacturedAt": "2026-10-05T00:00:00Z",
+    "expiresAt": "2028-10-04T00:00:00Z",
+    "totalUnits": 1200,
+    "cartonCount": 12,
+    "status": "in_distribution",
+    "plannedWarehouseFacilityId": "FAC-W01",
+    "qrPayload": "BAT-01",
+    "ledgerStatus": "not_integrated",
+    "ledgerTxRef": null,
+    "createdAt": null,
+    "createdBy": null,
+    "productSpec": null
+   }
+  },
+  {
+   "package": {
+    "id": "PKG-009",
+    "batchId": "BAT-01",
+    "qrId": "QR-PKG-009",
+    "initialUnits": 100,
+    "remainingUnits": 100,
+    "ownerOrgId": "ORG-W01",
+    "custodianType": "facility",
+    "custodianId": "FAC-W01",
+    "state": "reserved",
+    "dispensedUnits": null,
+    "openedAt": null,
+    "exhaustedAt": null,
+    "holdKind": null,
+    "holdReason": null,
+    "heldAt": null,
+    "holdShipmentId": null,
+    "holdAlertIds": [],
+    "holdDecision": null,
+    "holdReleasedAt": null,
+    "holdCaseId": null,
+    "qualityReviewFlag": null,
+    "writtenOffUnits": null,
+    "writtenOffAt": null,
+    "lossDisposition": null
+   },
+   "batch": {
+    "id": "BAT-01",
+    "productId": "PRD-01",
+    "manufacturerId": "ORG-M01",
+    "batchNumber": "TRM-2610-A",
+    "manufacturedAt": "2026-10-05T00:00:00Z",
+    "expiresAt": "2028-10-04T00:00:00Z",
+    "totalUnits": 1200,
+    "cartonCount": 12,
+    "status": "in_distribution",
+    "plannedWarehouseFacilityId": "FAC-W01",
+    "qrPayload": "BAT-01",
+    "ledgerStatus": "not_integrated",
+    "ledgerTxRef": null,
+    "createdAt": null,
+    "createdBy": null,
+    "productSpec": null
+   }
+  },
+  {
+   "package": {
+    "id": "PKG-010",
+    "batchId": "BAT-01",
+    "qrId": "QR-PKG-010",
+    "initialUnits": 100,
+    "remainingUnits": 100,
+    "ownerOrgId": "ORG-W01",
+    "custodianType": "facility",
+    "custodianId": "FAC-W01",
+    "state": "reserved",
+    "dispensedUnits": null,
+    "openedAt": null,
+    "exhaustedAt": null,
+    "holdKind": null,
+    "holdReason": null,
+    "heldAt": null,
+    "holdShipmentId": null,
+    "holdAlertIds": [],
+    "holdDecision": null,
+    "holdReleasedAt": null,
+    "holdCaseId": null,
+    "qualityReviewFlag": null,
+    "writtenOffUnits": null,
+    "writtenOffAt": null,
+    "lossDisposition": null
+   },
+   "batch": {
+    "id": "BAT-01",
+    "productId": "PRD-01",
+    "manufacturerId": "ORG-M01",
+    "batchNumber": "TRM-2610-A",
+    "manufacturedAt": "2026-10-05T00:00:00Z",
+    "expiresAt": "2028-10-04T00:00:00Z",
+    "totalUnits": 1200,
+    "cartonCount": 12,
+    "status": "in_distribution",
+    "plannedWarehouseFacilityId": "FAC-W01",
+    "qrPayload": "BAT-01",
+    "ledgerStatus": "not_integrated",
+    "ledgerTxRef": null,
+    "createdAt": null,
+    "createdBy": null,
+    "productSpec": null
+   }
+  }
+ ]
+}

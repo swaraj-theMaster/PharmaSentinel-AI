@@ -1,0 +1,30 @@
+{
+ "order": {
+  "id": "ORD-05",
+  "buyerOrgId": "ORG-D02",
+  "sellerOrgId": "ORG-W01",
+  "destinationFacilityId": "FAC-D02",
+  "status": "rejected",
+  "requestedAt": "2026-11-27T22:30:00Z",
+  "acceptedAt": null,
+  "requestedBy": "ORG-D02 buyer (no demo login)",
+  "decidedBy": "USR-W01",
+  "decisionNote": "Fixture rejection",
+  "reservationId": null,
+  "items": [
+   {
+    "productId": "PRD-01",
+    "requestedUnits": 300,
+    "approvedUnits": 0,
+    "receivedUnits": 0,
+    "writtenOffUnits": null
+   }
+  ],
+  "completedAt": null,
+  "lossUnits": null
+ },
+ "reservationId": null,
+ "transportRequestId": null,
+ "reservation": null,
+ "transportRequest": null
+}

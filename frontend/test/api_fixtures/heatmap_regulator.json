@@ -1,0 +1,32 @@
+[
+ {
+  "stateCode": "KA",
+  "stateName": "Karnataka",
+  "alertCount": 4,
+  "organizationCount": 2
+ },
+ {
+  "stateCode": "MH",
+  "stateName": "Maharashtra",
+  "alertCount": 3,
+  "organizationCount": 2
+ },
+ {
+  "stateCode": "GJ",
+  "stateName": "Gujarat",
+  "alertCount": 1,
+  "organizationCount": 1
+ },
+ {
+  "stateCode": "TN",
+  "stateName": "Tamil Nadu",
+  "alertCount": 1,
+  "organizationCount": 1
+ },
+ {
+  "stateCode": "DL",
+  "stateName": "Delhi",
+  "alertCount": 1,
+  "organizationCount": 1
+ }
+]

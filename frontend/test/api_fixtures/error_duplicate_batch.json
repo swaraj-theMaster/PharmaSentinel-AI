@@ -1,0 +1,8 @@
+{
+ "code": "duplicate_batch_number",
+ "message": "You already have a batch with number TRM-2611-D (BAT-05). Use a new number.",
+ "fieldErrors": {
+  "batchNumber": "You already have a batch with number TRM-2611-D (BAT-05). Use a new number."
+ },
+ "correlationId": "req-a2321dd38db9"
+}

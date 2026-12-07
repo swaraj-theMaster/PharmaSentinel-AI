@@ -1,0 +1,308 @@
+{
+ "organizations": [
+  {
+   "id": "ORG-M01",
+   "name": "Sentinel Demo Pharmaceuticals",
+   "type": "manufacturer",
+   "registrationRef": "DEMO-MFG-0101",
+   "stateCode": "MH",
+   "city": "Pune",
+   "status": "active"
+  },
+  {
+   "id": "ORG-W01",
+   "name": "Western Demo Storage Hub",
+   "type": "warehouse",
+   "registrationRef": "DEMO-WH-0201",
+   "stateCode": "MH",
+   "city": "Bhiwandi",
+   "status": "active"
+  },
+  {
+   "id": "ORG-D01",
+   "name": "Deccan Demo Distributors",
+   "type": "distributor",
+   "registrationRef": "DEMO-WS-0301",
+   "stateCode": "KA",
+   "city": "Bengaluru",
+   "status": "active"
+  },
+  {
+   "id": "ORG-P01",
+   "name": "Demo Community Pharmacy",
+   "type": "pharmacy",
+   "registrationRef": "DEMO-RT-0401",
+   "stateCode": "KA",
+   "city": "Mysuru",
+   "status": "active"
+  },
+  {
+   "id": "ORG-M02",
+   "name": "Gujarat Demo Formulations",
+   "type": "manufacturer",
+   "registrationRef": "DEMO-MFG-0102",
+   "stateCode": "GJ",
+   "city": "Ahmedabad",
+   "status": "active"
+  },
+  {
+   "id": "ORG-D02",
+   "name": "Coromandel Demo Distributors",
+   "type": "distributor",
+   "registrationRef": "DEMO-WS-0302",
+   "stateCode": "TN",
+   "city": "Chennai",
+   "status": "active"
+  },
+  {
+   "id": "ORG-P02",
+   "name": "Capital Demo Pharmacy",
+   "type": "pharmacy",
+   "registrationRef": "DEMO-RT-0402",
+   "stateCode": "DL",
+   "city": "New Delhi",
+   "status": "pending"
+  }
+ ],
+ "facilities": [
+  {
+   "id": "FAC-M01",
+   "organizationId": "ORG-M01",
+   "name": "Pune Plant 1",
+   "stateCode": "MH",
+   "city": "Pune",
+   "capacityCartons": 500
+  },
+  {
+   "id": "FAC-W01",
+   "organizationId": "ORG-W01",
+   "name": "Bhiwandi Storage Hub",
+   "stateCode": "MH",
+   "city": "Bhiwandi",
+   "capacityCartons": 2000
+  },
+  {
+   "id": "FAC-D01",
+   "organizationId": "ORG-D01",
+   "name": "Bengaluru Depot",
+   "stateCode": "KA",
+   "city": "Bengaluru",
+   "capacityCartons": 800
+  },
+  {
+   "id": "FAC-P01",
+   "organizationId": "ORG-P01",
+   "name": "Mysuru Store",
+   "stateCode": "KA",
+   "city": "Mysuru",
+   "capacityCartons": 60
+  },
+  {
+   "id": "FAC-M02",
+   "organizationId": "ORG-M02",
+   "name": "Ahmedabad Plant",
+   "stateCode": "GJ",
+   "city": "Ahmedabad",
+   "capacityCartons": 400
+  },
+  {
+   "id": "FAC-D02",
+   "organizationId": "ORG-D02",
+   "name": "Chennai Depot",
+   "stateCode": "TN",
+   "city": "Chennai",
+   "capacityCartons": 600
+  },
+  {
+   "id": "FAC-P02",
+   "organizationId": "ORG-P02",
+   "name": "Connaught Place Store",
+   "stateCode": "DL",
+   "city": "New Delhi",
+   "capacityCartons": 40
+  }
+ ],
+ "products": [
+  {
+   "id": "PRD-01",
+   "manufacturerId": "ORG-M01",
+   "name": "Tramadol HCl 50 mg tablets",
+   "category": "Opioid analgesic (high-risk)",
+   "strength": "50 mg",
+   "form": "Tablet",
+   "shelfLifeDays": 730,
+   "prescriptionRequired": true,
+   "storageProfileId": "SP-AMB",
+   "status": null,
+   "productCode": null,
+   "unitsPerCarton": null,
+   "specVersion": null
+  },
+  {
+   "id": "PRD-02",
+   "manufacturerId": "ORG-M01",
+   "name": "Insulin glargine 100 IU/mL",
+   "category": "Antidiabetic biologic (cold chain)",
+   "strength": "100 IU/mL",
+   "form": "Injection vial",
+   "shelfLifeDays": 540,
+   "prescriptionRequired": true,
+   "storageProfileId": "SP-COLD",
+   "status": null,
+   "productCode": null,
+   "unitsPerCarton": null,
+   "specVersion": null
+  },
+  {
+   "id": "PRD-03",
+   "manufacturerId": "ORG-M01",
+   "name": "Alprazolam 0.5 mg tablets",
+   "category": "Anxiolytic (high-risk)",
+   "strength": "0.5 mg",
+   "form": "Tablet",
+   "shelfLifeDays": 730,
+   "prescriptionRequired": true,
+   "storageProfileId": "SP-AMB",
+   "status": null,
+   "productCode": null,
+   "unitsPerCarton": null,
+   "specVersion": null
+  }
+ ],
+ "storageProfiles": [
+  {
+   "id": "SP-AMB",
+   "label": "Ambient 15–25 °C, 30–60 % RH (illustrative)",
+   "minTempC": 15.0,
+   "maxTempC": 25.0,
+   "minHumidityPct": 30.0,
+   "maxHumidityPct": 60.0
+  },
+  {
+   "id": "SP-COLD",
+   "label": "Cold chain 2–8 °C, 30–65 % RH (illustrative)",
+   "minTempC": 2.0,
+   "maxTempC": 8.0,
+   "minHumidityPct": 30.0,
+   "maxHumidityPct": 65.0
+  }
+ ],
+ "drivers": [
+  {
+   "id": "DRV-01",
+   "userId": "USR-DRV01",
+   "displayName": "Imran Shaikh (demo)",
+   "demoLicenseRef": "DEMO-DL-0001",
+   "verificationStatus": "submitted",
+   "available": false,
+   "truckId": "TRK-01"
+  },
+  {
+   "id": "DRV-02",
+   "userId": "USR-DRV02",
+   "displayName": "Sunil Patil (demo)",
+   "demoLicenseRef": "DEMO-DL-0002",
+   "verificationStatus": "submitted",
+   "available": true,
+   "truckId": "TRK-02"
+  },
+  {
+   "id": "DRV-03",
+   "userId": "USR-DRV03",
+   "displayName": "Meena Iyer (demo)",
+   "demoLicenseRef": "DEMO-DL-0003",
+   "verificationStatus": "submitted",
+   "available": true,
+   "truckId": "TRK-03"
+  },
+  {
+   "id": "DRV-04",
+   "userId": "USR-DRV04",
+   "displayName": "Arjun Singh (demo)",
+   "demoLicenseRef": "DEMO-DL-0004",
+   "verificationStatus": "under_review",
+   "available": true,
+   "truckId": "TRK-04"
+  },
+  {
+   "id": "DRV-05",
+   "userId": "USR-DRV05",
+   "displayName": "Farah Khan (demo)",
+   "demoLicenseRef": "DEMO-DL-0005",
+   "verificationStatus": "submitted",
+   "available": true,
+   "truckId": "TRK-05"
+  },
+  {
+   "id": "DRV-06",
+   "userId": "USR-DRV06",
+   "displayName": "Vikram Rao (demo)",
+   "demoLicenseRef": "DEMO-DL-0006",
+   "verificationStatus": "submitted",
+   "available": false,
+   "truckId": "TRK-06"
+  }
+ ],
+ "trucks": [
+  {
+   "id": "TRK-01",
+   "driverId": "DRV-01",
+   "registrationNo": "MH-12-DEMO-0001",
+   "vehicleType": "Insulated box truck",
+   "capacityCartons": 4,
+   "available": false,
+   "activeShipmentId": "SHP-01",
+   "refrigerated": true
+  },
+  {
+   "id": "TRK-02",
+   "driverId": "DRV-02",
+   "registrationNo": "KA-01-DEMO-0002",
+   "vehicleType": "Box truck",
+   "capacityCartons": 6,
+   "available": true,
+   "activeShipmentId": null,
+   "refrigerated": false
+  },
+  {
+   "id": "TRK-03",
+   "driverId": "DRV-03",
+   "registrationNo": "MH-04-DEMO-0003",
+   "vehicleType": "Refrigerated van",
+   "capacityCartons": 4,
+   "available": true,
+   "activeShipmentId": null,
+   "refrigerated": true
+  },
+  {
+   "id": "TRK-04",
+   "driverId": "DRV-04",
+   "registrationNo": "MH-14-DEMO-0004",
+   "vehicleType": "Small delivery van",
+   "capacityCartons": 2,
+   "available": true,
+   "activeShipmentId": null,
+   "refrigerated": false
+  },
+  {
+   "id": "TRK-05",
+   "driverId": "DRV-05",
+   "registrationNo": "GJ-01-DEMO-0005",
+   "vehicleType": "Large refrigerated truck",
+   "capacityCartons": 20,
+   "available": true,
+   "activeShipmentId": null,
+   "refrigerated": true
+  },
+  {
+   "id": "TRK-06",
+   "driverId": "DRV-06",
+   "registrationNo": "KA-05-DEMO-0006",
+   "vehicleType": "Box truck",
+   "capacityCartons": 10,
+   "available": true,
+   "activeShipmentId": null,
+   "refrigerated": false
+  }
+ ]
+}

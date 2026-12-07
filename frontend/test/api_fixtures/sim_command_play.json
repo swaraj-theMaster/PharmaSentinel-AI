@@ -1,0 +1,44 @@
+{
+ "description": "Started at 40 km/h",
+ "eventId": "JEV-0002",
+ "sequence": 2,
+ "live": {
+  "journeyId": "JRN-04",
+  "shipmentId": "SHP-08",
+  "driverId": "DRV-03",
+  "truckId": "TRK-03",
+  "routeId": "RTE-JRN-04",
+  "status": "moving",
+  "sequence": 2,
+  "x": -1.3,
+  "y": 1.6,
+  "headingDeg": 0.0,
+  "segmentFrom": "F-W01",
+  "segmentTo": "J-B1",
+  "segmentPosKm": 0.0,
+  "distanceKm": 0.0,
+  "plannedDistanceKm": 12.2,
+  "progressPct": 0.0,
+  "speedKph": 40.0,
+  "targetSpeedKph": 40,
+  "clockMultiplier": 1,
+  "simElapsedSec": 0.0,
+  "offRoute": false,
+  "pendingTurn": null,
+  "junctionOptions": {
+   "left": "J-C1",
+   "right": "J-A1",
+   "straight": "J-B2"
+  },
+  "nextJunction": "J-B1",
+  "travelledNodes": [
+   "F-W01"
+  ],
+  "trackingActive": true,
+  "updatedAt": "2026-11-28T04:30:00+00:00",
+  "simulated": true,
+  "fault": null,
+  "controllerConnected": true
+ },
+ "replayed": false
+}

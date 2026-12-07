@@ -1,0 +1,369 @@
+{
+ "items": [
+  {
+   "score": 0.6569,
+   "missingFeatures": [],
+   "evidenceCoverage": 1.0,
+   "status": "assessed",
+   "evidenceCategory": "statistical_anomaly",
+   "explanationVersion": "explain-1.1",
+   "organizationIds": [
+    "ORG-P01"
+   ],
+   "driverIds": [],
+   "entityId": "ORG-P01@2026-12-01",
+   "explanation": [
+    {
+     "value": 1.0,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "count",
+     "definition": "dispensing attempts refused by the prescription rules in the last 7 days",
+     "sensitivity": 0.0766,
+     "feature": "blocked_attempts_7d",
+     "trainingMedian": 0.0,
+     "referenceHigh": 1.0
+    },
+    {
+     "value": 5.5,
+     "outsideReference": true,
+     "missing": false,
+     "referenceLow": 9.0,
+     "unit": "units",
+     "definition": "mean units per transaction in the last 7 days",
+     "sensitivity": 0.0515,
+     "feature": "mean_units_tx",
+     "trainingMedian": 11.7083,
+     "referenceHigh": 15.4333
+    },
+    {
+     "value": 6.0,
+     "outsideReference": true,
+     "missing": false,
+     "referenceLow": 11.0,
+     "unit": "units",
+     "definition": "largest single transaction in the last 7 days",
+     "sensitivity": 0.0375,
+     "feature": "max_units_tx",
+     "trainingMedian": 16.0,
+     "referenceHigh": 21.3
+    },
+    {
+     "value": 2.4849,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "log units",
+     "definition": "log(1 + units dispensed in the last 7 days)",
+     "sensitivity": 0.0213,
+     "feature": "log_units_7d",
+     "trainingMedian": 3.7727,
+     "referenceHigh": 4.654
+    },
+    {
+     "value": 2.0,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "count",
+     "definition": "dispensing transactions in the last 7 days",
+     "sensitivity": 0.0058,
+     "feature": "tx_7d",
+     "trainingMedian": 4.0,
+     "referenceHigh": 10.0
+    },
+    {
+     "value": 1.8333,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "ratio",
+     "definition": "units in the last 7 days ÷ mean weekly units of the 4 weeks before",
+     "sensitivity": 0.0057,
+     "feature": "relative_week",
+     "trainingMedian": 0.9018,
+     "referenceHigh": 3.3751
+    },
+    {
+     "value": 0.0,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "fraction",
+     "definition": "cartons whose original ≠ remaining + dispensed ÷ cartons held",
+     "sensitivity": 0.0,
+     "feature": "stock_discrepancy_ratio",
+     "trainingMedian": 0.0,
+     "referenceHigh": 0.0
+    },
+    {
+     "value": 0.0,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "count",
+     "definition": "cartons put on quality hold in the last 28 days",
+     "sensitivity": 0.0,
+     "feature": "holds_28d",
+     "trainingMedian": 0.0,
+     "referenceHigh": 0.0
+    },
+    {
+     "value": 0.35,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0593,
+     "unit": "ratio",
+     "definition": "units dispensed ÷ units received in the last 28 days (capped at 10)",
+     "sensitivity": -0.0011,
+     "feature": "dispensed_vs_received_28d",
+     "trainingMedian": 0.6045,
+     "referenceHigh": 10.0
+    }
+   ],
+   "decision": "review_recommended",
+   "features": {
+    "dispensed_vs_received_28d": 0.35,
+    "mean_units_tx": 5.5,
+    "max_units_tx": 6.0,
+    "tx_7d": 2.0,
+    "log_units_7d": 2.4849,
+    "blocked_attempts_7d": 1.0,
+    "holds_28d": 0.0,
+    "relative_week": 1.8333,
+    "stock_discrepancy_ratio": 0.0
+   },
+   "explanationMethod": "comparison with the training distribution + local sensitivity (one feature at a time replaced by its training median and re-scored); an approximation, not an exact Isolation Forest attribution",
+   "kind": "pharmacy_week",
+   "trigger": "fixtures",
+   "assessedAt": "2026-12-01T23:28:42.028849+00:00",
+   "message": "Statistically unusual compared with the training data – recommended for human review. This is not evidence of fraud.",
+   "refs": [
+    "ORG-P01"
+   ],
+   "id": "pharmacy_week__ORG-P01@2026-12-01__pharmacy_week-if-20261201-232835-eab9__explain-1.1__2f2bffa80f41",
+   "featureVersion": "features-1.1",
+   "notes": [
+    "Non-personal dispensing statistics only (units, counts, times) – no patient or prescription data."
+   ],
+   "reasons": [
+    "dispensing attempts refused by the prescription rules in the last 7 days is 1.0 – inside the usual training range 0.0–1.0 but different from the typical value 0.0 (score drops by 0.0766 if it were typical).",
+    "mean units per transaction in the last 7 days is 5.5 – below the usual training range 9.0–15.4333 (score drops by 0.0515 if it were typical).",
+    "largest single transaction in the last 7 days is 6.0 – below the usual training range 11.0–21.3 (score drops by 0.0375 if it were typical).",
+    "log(1 + units dispensed in the last 7 days) is 2.4849 – inside the usual training range 0.0–4.654 but different from the typical value 3.7727 (score drops by 0.0213 if it were typical)."
+   ],
+   "modelVersion": "pharmacy_week-if-20261201-232835-eab9",
+   "ruleFlags": [
+    "blocked dispensing attempt rule (Stage 7)"
+   ],
+   "entityType": "pharmacy_week",
+   "threshold": 0.5658
+  },
+  {
+   "score": 0.6575,
+   "missingFeatures": [],
+   "evidenceCoverage": 1.0,
+   "status": "assessed",
+   "evidenceCategory": "statistical_anomaly",
+   "explanationVersion": "explain-1.1",
+   "organizationIds": [
+    "ORG-D01",
+    "ORG-W01"
+   ],
+   "driverIds": [
+    "DRV-03"
+   ],
+   "entityId": "SHP-08",
+   "explanation": [
+    {
+     "value": 0.4167,
+     "outsideReference": true,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "fraction",
+     "definition": "share of truck sensor readings outside the product temperature range",
+     "sensitivity": 0.1026,
+     "feature": "temp_out_fraction",
+     "trainingMedian": 0.0,
+     "referenceHigh": 0.04
+    },
+    {
+     "value": 5.0,
+     "outsideReference": true,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "readings",
+     "definition": "longest run of consecutive out-of-range temperature readings",
+     "sensitivity": 0.0494,
+     "feature": "temp_max_run",
+     "trainingMedian": 0.0,
+     "referenceHigh": 1.0
+    },
+    {
+     "value": 0.346,
+     "outsideReference": true,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "fraction of range",
+     "definition": "largest distance outside the temperature range ÷ range width",
+     "sensitivity": 0.0473,
+     "feature": "temp_peak_excess",
+     "trainingMedian": 0.0,
+     "referenceHigh": 0.142
+    },
+    {
+     "value": 0.3333,
+     "outsideReference": true,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "fraction",
+     "definition": "rejected scan attempts ÷ all scan attempts (pickup + delivery)",
+     "sensitivity": 0.0309,
+     "feature": "rejected_scan_ratio",
+     "trainingMedian": 0.0,
+     "referenceHigh": 0.3333
+    },
+    {
+     "value": 0.5191,
+     "outsideReference": true,
+     "missing": false,
+     "referenceLow": 0.5226,
+     "unit": "ratio",
+     "definition": "actual simulated travel time ÷ planned time at the default speed",
+     "sensitivity": 0.009,
+     "feature": "delay_ratio",
+     "trainingMedian": 0.9004,
+     "referenceHigh": 1.4012
+    },
+    {
+     "value": 0.0,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "count",
+     "definition": "number of separate off-route episodes",
+     "sensitivity": 0.0,
+     "feature": "route_deviation_episodes",
+     "trainingMedian": 0.0,
+     "referenceHigh": 2.0
+    },
+    {
+     "value": 0.0,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "fraction",
+     "definition": "share of readings outside the humidity range",
+     "sensitivity": 0.0,
+     "feature": "hum_out_fraction",
+     "trainingMedian": 0.0,
+     "referenceHigh": 0.0
+    },
+    {
+     "value": 0.0,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "readings",
+     "definition": "longest run of consecutive out-of-range humidity readings",
+     "sensitivity": 0.0,
+     "feature": "hum_max_run",
+     "trainingMedian": 0.0,
+     "referenceHigh": 0.0
+    },
+    {
+     "value": 0.0,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "fraction",
+     "definition": "offline seconds ÷ (observed + offline seconds)",
+     "sensitivity": 0.0,
+     "feature": "sensor_offline_fraction",
+     "trainingMedian": 0.0,
+     "referenceHigh": 0.0
+    },
+    {
+     "value": 0.0,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "fraction",
+     "definition": "cartons not received at the first receipt ÷ cartons shipped",
+     "sensitivity": 0.0,
+     "feature": "missing_carton_ratio",
+     "trainingMedian": 0.0,
+     "referenceHigh": 0.0
+    },
+    {
+     "value": 0.0,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.0,
+     "unit": "0/1",
+     "definition": "1 if any carton needs the cold-chain profile",
+     "sensitivity": 0.0,
+     "feature": "cold_chain",
+     "trainingMedian": 0.0,
+     "referenceHigh": 1.0
+    },
+    {
+     "value": 1.6094,
+     "outsideReference": false,
+     "missing": false,
+     "referenceLow": 0.6931,
+     "unit": "log count",
+     "definition": "log(1 + cartons in the shipment)",
+     "sensitivity": 0.0,
+     "feature": "log_cartons",
+     "trainingMedian": 1.6094,
+     "referenceHigh": 3.091
+    }
+   ],
+   "decision": "review_recommended",
+   "features": {
+    "hum_max_run": 0.0,
+    "log_cartons": 1.6094,
+    "delay_ratio": 0.5191,
+    "temp_max_run": 5.0,
+    "cold_chain": 0.0,
+    "hum_out_fraction": 0.0,
+    "rejected_scan_ratio": 0.3333,
+    "route_deviation_episodes": 0.0,
+    "missing_carton_ratio": 0.0,
+    "sensor_offline_fraction": 0.0,
+    "temp_peak_excess": 0.346,
+    "temp_out_fraction": 0.4167
+   },
+   "explanationMethod": "comparison with the training distribution + local sensitivity (one feature at a time replaced by its training median and re-scored); an approximation, not an exact Isolation Forest attribution",
+   "kind": "shipment",
+   "trigger": "fixtures",
+   "assessedAt": "2026-12-01T23:28:41.700788+00:00",
+   "message": "Statistically unusual compared with the training data – recommended for human review. This is not evidence of fraud.",
+   "refs": [
+    "SHP-08",
+    "JRN-04",
+    "PKG-007",
+    "PKG-008",
+    "PKG-009",
+    "PKG-010"
+   ],
+   "id": "shipment__SHP-08__shipment-if-20261201-232824-0f7f__explain-1.1__9ec8fd62587e",
+   "featureVersion": "features-1.1",
+   "notes": [],
+   "reasons": [
+    "share of truck sensor readings outside the product temperature range is 0.4167 – above the usual training range 0.0–0.04 (score drops by 0.1026 if it were typical).",
+    "longest run of consecutive out-of-range temperature readings is 5.0 – above the usual training range 0.0–1.0 (score drops by 0.0494 if it were typical).",
+    "largest distance outside the temperature range ÷ range width is 0.346 – above the usual training range 0.0–0.142 (score drops by 0.0473 if it were typical).",
+    "rejected scan attempts ÷ all scan attempts (pickup + delivery) is 0.3333 – inside the usual training range 0.0–0.3333 but different from the typical value 0.0 (score drops by 0.0309 if it were typical)."
+   ],
+   "modelVersion": "shipment-if-20261201-232824-0f7f",
+   "ruleFlags": [
+    "excursion rule: 3 consecutive readings (Stage 6)"
+   ],
+   "entityType": "shipment",
+   "threshold": 0.4429
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "number": 2,
+ "hash": "0x1a9bf54a2c5558ea0c268c4843e67db8ec9e1181f95129fb043d84e5f784e34d",
+ "parentHash": "0x48193547926c72758ef0149b2a71a81011cbf6484236051f40af154cc60f7731",
+ "timestamp": 1796167679,
+ "transactionCount": 1,
+ "transactions": [
+  "0x66f6047438664249057cebeada09e9ce4493fba7d8acfb2bb9832aefeb81eabf"
+ ],
+ "gasUsed": 1375828,
+ "gasLimit": 30000000,
+ "miner": "0x0000000000000000000000000000000000000000",
+ "baseFeePerGas": 0,
+ "extraDataBytes": 0
+}

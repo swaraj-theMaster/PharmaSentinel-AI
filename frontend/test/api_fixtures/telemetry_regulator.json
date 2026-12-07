@@ -1,0 +1,86 @@
+[
+ {
+  "reading": {
+   "deviceId": "DEV-W01-AMB",
+   "label": "Ambient store – Bhiwandi",
+   "temperatureC": 22.4,
+   "humidityPct": 63.0,
+   "heartbeatAt": "2026-11-28T04:29:00Z",
+   "storageProfileId": "SP-AMB",
+   "facilityId": "FAC-W01",
+   "shipmentId": null
+  },
+  "profile": {
+   "id": "SP-AMB",
+   "label": "Ambient 15–25 °C, 30–60 % RH (illustrative)",
+   "minTempC": 15.0,
+   "maxTempC": 25.0,
+   "minHumidityPct": 30.0,
+   "maxHumidityPct": 60.0
+  },
+  "health": "excursion"
+ },
+ {
+  "reading": {
+   "deviceId": "DEV-W01-COLD",
+   "label": "Cold room – Bhiwandi",
+   "temperatureC": 5.1,
+   "humidityPct": 48.0,
+   "heartbeatAt": "2026-11-28T04:29:00Z",
+   "storageProfileId": "SP-COLD",
+   "facilityId": "FAC-W01",
+   "shipmentId": null
+  },
+  "profile": {
+   "id": "SP-COLD",
+   "label": "Cold chain 2–8 °C, 30–65 % RH (illustrative)",
+   "minTempC": 2.0,
+   "maxTempC": 8.0,
+   "minHumidityPct": 30.0,
+   "maxHumidityPct": 65.0
+  },
+  "health": "normal"
+ },
+ {
+  "reading": {
+   "deviceId": "DEV-TRK-01",
+   "label": "Truck TRK-01 cargo box",
+   "temperatureC": 21.8,
+   "humidityPct": 55.0,
+   "heartbeatAt": "2026-11-28T04:28:00Z",
+   "storageProfileId": "SP-AMB",
+   "facilityId": null,
+   "shipmentId": "SHP-01"
+  },
+  "profile": {
+   "id": "SP-AMB",
+   "label": "Ambient 15–25 °C, 30–60 % RH (illustrative)",
+   "minTempC": 15.0,
+   "maxTempC": 25.0,
+   "minHumidityPct": 30.0,
+   "maxHumidityPct": 60.0
+  },
+  "health": "normal"
+ },
+ {
+  "reading": {
+   "deviceId": "DEV-D01-AMB",
+   "label": "Ambient store – Bengaluru",
+   "temperatureC": 24.1,
+   "humidityPct": 52.0,
+   "heartbeatAt": "2026-11-28T03:42:00Z",
+   "storageProfileId": "SP-AMB",
+   "facilityId": "FAC-D01",
+   "shipmentId": null
+  },
+  "profile": {
+   "id": "SP-AMB",
+   "label": "Ambient 15–25 °C, 30–60 % RH (illustrative)",
+   "minTempC": 15.0,
+   "maxTempC": 25.0,
+   "minHumidityPct": 30.0,
+   "maxHumidityPct": 60.0
+  },
+  "health": "stale"
+ }
+]

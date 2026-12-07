@@ -1,0 +1,74 @@
+{
+ "policyId": "demo_policy_v1",
+ "eligible": false,
+ "checks": [
+  {
+   "id": "rx_exists",
+   "label": "Prescription found in the synthetic registry",
+   "passed": true,
+   "detail": "RX-04 found."
+  },
+  {
+   "id": "pharmacy_scope",
+   "label": "Your pharmacy may use this record",
+   "passed": true,
+   "detail": "Record belongs to your pharmacy."
+  },
+  {
+   "id": "patient_match",
+   "label": "Patient matches",
+   "passed": true,
+   "detail": "Same patient."
+  },
+  {
+   "id": "referral_match",
+   "label": "Referral matches",
+   "passed": true,
+   "detail": "Same referral."
+  },
+  {
+   "id": "product_match",
+   "label": "Medicine matches",
+   "passed": true,
+   "detail": "Tramadol HCl 50 mg tablets."
+  },
+  {
+   "id": "status_ok",
+   "label": "Prescription is active",
+   "passed": true,
+   "detail": "Active."
+  },
+  {
+   "id": "not_expired",
+   "label": "Prescription is not expired",
+   "passed": false,
+   "detail": "Expired on 18 Nov 2026."
+  },
+  {
+   "id": "quantity_left",
+   "label": "Authorised quantity remains",
+   "passed": true,
+   "detail": "40 of 40 units left."
+  }
+ ],
+ "prescription": {
+  "id": "RX-04",
+  "patientId": "PAT-0001",
+  "referralId": "REF-0001",
+  "prescriberRef": "DEMO-PRESCRIBER-001",
+  "productId": "PRD-01",
+  "authorizedUnits": 40,
+  "dispensedUnits": 0,
+  "issuedAt": "2026-10-29T04:30:00+00:00",
+  "validUntil": "2026-11-18T04:30:00+00:00",
+  "status": "active",
+  "dosageText": "Dosage text copied from the fictional prescription (demo only - not advice).",
+  "pharmacyOrgId": "ORG-P01",
+  "synthetic": true,
+  "caseLabel": "expired",
+  "remainingUnits": 40,
+  "productName": "Tramadol HCl 50 mg tablets",
+  "eligibility": "expired"
+ },
+ "note": "Demo record match against a synthetic registry – not a medical, legal or government verification. The app never changes or recommends a dose."
+}

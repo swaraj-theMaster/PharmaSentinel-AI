@@ -1,0 +1,43 @@
+{
+ "items": [
+  {
+   "origin": "manual",
+   "deadlineAt": "2026-12-05T04:31:04.000Z",
+   "status": "decision_pending",
+   "createdByLabel": "CDSCO Regulator (demo)",
+   "title": "Stale depot sensor review",
+   "driverIds": [],
+   "createdBy": "USR-R01",
+   "organizationIds": [
+    "ORG-D01"
+   ],
+   "disclosedToOrganizationIds": [
+    "ORG-D01"
+   ],
+   "official": false,
+   "priority": "medium",
+   "evidenceCategories": [
+    "device"
+   ],
+   "packageIds": [],
+   "resolution": null,
+   "summary": "Fixture case",
+   "shipmentIds": [],
+   "latestActivityAt": "2026-11-28T04:31:09.000Z",
+   "id": "CASE-0001",
+   "createdAt": "2026-11-28T04:31:04.000Z",
+   "policy": "demo-investigation-1.0",
+   "linkedFindingIds": [],
+   "stateCodes": [
+    "KA"
+   ],
+   "assignee": null,
+   "batchIds": [],
+   "linkedAlertIds": [
+    "ALT-05"
+   ],
+   "overdue": false
+  }
+ ],
+ "total": 1
+}

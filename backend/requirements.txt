@@ -1,0 +1,46 @@
+# PharmaSentinel AI backend – Stage 3 + 4 (Python 3.13). Versions verified together
+# on 28 Nov 2026 (pip resolved, all tests passing). Install with:
+#   scripts\setup.ps1      (or: .venv\Scripts\python -m pip install -r requirements.txt)
+fastapi==0.165.0
+starlette==1.10.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+pydantic_core==2.50.5
+firebase_admin==7.8.0
+google-cloud-firestore==2.34.1
+google-api-core==2.44.0
+google-auth==2.63.1
+grpcio==1.85.4
+requests==2.34.2
+# Stage 4: document uploads (multipart), file validation, QR codes and PDF labels
+python-multipart==0.0.34
+pillow==13.0.0
+pypdf==7.2.0
+qrcode==8.2
+reportlab==5.1.2
+# testing
+pytest==9.2.0
+pytest-asyncio==1.5.0
+httpx==0.28.1
+# Stage 4 tests: decode the generated QR codes (also from rendered label PDFs)
+zxing-cpp==3.2.0.post1
+pypdfium2==5.15.2
+# Stage 8: blockchain adapter (Hyperledger Besu / Anvil via JSON-RPC), Keccak-256, local signing
+web3==7.16.0
+eth-account==0.14.0
+eth-hash[pycryptodome]==0.8.0
+# Stage 9: machine learning (Isolation Forest), synthetic data, graph analysis, OCR preprocessing, plots.
+# Verified together on 1 Dec 2026 (pip resolved, all tests passing). The OCR engine itself (Tesseract
+# 5.4.0) is a separate local program: scripts\ocr-setup.ps1 puts it in tools\tesseract.
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+networkx==3.7
+Faker==40.63.0
+opencv-python-headless==5.1.0.95
+matplotlib==3.11.2
+pytesseract==0.3.13
+python-dateutil==4.0.0

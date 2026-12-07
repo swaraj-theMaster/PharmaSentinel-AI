@@ -1,0 +1,270 @@
+[
+ {
+  "deviceId": "DEV-D01-AMB",
+  "label": "Ambient store – Bengaluru",
+  "facilityId": "FAC-D01",
+  "shipmentId": null,
+  "journeyId": null,
+  "storageProfileId": "SP-AMB",
+  "limits": {
+   "minTempC": 15.0,
+   "maxTempC": 25.0,
+   "minHumidityPct": 30.0,
+   "maxHumidityPct": 60.0
+  },
+  "scenario": "normal",
+  "temperatureC": 20.12,
+  "humidityPct": 45.2,
+  "readingAt": "2026-11-28T04:30:00+00:00",
+  "sequence": 6,
+  "ageSeconds": 4.0,
+  "health": "normal",
+  "simulated": true,
+  "history": [
+   {
+    "seq": 1,
+    "temperatureC": 20.01,
+    "humidityPct": 45.0,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 2,
+    "temperatureC": 20.11,
+    "humidityPct": 45.1,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 3,
+    "temperatureC": 20.2,
+    "humidityPct": 45.1,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 4,
+    "temperatureC": 20.12,
+    "humidityPct": 45.1,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 5,
+    "temperatureC": 20.08,
+    "humidityPct": 45.2,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 6,
+    "temperatureC": 20.12,
+    "humidityPct": 45.2,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   }
+  ],
+  "canSetScenario": true
+ },
+ {
+  "deviceId": "DEV-JRN-04",
+  "label": "Truck TRK-03 cargo box (virtual)",
+  "facilityId": null,
+  "shipmentId": "SHP-08",
+  "journeyId": "JRN-04",
+  "storageProfileId": "SP-AMB",
+  "limits": {
+   "maxHumidityPct": 60.0,
+   "minHumidityPct": 30.0,
+   "minTempC": 15.0,
+   "maxTempC": 25.0
+  },
+  "scenario": "normal",
+  "temperatureC": 19.93,
+  "humidityPct": 45.0,
+  "readingAt": "2026-11-28T04:30:00+00:00",
+  "sequence": 6,
+  "ageSeconds": 4.0,
+  "health": "normal",
+  "simulated": true,
+  "history": [
+   {
+    "seq": 1,
+    "temperatureC": 19.95,
+    "humidityPct": 45.1,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 2,
+    "temperatureC": 20.06,
+    "humidityPct": 45.0,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 3,
+    "temperatureC": 19.91,
+    "humidityPct": 45.0,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 4,
+    "temperatureC": 19.84,
+    "humidityPct": 45.1,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 5,
+    "temperatureC": 19.8,
+    "humidityPct": 45.0,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 6,
+    "temperatureC": 19.93,
+    "humidityPct": 45.0,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   }
+  ],
+  "canSetScenario": true
+ },
+ {
+  "deviceId": "DEV-W01-AMB",
+  "label": "Ambient store – Bhiwandi",
+  "facilityId": "FAC-W01",
+  "shipmentId": null,
+  "journeyId": null,
+  "storageProfileId": "SP-AMB",
+  "limits": {
+   "minTempC": 15.0,
+   "maxTempC": 25.0,
+   "minHumidityPct": 30.0,
+   "maxHumidityPct": 60.0
+  },
+  "scenario": "normal",
+  "temperatureC": 20.21,
+  "humidityPct": 45.0,
+  "readingAt": "2026-11-28T04:30:00+00:00",
+  "sequence": 6,
+  "ageSeconds": 4.0,
+  "health": "normal",
+  "simulated": true,
+  "history": [
+   {
+    "seq": 1,
+    "temperatureC": 19.97,
+    "humidityPct": 45.0,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 2,
+    "temperatureC": 19.96,
+    "humidityPct": 45.0,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 3,
+    "temperatureC": 19.97,
+    "humidityPct": 45.0,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 4,
+    "temperatureC": 19.94,
+    "humidityPct": 45.1,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 5,
+    "temperatureC": 20.09,
+    "humidityPct": 45.1,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 6,
+    "temperatureC": 20.21,
+    "humidityPct": 45.0,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   }
+  ],
+  "canSetScenario": true
+ },
+ {
+  "deviceId": "DEV-W01-COLD",
+  "label": "Cold room – Bhiwandi",
+  "facilityId": "FAC-W01",
+  "shipmentId": null,
+  "journeyId": null,
+  "storageProfileId": "SP-COLD",
+  "limits": {
+   "minTempC": 2.0,
+   "maxTempC": 8.0,
+   "minHumidityPct": 30.0,
+   "maxHumidityPct": 65.0
+  },
+  "scenario": "normal",
+  "temperatureC": 4.77,
+  "humidityPct": 47.4,
+  "readingAt": "2026-11-28T04:30:00+00:00",
+  "sequence": 6,
+  "ageSeconds": 4.0,
+  "health": "normal",
+  "simulated": true,
+  "history": [
+   {
+    "seq": 1,
+    "temperatureC": 5.09,
+    "humidityPct": 47.4,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 2,
+    "temperatureC": 4.92,
+    "humidityPct": 47.4,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 3,
+    "temperatureC": 5.04,
+    "humidityPct": 47.4,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 4,
+    "temperatureC": 4.91,
+    "humidityPct": 47.3,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 5,
+    "temperatureC": 4.85,
+    "humidityPct": 47.4,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   },
+   {
+    "seq": 6,
+    "temperatureC": 4.77,
+    "humidityPct": 47.4,
+    "at": "2026-11-28T04:30:00.000Z",
+    "scenario": "normal"
+   }
+  ],
+  "canSetScenario": true
+ }
+]

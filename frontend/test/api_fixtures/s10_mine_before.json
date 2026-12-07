@@ -1,0 +1,22 @@
+{
+ "requests": [
+  {
+   "id": "CLR-0001",
+   "caseId": "CASE-0001",
+   "recipientType": "organization",
+   "recipientId": "ORG-D01",
+   "question": "Please explain why the depot sensor stopped reporting.",
+   "refs": [
+    "DEV-D01-AMB"
+   ],
+   "requestedAt": "2026-11-28T04:31:05.000Z",
+   "dueAt": "2026-12-03T04:31:05.000Z",
+   "status": "requested",
+   "respondedAt": null,
+   "responses": [],
+   "reviews": [],
+   "overdue": true
+  }
+ ],
+ "decisions": []
+}

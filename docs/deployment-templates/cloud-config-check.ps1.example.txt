@@ -1,0 +1,29 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Validates the approved Cloud Firebase Spark configuration without printing secrets.
+$ErrorActionPreference = 'Stop'
+$Root = Split-Path -Parent $PSScriptRoot
+$Python = Join-Path $Root 'backend\.venv\Scripts\python.exe'
+$PrivateRoot = 'C:\Users\YOUR_WINDOWS_USER\PharmaSentinelPrivate'
+$SaFile = Join-Path $PrivateRoot 'YOUR_SERVICE_ACCOUNT_FILE.json'
+$DocsDir = Join-Path $PrivateRoot 'documents'
+$AuthorityFile = Join-Path $PrivateRoot 'chain_writer_authority.json'
+
+if (-not (Test-Path $Python)) { throw "Python venv not found at $Python" }
+if (-not (Test-Path $SaFile)) { throw "Service-account file not found at $SaFile" }
+if (-not (Test-Path $DocsDir)) { throw "Private storage directory not found at $DocsDir" }
+if (-not (Test-Path $AuthorityFile)) { throw "Exclusive-writer authority file not found at $AuthorityFile" }
+
+$env:PHARMA_ENV = 'production'
+$env:FIREBASE_PROJECT_ID = 'your-firebase-project-id'
+$env:GOOGLE_APPLICATION_CREDENTIALS = $SaFile
+$env:FIREBASE_DATABASE_URL = 'https://your-database-url.example'
+$env:STORAGE_BACKEND = 'filesystem'
+$env:PRIVATE_STORAGE_DIR = $DocsDir
+$env:CHAIN_WRITER_AUTHORITY_FILE = $AuthorityFile
+$env:NO_PROXY = '127.0.0.1,localhost'
+
+Push-Location (Join-Path $Root 'backend')
+try {
+  & $Python -c "from app.config import load_settings; s = load_settings(); print(f'[ok] Cloud config valid: project={s.project_id}, env={s.env}, storage={s.storage_backend}, api={s.api_host}:{s.api_port}')"
+} finally { Pop-Location }

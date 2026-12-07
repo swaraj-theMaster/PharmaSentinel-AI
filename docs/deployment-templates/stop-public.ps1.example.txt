@@ -1,0 +1,50 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Stage 13 Phase D: controlled shutdown of the public / operational stack, in a safe order, with verification.
+#   1. close public exposure (Funnel off, if Tailscale is installed)   2. stop the gateway (no new traffic)
+#   3. quiesce the API (writes refused, simulation stops, ledger worker finishes its in-flight transaction,
+#      pending jobs + blockchain events stay in Firestore)              4. stop the API process
+#   5. stop the 4 validators GRACEFULLY (besunet.py stop) and verify   6. report anything still running
+# Forced termination is used only as a documented last resort (-ForceLastResort) and is reported.
+param([switch]$ForceLastResort)
+$ErrorActionPreference = 'Continue'
+$Root = Split-Path -Parent $PSScriptRoot
+$Python = Join-Path $Root 'backend\.venv\Scripts\python.exe'
+function Listening($port) { Get-NetTCPConnection -State Listen -LocalPort $port -ErrorAction SilentlyContinue }
+
+# 1 + 2
+& "$PSScriptRoot\emergency-close-public.ps1" -KeepApi
+
+# 3. quiesce (direct loopback call with the per-run token; refused through any proxy)
+$TokenFile = Join-Path $Root 'backend\.runtime\quiesce.token'
+if ((Listening 8000) -and (Test-Path $TokenFile)) {
+  try {
+    $r = Invoke-RestMethod -Method Post -Uri 'http://127.0.0.1:8000/internal/quiesce' `
+      -Headers @{ 'X-Quiesce-Token' = (Get-Content $TokenFile -Raw).Trim() } -TimeoutSec 60
+    Write-Host "[ok] API quiesced (ledger in flight after drain: $($r.ledger.inflight))." -ForegroundColor Green
+  } catch { Write-Host "[warn] quiesce failed: $($_.Exception.Message)" -ForegroundColor Yellow }
+}
+# 4. stop the API process (state is already safe after quiesce)
+foreach ($c in @(Listening 8000)) { Stop-Process -Id $c.OwningProcess -ErrorAction SilentlyContinue }
+for ($i = 0; $i -lt 20 -and (Listening 8000); $i++) { Start-Sleep 1 }
+
+# 5. graceful validator stop + verification
+& $Python (Join-Path $Root 'blockchain\scripts\besunet.py') stop
+$deadline = (Get-Date).AddSeconds(90)
+while ((Get-Date) -lt $deadline -and (@(8545..8548 | Where-Object { Listening $_ }).Count)) { Start-Sleep 2 }
+$unclean = @()
+foreach ($n in 1..4) {
+  $sf = Join-Path $Root "blockchain\network-data\node$n\supervisor.json"
+  if (Test-Path $sf) {
+    $s = Get-Content $sf -Raw | ConvertFrom-Json
+    if (-not ($s.status -eq 'stopped' -and $s.graceful)) { $unclean += "node$n ($($s.status))" }
+  }
+}
+$still = @(8000, 8088, 8545, 8546, 8547, 8548, 30303, 30304, 30305, 30306 | Where-Object { Listening $_ })
+if ($still.Count -and $ForceLastResort) {
+  Write-Host "[LAST RESORT] force-stopping listeners on ports $($still -join ', ') - record this in docs/ACTIVE_TASK_CHECKPOINT.md" -ForegroundColor Red
+  foreach ($p in $still) { foreach ($c in @(Listening $p)) { Stop-Process -Id $c.OwningProcess -Force -ErrorAction SilentlyContinue } }
+}
+if ($unclean.Count) { Write-Host "[warn] validators not marked graceful: $($unclean -join ', ')" -ForegroundColor Yellow }
+if ($still.Count) { Write-Host "[warn] still listening: $($still -join ', ')" -ForegroundColor Yellow; exit 1 }
+Write-Host '[ok] Everything stopped; validators stopped gracefully.' -ForegroundColor Green

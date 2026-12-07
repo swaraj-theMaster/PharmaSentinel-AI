@@ -1,0 +1,61 @@
+{
+ "productId": "PRD-01",
+ "cartons": [
+  {
+   "package": {
+    "id": "PKG-024",
+    "batchId": "BAT-04",
+    "qrId": "QR-PKG-024",
+    "initialUnits": 100,
+    "remainingUnits": 70,
+    "ownerOrgId": "ORG-P01",
+    "custodianType": "facility",
+    "custodianId": "FAC-P01",
+    "state": "available",
+    "ledgerStatus": "not_integrated",
+    "ledgerTxRef": null,
+    "dispensedUnits": null,
+    "openedAt": null,
+    "exhaustedAt": null,
+    "custodyChangedAt": null,
+    "lastReceivedShipmentId": null,
+    "holdKind": null,
+    "holdReason": null,
+    "heldAt": null,
+    "holdShipmentId": null,
+    "holdJourneyId": null,
+    "holdAlertIds": [],
+    "holdDecision": null,
+    "holdReleasedAt": null,
+    "holdCaseId": null,
+    "qualityReviewFlag": null,
+    "writtenOffUnits": null,
+    "writtenOffAt": null,
+    "lossDisposition": null
+   },
+   "batch": {
+    "id": "BAT-04",
+    "productId": "PRD-01",
+    "manufacturerId": "ORG-M01",
+    "batchNumber": "TRM-2512-Z",
+    "manufacturedAt": "2025-12-10T00:00:00+00:00",
+    "expiresAt": "2027-01-20T00:00:00+00:00",
+    "totalUnits": 400,
+    "cartonCount": 4,
+    "status": "in_distribution",
+    "plannedWarehouseFacilityId": "FAC-W01",
+    "qrPayload": "BAT-04",
+    "ledgerStatus": "not_integrated",
+    "ledgerTxRef": null,
+    "createdAt": null,
+    "createdBy": null,
+    "productSpec": null
+   },
+   "opened": true,
+   "recommended": true
+  }
+ ],
+ "excluded": [],
+ "availableUnits": 70,
+ "policy": "FEFO: earliest expiry first; within the same expiry an already opened carton first."
+}

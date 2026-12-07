@@ -1,0 +1,38 @@
+{
+ "request": {
+  "id": "SLR-0001",
+  "linkId": "ORG-D02__ORG-P01",
+  "sellerOrgId": "ORG-D02",
+  "buyerOrgId": "ORG-P01",
+  "requestedByOrgId": "ORG-P01",
+  "requestedBy": "USR-P01",
+  "counterpartyOrgId": "ORG-D02",
+  "status": "requested",
+  "note": "Second supplier (fixture)",
+  "createdAt": "2026-11-28T04:31:11.000Z",
+  "updatedAt": "2026-11-28T04:31:11.000Z",
+  "history": [
+   {
+    "at": "2026-11-28T04:31:11.000Z",
+    "by": "USR-P01",
+    "byOrgId": "ORG-P01",
+    "action": "requested",
+    "note": "Second supplier (fixture)"
+   }
+  ],
+  "label": "Waiting for the counterparty",
+  "seller": {
+   "id": "ORG-D02",
+   "name": "Coromandel Demo Distributors",
+   "type": "distributor",
+   "stateCode": "TN"
+  },
+  "buyer": {
+   "id": "ORG-P01",
+   "name": "Demo Community Pharmacy",
+   "type": "pharmacy",
+   "stateCode": "KA"
+  }
+ },
+ "auditEventId": "EVT-63"
+}

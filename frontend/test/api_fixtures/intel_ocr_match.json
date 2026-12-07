@@ -1,0 +1,145 @@
+{
+ "items": [
+  {
+   "documentId": "DOC-12",
+   "textExcerpt": "ACADEMIC GMP INSPECTION OFFICE (FICTIONAL)\nGood Manufacturing Practice Certificate\nSAMPLE — ACADEMIC DEMO — NOT VALID FOR OFFICIAL USE\nReference number DEMO-GMP-0103\nIssued to Fictional Demo Labs\nHolder reference applicant\nIssuing authority Academic GMP Inspection Office (fictional)\nDate of issue 15 Jan 2026\nValid until 14 Jan 2029\nThis is a synthetic document generated for testing the PharmaSentinel Al academic prototype.\nIt contains fictional names and references only. It has no seal and no signature and must not\nbe used for any official purpose. Variant: valid.\nSAMPLE — ACADEMIC DEMO — NOT VALID FOR OFFICIAL USE",
+   "seconds": 3.18,
+   "typeCode": "gmp_certificate",
+   "state": "completed",
+   "steps": [
+    "none needed (clean page)"
+   ],
+   "completedAt": "2026-12-01T23:28:39.209171+00:00",
+   "meanConfidence": 95.0,
+   "fileSha256": "74f4313b578b2f45ac5c3b9a88de71b8083deb971d8eaa65208b8ab498eb0508",
+   "error": null,
+   "fields": {
+    "issuingAuthority": {
+     "method": "label pattern",
+     "raw": "Academic GMP Inspection Office (fictional)",
+     "confidence": 95.6,
+     "normalized": "Academic GMP Inspection Office (fictional)"
+    },
+    "expiryDate": {
+     "method": "label pattern",
+     "raw": "14 Jan 2029",
+     "confidence": 94.7,
+     "normalized": "2029-01-14"
+    },
+    "holderReference": {
+     "method": "label pattern",
+     "raw": "applicant",
+     "confidence": 96.0,
+     "normalized": "applicant"
+    },
+    "documentTitle": {
+     "method": "known fictional title list",
+     "raw": "Good Manufacturing Practice Certificate",
+     "confidence": null,
+     "normalized": "gmp_certificate"
+    },
+    "holderName": {
+     "method": "label pattern",
+     "raw": "Fictional Demo Labs",
+     "confidence": 96.2,
+     "normalized": "Fictional Demo Labs"
+    },
+    "referenceNumber": {
+     "method": "label pattern",
+     "raw": "DEMO-GMP-0103",
+     "confidence": 90.3,
+     "normalized": "DEMO-GMP-0103"
+    },
+    "issueDate": {
+     "method": "label pattern",
+     "raw": "15 Jan 2026",
+     "confidence": 95.3,
+     "normalized": "2026-01-15"
+    }
+   },
+   "assessment": {
+    "ruleVersion": "ocr-assessment-1.0",
+    "outcome": "synthetic_registry_match",
+    "registryEntryId": "REG-manufacturer-gmp-valid",
+    "label": "Matched against the synthetic academic registry.",
+    "officialVerification": false,
+    "reasons": [
+     "Reference, holder, dates and type agree with the synthetic registry and with the upload details."
+    ],
+    "disclaimer": "Synthetic academic registry only – not a CDSCO or any official verification.",
+    "reviewRequired": false,
+    "comparisons": [
+     {
+      "matches": true,
+      "field": "referenceNumber",
+      "source": "upload details",
+      "extracted": "DEMO-GMP-0103",
+      "expected": "DEMO-GMP-0103"
+     },
+     {
+      "matches": true,
+      "field": "expiryDate",
+      "source": "upload details",
+      "extracted": "2029-01-14",
+      "expected": "2029-01-14"
+     },
+     {
+      "matches": true,
+      "field": "referenceNumber",
+      "source": "synthetic registry",
+      "extracted": "DEMO-GMP-0103",
+      "expected": "DEMO-GMP-0103"
+     },
+     {
+      "matches": true,
+      "field": "holderName",
+      "source": "synthetic registry (similarity 1.00, needs ≥ 0.85)",
+      "extracted": "Fictional Demo Labs",
+      "expected": "Fictional Demo Labs"
+     },
+     {
+      "matches": true,
+      "field": "expiryDate",
+      "source": "synthetic registry",
+      "extracted": "2029-01-14",
+      "expected": "2029-01-14"
+     },
+     {
+      "matches": true,
+      "field": "issueDate",
+      "source": "synthetic registry",
+      "extracted": "2026-01-15",
+      "expected": "2026-01-15"
+     },
+     {
+      "matches": true,
+      "field": "documentType",
+      "source": "synthetic registry",
+      "extracted": "gmp_certificate",
+      "expected": "gmp_certificate"
+     }
+    ]
+   },
+   "configVersion": "ocr-config-1.0",
+   "pages": 1,
+   "id": "DOC-12__v1__74f4313b578b__ocr-config-1.0",
+   "ownerId": "ORG-M01",
+   "quality": [
+    {
+     "width": 1654,
+     "contrast": 220.0,
+     "sharpness": 1825.4,
+     "skewDeg": 0.0,
+     "noise": 0.25,
+     "height": 2339
+    }
+   ],
+   "attempts": 1,
+   "documentVersion": 1,
+   "engine": "tesseract 5.4.0.20240606",
+   "createdAt": "2026-12-01T23:28:35.983998+00:00",
+   "startedAt": "2026-12-01T23:28:36.052599+00:00",
+   "preprocessingProfile": "light"
+  }
+ ]
+}

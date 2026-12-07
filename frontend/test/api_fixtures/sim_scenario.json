@@ -1,0 +1,6 @@
+{
+ "deviceId": "DEV-JRN-04",
+ "scenario": "temperature_excursion",
+ "eventId": "SEV-0001",
+ "note": "Synthetic test scenario – not a real measurement. Readings change gradually; an alert needs 3 consecutive readings outside the limits."
+}

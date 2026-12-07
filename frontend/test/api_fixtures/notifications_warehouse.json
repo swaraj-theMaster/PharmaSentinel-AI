@@ -1,0 +1,29 @@
+[
+ {
+  "id": "NTF-05",
+  "recipientUid": "USR-W01",
+  "message": "Humidity in the ambient store is above the illustrative limit.",
+  "targetRoute": "/warehouse/sensors",
+  "read": false,
+  "createdAt": "2026-11-28T03:50:00Z",
+  "alertId": "ALT-02"
+ },
+ {
+  "id": "NTF-04",
+  "recipientUid": "USR-W01",
+  "message": "Incoming shipment SHP-02 (6 cartons of insulin) is on the way.",
+  "targetRoute": "/warehouse/incoming",
+  "read": false,
+  "createdAt": "2026-11-27T06:30:00Z",
+  "alertId": null
+ },
+ {
+  "id": "NTF-06",
+  "recipientUid": "USR-W01",
+  "message": "TRQ-01 still needs a driver for 2 cartons.",
+  "targetRoute": "/warehouse/transport",
+  "read": true,
+  "createdAt": "2026-11-26T10:30:00Z",
+  "alertId": null
+ }
+]

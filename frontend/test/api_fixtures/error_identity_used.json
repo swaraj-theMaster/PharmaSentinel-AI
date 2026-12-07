@@ -1,0 +1,5 @@
+{
+ "code": "identity_already_used",
+ "message": "This confirmation was already used for a dispensing. Confirm again for a new transaction.",
+ "correlationId": "req-07cf3296d5f9"
+}

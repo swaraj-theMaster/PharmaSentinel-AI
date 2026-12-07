@@ -1,0 +1,74 @@
+{
+ "allocation": {
+  "id": "ALC-04",
+  "requestId": "TRQ-04",
+  "driverId": "DRV-03",
+  "truckId": "TRK-03",
+  "packageIds": [
+   "PKG-007",
+   "PKG-008",
+   "PKG-009",
+   "PKG-010"
+  ],
+  "acceptedAt": "2026-11-28T04:30:18Z",
+  "idempotencyKey": "fx-9",
+  "status": "assigned",
+  "pickedUpAt": null,
+  "completedAt": null
+ },
+ "shipmentId": "SHP-08",
+ "allocatedCartons": 4,
+ "remainingCartons": 4,
+ "requestStatus": "partially_allocated",
+ "shipment": {
+  "id": "SHP-08",
+  "leg": "warehouse_to_distributor",
+  "sourceFacilityId": "FAC-W01",
+  "destinationFacilityId": "FAC-D01",
+  "status": "assigned",
+  "packageIds": [
+   "PKG-007",
+   "PKG-008",
+   "PKG-009",
+   "PKG-010"
+  ],
+  "receivedPackageIds": [],
+  "orderId": "ORD-06",
+  "allocationId": "ALC-04",
+  "driverId": "DRV-03",
+  "truckId": "TRK-03",
+  "dispatchedAt": null,
+  "expectedAt": null,
+  "receivedAt": null,
+  "createdBy": "USR-DRV03",
+  "pickupStartedAt": null,
+  "pickedUpAt": null,
+  "journeyId": null,
+  "arrivedAt": null,
+  "receivedBy": null,
+  "writtenOffPackageIds": null,
+  "lossCaseId": null
+ },
+ "request": {
+  "id": "TRQ-04",
+  "orderId": "ORD-06",
+  "sourceFacilityId": "FAC-W01",
+  "destinationFacilityId": "FAC-D01",
+  "totalCartons": 8,
+  "remainingCartons": 4,
+  "status": "partially_allocated",
+  "createdAt": "2026-11-28T04:30:16Z",
+  "packageIds": [
+   "PKG-007",
+   "PKG-008",
+   "PKG-009",
+   "PKG-010",
+   "PKG-011",
+   "PKG-012",
+   "PKG-028",
+   "PKG-029"
+  ],
+  "requiresColdChain": false,
+  "leg": "warehouse_to_distributor"
+ }
+}

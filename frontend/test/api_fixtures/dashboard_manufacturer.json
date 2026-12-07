@@ -1,0 +1,70 @@
+{
+ "kpis": [
+  {
+   "id": "batches",
+   "label": "Batches created",
+   "value": "4",
+   "caption": "All time",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "pending_dispatch",
+   "label": "Pending dispatch",
+   "value": "1",
+   "caption": "Batches with cartons at your plant",
+   "emphasis": "attention"
+  },
+  {
+   "id": "awaiting_receipt",
+   "label": "Awaiting warehouse receipt",
+   "value": "1",
+   "caption": "Dispatched, not confirmed",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "active_trucks",
+   "label": "Trucks carrying your stock",
+   "value": "1",
+   "caption": "Active downstream journeys",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "near_expiry",
+   "label": "Near-expiry batches",
+   "value": "1",
+   "caption": "Expiring within 90 days",
+   "emphasis": "attention"
+  },
+  {
+   "id": "alerts",
+   "label": "Open alerts",
+   "value": "3",
+   "caption": "Need attention",
+   "emphasis": "attention"
+  }
+ ],
+ "chartTitle": "Where your cartons are now",
+ "chartUnit": "cartons",
+ "chart": [
+  {
+   "label": "At your plant",
+   "value": 5
+  },
+  {
+   "label": "In transit",
+   "value": 10
+  },
+  {
+   "label": "At warehouses",
+   "value": 8
+  },
+  {
+   "label": "At distributors",
+   "value": 3
+  },
+  {
+   "label": "At pharmacies",
+   "value": 1
+  }
+ ]
+}

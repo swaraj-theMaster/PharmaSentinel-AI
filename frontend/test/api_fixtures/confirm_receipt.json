@@ -1,0 +1,63 @@
+{
+ "shipment": {
+  "id": "SHP-07",
+  "leg": "manufacturer_to_warehouse",
+  "sourceFacilityId": "FAC-M01",
+  "destinationFacilityId": "FAC-W01",
+  "status": "received",
+  "packageIds": [
+   "PKG-028",
+   "PKG-029",
+   "PKG-030",
+   "PKG-031",
+   "PKG-032",
+   "PKG-033",
+   "PKG-034",
+   "PKG-035",
+   "PKG-036",
+   "PKG-037"
+  ],
+  "receivedPackageIds": [
+   "PKG-028",
+   "PKG-029",
+   "PKG-030",
+   "PKG-031",
+   "PKG-032",
+   "PKG-033",
+   "PKG-034",
+   "PKG-035",
+   "PKG-036",
+   "PKG-037"
+  ],
+  "orderId": null,
+  "allocationId": null,
+  "driverId": null,
+  "truckId": null,
+  "dispatchedAt": "2026-11-28T04:30:02Z",
+  "expectedAt": "2026-11-29T04:30:02Z",
+  "receivedAt": "2026-11-28T04:30:14Z",
+  "createdBy": "USR-M01",
+  "pickupStartedAt": null,
+  "pickedUpAt": null,
+  "journeyId": null,
+  "arrivedAt": null,
+  "receivedBy": null,
+  "writtenOffPackageIds": null,
+  "lossCaseId": null
+ },
+ "receivedPackageIds": [
+  "PKG-028",
+  "PKG-029",
+  "PKG-030",
+  "PKG-031",
+  "PKG-032",
+  "PKG-033",
+  "PKG-034",
+  "PKG-035",
+  "PKG-036",
+  "PKG-037"
+ ],
+ "missingPackageIds": [],
+ "creditedUnits": 1000,
+ "alertId": null
+}

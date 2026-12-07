@@ -1,0 +1,23 @@
+rules_version = '2';
+
+// PharmaSentinel AI – Stage 3 Firestore security rules.
+//
+// Design: the Flutter app never reads or writes Firestore directly. Every
+// read and write goes through the FastAPI backend, which verifies the
+// Firebase ID token, loads the server-side profile and enforces role,
+// organisation and driver scoping itself (docs/API_SETUP.md).
+//
+// The backend uses the Firebase Admin SDK, which BYPASSES these rules.
+// Therefore these rules are a second line of defence: they deny every
+// direct client request, signed in or not. Nothing here grants access.
+//
+// If a later stage adds direct client listeners (for example live journey
+// updates), add narrowly scoped `allow read` rules here and test them with
+// the emulator (backend/tests/test_security_rules.py).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

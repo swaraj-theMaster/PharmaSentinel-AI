@@ -1,0 +1,32 @@
+{
+ "attempt": {
+  "code": "PKG-028",
+  "outcome": "duplicate_scan",
+  "message": "PKG-028 was already scanned. Each carton is counted once.",
+  "at": "2026-11-28T04:30:04Z",
+  "packageId": "PKG-028"
+ },
+ "session": {
+  "shipmentId": "SHP-07",
+  "facilityId": "FAC-W01",
+  "scannedPackageIds": [
+   "PKG-028"
+  ],
+  "attempts": [
+   {
+    "code": "QR-PKG-028",
+    "outcome": "accepted",
+    "message": "PKG-028 matched.",
+    "at": "2026-11-28T04:30:03Z",
+    "packageId": "PKG-028"
+   },
+   {
+    "code": "PKG-028",
+    "outcome": "duplicate_scan",
+    "message": "PKG-028 was already scanned. Each carton is counted once.",
+    "at": "2026-11-28T04:30:04Z",
+    "packageId": "PKG-028"
+   }
+  ]
+ }
+}

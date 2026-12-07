@@ -1,0 +1,457 @@
+{
+ "version": "fictional-net-v1",
+ "name": "PharmaSentinel demo region (fictional)",
+ "nodes": [
+  {
+   "id": "F-D01",
+   "x": 9.3,
+   "y": 3.2,
+   "kind": "facility",
+   "label": "FAC-D01",
+   "facilityId": "FAC-D01"
+  },
+  {
+   "id": "F-D02",
+   "x": 9.3,
+   "y": 0.0,
+   "kind": "facility",
+   "label": "FAC-D02",
+   "facilityId": "FAC-D02"
+  },
+  {
+   "id": "F-M01",
+   "x": 1.6,
+   "y": -1.3,
+   "kind": "facility",
+   "label": "FAC-M01",
+   "facilityId": "FAC-M01"
+  },
+  {
+   "id": "F-M02",
+   "x": -1.3,
+   "y": 4.8,
+   "kind": "facility",
+   "label": "FAC-M02",
+   "facilityId": "FAC-M02"
+  },
+  {
+   "id": "F-P01",
+   "x": 6.4,
+   "y": 6.1,
+   "kind": "facility",
+   "label": "FAC-P01",
+   "facilityId": "FAC-P01"
+  },
+  {
+   "id": "F-P02",
+   "x": 3.2,
+   "y": 6.1,
+   "kind": "facility",
+   "label": "FAC-P02",
+   "facilityId": "FAC-P02"
+  },
+  {
+   "id": "F-W01",
+   "x": -1.3,
+   "y": 1.6,
+   "kind": "facility",
+   "label": "FAC-W01",
+   "facilityId": "FAC-W01"
+  },
+  {
+   "id": "J-A1",
+   "x": 0.0,
+   "y": 0.0,
+   "kind": "junction",
+   "label": "J-A1"
+  },
+  {
+   "id": "J-A2",
+   "x": 1.6,
+   "y": 0.0,
+   "kind": "junction",
+   "label": "J-A2"
+  },
+  {
+   "id": "J-A3",
+   "x": 3.2,
+   "y": 0.0,
+   "kind": "junction",
+   "label": "J-A3"
+  },
+  {
+   "id": "J-A4",
+   "x": 4.800000000000001,
+   "y": 0.0,
+   "kind": "junction",
+   "label": "J-A4"
+  },
+  {
+   "id": "J-A5",
+   "x": 6.4,
+   "y": 0.0,
+   "kind": "junction",
+   "label": "J-A5"
+  },
+  {
+   "id": "J-A6",
+   "x": 8.0,
+   "y": 0.0,
+   "kind": "junction",
+   "label": "J-A6"
+  },
+  {
+   "id": "J-B1",
+   "x": 0.0,
+   "y": 1.6,
+   "kind": "junction",
+   "label": "J-B1"
+  },
+  {
+   "id": "J-B2",
+   "x": 1.6,
+   "y": 1.6,
+   "kind": "junction",
+   "label": "J-B2"
+  },
+  {
+   "id": "J-B3",
+   "x": 3.2,
+   "y": 1.6,
+   "kind": "junction",
+   "label": "J-B3"
+  },
+  {
+   "id": "J-B4",
+   "x": 4.800000000000001,
+   "y": 1.6,
+   "kind": "junction",
+   "label": "J-B4"
+  },
+  {
+   "id": "J-B5",
+   "x": 6.4,
+   "y": 1.6,
+   "kind": "junction",
+   "label": "J-B5"
+  },
+  {
+   "id": "J-B6",
+   "x": 8.0,
+   "y": 1.6,
+   "kind": "junction",
+   "label": "J-B6"
+  },
+  {
+   "id": "J-C1",
+   "x": 0.0,
+   "y": 3.2,
+   "kind": "junction",
+   "label": "J-C1"
+  },
+  {
+   "id": "J-C2",
+   "x": 1.6,
+   "y": 3.2,
+   "kind": "junction",
+   "label": "J-C2"
+  },
+  {
+   "id": "J-C3",
+   "x": 3.2,
+   "y": 3.2,
+   "kind": "junction",
+   "label": "J-C3"
+  },
+  {
+   "id": "J-C4",
+   "x": 4.800000000000001,
+   "y": 3.2,
+   "kind": "junction",
+   "label": "J-C4"
+  },
+  {
+   "id": "J-C5",
+   "x": 6.4,
+   "y": 3.2,
+   "kind": "junction",
+   "label": "J-C5"
+  },
+  {
+   "id": "J-C6",
+   "x": 8.0,
+   "y": 3.2,
+   "kind": "junction",
+   "label": "J-C6"
+  },
+  {
+   "id": "J-D1",
+   "x": 0.0,
+   "y": 4.800000000000001,
+   "kind": "junction",
+   "label": "J-D1"
+  },
+  {
+   "id": "J-D2",
+   "x": 1.6,
+   "y": 4.800000000000001,
+   "kind": "junction",
+   "label": "J-D2"
+  },
+  {
+   "id": "J-D3",
+   "x": 3.2,
+   "y": 4.800000000000001,
+   "kind": "junction",
+   "label": "J-D3"
+  },
+  {
+   "id": "J-D4",
+   "x": 4.800000000000001,
+   "y": 4.800000000000001,
+   "kind": "junction",
+   "label": "J-D4"
+  },
+  {
+   "id": "J-D5",
+   "x": 6.4,
+   "y": 4.800000000000001,
+   "kind": "junction",
+   "label": "J-D5"
+  },
+  {
+   "id": "J-D6",
+   "x": 8.0,
+   "y": 4.800000000000001,
+   "kind": "junction",
+   "label": "J-D6"
+  }
+ ],
+ "segments": [
+  {
+   "from": "F-D01",
+   "to": "J-C6",
+   "lengthKm": 1.3
+  },
+  {
+   "from": "F-D02",
+   "to": "J-A6",
+   "lengthKm": 1.3
+  },
+  {
+   "from": "F-M01",
+   "to": "J-A2",
+   "lengthKm": 1.3
+  },
+  {
+   "from": "F-M02",
+   "to": "J-D1",
+   "lengthKm": 1.3
+  },
+  {
+   "from": "F-P01",
+   "to": "J-D5",
+   "lengthKm": 1.3
+  },
+  {
+   "from": "F-P02",
+   "to": "J-D3",
+   "lengthKm": 1.3
+  },
+  {
+   "from": "F-W01",
+   "to": "J-B1",
+   "lengthKm": 1.3
+  },
+  {
+   "from": "J-A1",
+   "to": "J-A2",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-A1",
+   "to": "J-B1",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-A2",
+   "to": "J-A3",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-A2",
+   "to": "J-B2",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-A3",
+   "to": "J-A4",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-A3",
+   "to": "J-B3",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-A3",
+   "to": "J-B4",
+   "lengthKm": 2.263
+  },
+  {
+   "from": "J-A4",
+   "to": "J-B4",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-A5",
+   "to": "J-A6",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-A5",
+   "to": "J-B5",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-A6",
+   "to": "J-B6",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-B1",
+   "to": "J-B2",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-B1",
+   "to": "J-C1",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-B2",
+   "to": "J-B3",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-B2",
+   "to": "J-C2",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-B2",
+   "to": "J-C3",
+   "lengthKm": 2.263
+  },
+  {
+   "from": "J-B3",
+   "to": "J-B4",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-B4",
+   "to": "J-B5",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-B4",
+   "to": "J-C4",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-B5",
+   "to": "J-B6",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-B5",
+   "to": "J-C5",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-B6",
+   "to": "J-C6",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-C1",
+   "to": "J-C2",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-C1",
+   "to": "J-D1",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-C2",
+   "to": "J-C3",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-C2",
+   "to": "J-D2",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-C3",
+   "to": "J-C4",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-C3",
+   "to": "J-D3",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-C4",
+   "to": "J-D4",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-C4",
+   "to": "J-D5",
+   "lengthKm": 2.263
+  },
+  {
+   "from": "J-C5",
+   "to": "J-C6",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-C5",
+   "to": "J-D5",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-C6",
+   "to": "J-D6",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-D1",
+   "to": "J-D2",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-D2",
+   "to": "J-D3",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-D3",
+   "to": "J-D4",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-D4",
+   "to": "J-D5",
+   "lengthKm": 1.6
+  },
+  {
+   "from": "J-D5",
+   "to": "J-D6",
+   "lengthKm": 1.6
+  }
+ ]
+}

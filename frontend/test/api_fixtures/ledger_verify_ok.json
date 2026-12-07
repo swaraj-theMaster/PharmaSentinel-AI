@@ -1,0 +1,247 @@
+{
+ "scope": "batch",
+ "id": "BAT-06",
+ "status": "confirmed_matching",
+ "label": "Confirmed on the blockchain and matching",
+ "cartonCount": 2,
+ "eventCount": 1,
+ "counts": {
+  "confirmed_matching": 2
+ },
+ "cartons": [
+  {
+   "packageId": "PKG-038",
+   "qrId": "QR-PKG-038",
+   "eventIds": [
+    "0x1adf71cd656c052c6d81a7bbf4d5455756e97cf5ba2d14597c7343fb722a115e"
+   ],
+   "comparison": [
+    {
+     "field": "initialUnits",
+     "label": "Original units",
+     "expected": 100,
+     "recorded": 100,
+     "matches": true
+    },
+    {
+     "field": "remainingUnits",
+     "label": "Remaining units",
+     "expected": 100,
+     "recorded": 100,
+     "matches": true
+    },
+    {
+     "field": "dispensedUnits",
+     "label": "Dispensed units",
+     "expected": 0,
+     "recorded": 0,
+     "matches": true
+    },
+    {
+     "field": "writtenOffUnits",
+     "label": "Written-off units",
+     "expected": 0,
+     "recorded": 0,
+     "matches": true
+    },
+    {
+     "field": "ownerOrgId",
+     "label": "Recorded owner",
+     "expected": "ORG-M01",
+     "recorded": "ORG-M01",
+     "matches": true
+    },
+    {
+     "field": "custodianType",
+     "label": "Custody type",
+     "expected": "facility",
+     "recorded": "facility",
+     "matches": true
+    },
+    {
+     "field": "custodianId",
+     "label": "Custodian",
+     "expected": "FAC-M01",
+     "recorded": "FAC-M01",
+     "matches": true
+    },
+    {
+     "field": "held",
+     "label": "On quality hold",
+     "expected": false,
+     "recorded": false,
+     "matches": true
+    }
+   ],
+   "problems": [],
+   "batchId": "BAT-06",
+   "basis": "registration",
+   "conservation": {
+    "original": 100,
+    "remaining": 100,
+    "dispensed": 0,
+    "writtenOff": 0,
+    "holds": true,
+    "expectedRemaining": 100
+   },
+   "expected": {
+    "known": true,
+    "initialUnits": 100,
+    "remainingUnits": 100,
+    "dispensedUnits": 0,
+    "writtenOffUnits": 0,
+    "ownerOrgId": "ORG-M01",
+    "custodianType": "facility",
+    "custodianId": "FAC-M01",
+    "held": false,
+    "basis": "registration"
+   },
+   "recorded": {
+    "initialUnits": 100,
+    "remainingUnits": 100,
+    "dispensedUnits": 0,
+    "writtenOffUnits": 0,
+    "ownerOrgId": "ORG-M01",
+    "custodianType": "facility",
+    "custodianId": "FAC-M01",
+    "held": false
+   },
+   "status": "confirmed_matching"
+  },
+  {
+   "packageId": "PKG-039",
+   "qrId": "QR-PKG-039",
+   "eventIds": [
+    "0x1adf71cd656c052c6d81a7bbf4d5455756e97cf5ba2d14597c7343fb722a115e"
+   ],
+   "comparison": [
+    {
+     "field": "initialUnits",
+     "label": "Original units",
+     "expected": 100,
+     "recorded": 100,
+     "matches": true
+    },
+    {
+     "field": "remainingUnits",
+     "label": "Remaining units",
+     "expected": 100,
+     "recorded": 100,
+     "matches": true
+    },
+    {
+     "field": "dispensedUnits",
+     "label": "Dispensed units",
+     "expected": 0,
+     "recorded": 0,
+     "matches": true
+    },
+    {
+     "field": "writtenOffUnits",
+     "label": "Written-off units",
+     "expected": 0,
+     "recorded": 0,
+     "matches": true
+    },
+    {
+     "field": "ownerOrgId",
+     "label": "Recorded owner",
+     "expected": "ORG-M01",
+     "recorded": "ORG-M01",
+     "matches": true
+    },
+    {
+     "field": "custodianType",
+     "label": "Custody type",
+     "expected": "facility",
+     "recorded": "facility",
+     "matches": true
+    },
+    {
+     "field": "custodianId",
+     "label": "Custodian",
+     "expected": "FAC-M01",
+     "recorded": "FAC-M01",
+     "matches": true
+    },
+    {
+     "field": "held",
+     "label": "On quality hold",
+     "expected": false,
+     "recorded": false,
+     "matches": true
+    }
+   ],
+   "problems": [],
+   "batchId": "BAT-06",
+   "basis": "registration",
+   "conservation": {
+    "original": 100,
+    "remaining": 100,
+    "dispensed": 0,
+    "writtenOff": 0,
+    "holds": true,
+    "expectedRemaining": 100
+   },
+   "expected": {
+    "known": true,
+    "initialUnits": 100,
+    "remainingUnits": 100,
+    "dispensedUnits": 0,
+    "writtenOffUnits": 0,
+    "ownerOrgId": "ORG-M01",
+    "custodianType": "facility",
+    "custodianId": "FAC-M01",
+    "held": false,
+    "basis": "registration"
+   },
+   "recorded": {
+    "initialUnits": 100,
+    "remainingUnits": 100,
+    "dispensedUnits": 0,
+    "writtenOffUnits": 0,
+    "ownerOrgId": "ORG-M01",
+    "custodianType": "facility",
+    "custodianId": "FAC-M01",
+    "held": false
+   },
+   "status": "confirmed_matching"
+  }
+ ],
+ "shipments": [],
+ "events": [
+  {
+   "eventId": "0x1adf71cd656c052c6d81a7bbf4d5455756e97cf5ba2d14597c7343fb722a115e",
+   "eventType": "CARTONS_REGISTERED",
+   "label": "Cartons registered",
+   "origin": "native",
+   "ledgerStatus": "confirmed",
+   "payloadHash": "0x0fbd8663e0f01174c3ccac5e705ff2af93542c9c67e9297812a69a95ffef01e7",
+   "operationTime": "2026-11-28T04:31:00+00:00",
+   "sequence": 11,
+   "txHash": "0x66f6047438664249057cebeada09e9ce4493fba7d8acfb2bb9832aefeb81eabf",
+   "blockNumber": 2,
+   "problems": [],
+   "recomputedHash": "0x0fbd8663e0f01174c3ccac5e705ff2af93542c9c67e9297812a69a95ffef01e7",
+   "onChain": {
+    "payloadHash": "0x0fbd8663e0f01174c3ccac5e705ff2af93542c9c67e9297812a69a95ffef01e7",
+    "entityRef": "0xa52245c96cc17a7f39238418bde421feef43afa0ea79fb4f5a814fca14c7245f",
+    "sequence": 11,
+    "operationTime": 1795840260,
+    "anchoredAt": 1796167679,
+    "blockNumber": 2,
+    "eventType": 2,
+    "schemaVersion": 1,
+    "origin": 1,
+    "writer": "0x1986195e3531d4B91e276adb22B43710604640E1"
+   },
+   "status": "confirmed_matching"
+  }
+ ],
+ "durationMs": 57,
+ "checkedAt": "2026-12-01T23:27:59.366878+00:00",
+ "network": "anvil-test",
+ "note": "Blockchain evidence proves that recorded events were not changed after anchoring. It does not prove the physical authenticity of a medicine.",
+ "alertIds": [],
+ "totalMs": 58
+}

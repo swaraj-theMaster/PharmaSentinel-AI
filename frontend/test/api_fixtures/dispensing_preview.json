@@ -1,0 +1,123 @@
+{
+ "eligibility": {
+  "policyId": "demo_policy_v1",
+  "eligible": true,
+  "checks": [
+   {
+    "id": "organization_active",
+    "label": "Pharmacy account is active",
+    "passed": true,
+    "detail": "Demo Community Pharmacy · Active"
+   },
+   {
+    "id": "licence_on_file",
+    "label": "Retail drug licence on file",
+    "passed": true,
+    "detail": "DEMO-RT-LIC-0401 · Under review. Not verified – accepted by the demo policy because it is on file and not rejected or expired."
+   }
+  ]
+ },
+ "patient": {
+  "id": "PAT-0001",
+  "displayName": "Asha Demo (demo)",
+  "pharmacyOrgId": "ORG-P01",
+  "referralIds": [
+   "REF-0001"
+  ],
+  "status": "active",
+  "createdAt": "2026-10-19T04:30:00+00:00",
+  "createdBy": "seed",
+  "updatedAt": "2026-10-19T04:30:00+00:00",
+  "patientRef": "PREF-E510C65E2E",
+  "synthetic": true
+ },
+ "prescription": {
+  "id": "RX-01",
+  "patientId": "PAT-0001",
+  "referralId": "REF-0001",
+  "prescriberRef": "DEMO-PRESCRIBER-001",
+  "productId": "PRD-01",
+  "authorizedUnits": 30,
+  "dispensedUnits": 18,
+  "issuedAt": "2026-10-29T04:30:00+00:00",
+  "validUntil": "2027-05-27T04:30:00+00:00",
+  "status": "active",
+  "dosageText": "Dosage text copied from the fictional prescription (demo only - not advice).",
+  "pharmacyOrgId": "ORG-P01",
+  "synthetic": true,
+  "caseLabel": "valid - partly used",
+  "remainingUnits": 12,
+  "productName": "Tramadol HCl 50 mg tablets",
+  "eligibility": "valid"
+ },
+ "package": {
+  "id": "PKG-024",
+  "batchId": "BAT-04",
+  "qrId": "QR-PKG-024",
+  "initialUnits": 100,
+  "remainingUnits": 70,
+  "ownerOrgId": "ORG-P01",
+  "custodianType": "facility",
+  "custodianId": "FAC-P01",
+  "state": "available",
+  "ledgerStatus": "not_integrated",
+  "ledgerTxRef": null,
+  "dispensedUnits": null,
+  "openedAt": null,
+  "exhaustedAt": null,
+  "custodyChangedAt": null,
+  "lastReceivedShipmentId": null,
+  "holdKind": null,
+  "holdReason": null,
+  "heldAt": null,
+  "holdShipmentId": null,
+  "holdJourneyId": null,
+  "holdAlertIds": [],
+  "holdDecision": null,
+  "holdReleasedAt": null,
+  "holdCaseId": null,
+  "qualityReviewFlag": null,
+  "writtenOffUnits": null,
+  "writtenOffAt": null,
+  "lossDisposition": null
+ },
+ "batch": {
+  "id": "BAT-04",
+  "productId": "PRD-01",
+  "manufacturerId": "ORG-M01",
+  "batchNumber": "TRM-2512-Z",
+  "manufacturedAt": "2025-12-10T00:00:00+00:00",
+  "expiresAt": "2027-01-20T00:00:00+00:00",
+  "totalUnits": 400,
+  "cartonCount": 4,
+  "status": "in_distribution",
+  "plannedWarehouseFacilityId": "FAC-W01",
+  "qrPayload": "BAT-04",
+  "ledgerStatus": "not_integrated",
+  "ledgerTxRef": null,
+  "createdAt": null,
+  "createdBy": null,
+  "productSpec": null
+ },
+ "product": {
+  "id": "PRD-01",
+  "manufacturerId": "ORG-M01",
+  "name": "Tramadol HCl 50 mg tablets",
+  "category": "Opioid analgesic (high-risk)",
+  "strength": "50 mg",
+  "form": "Tablet",
+  "shelfLifeDays": 730,
+  "prescriptionRequired": true,
+  "storageProfileId": "SP-AMB",
+  "status": null,
+  "productCode": null,
+  "unitsPerCarton": null,
+  "specVersion": null
+ },
+ "units": 5,
+ "cartonUnitsAfter": 65,
+ "prescriptionUnitsAfter": 7,
+ "identityConfirmed": true,
+ "dosageText": "Dosage text copied from the fictional prescription (demo only - not advice).",
+ "canConfirm": true
+}

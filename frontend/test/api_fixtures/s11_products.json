@@ -1,0 +1,142 @@
+{
+ "items": [
+  {
+   "id": "PRD-01",
+   "manufacturerId": "ORG-M01",
+   "name": "Tramadol HCl 50 mg tablets",
+   "category": "Opioid analgesic (high-risk)",
+   "strength": "50 mg",
+   "form": "Tablet",
+   "shelfLifeDays": 730,
+   "prescriptionRequired": true,
+   "storageProfileId": "SP-AMB",
+   "status": "active",
+   "productCode": null,
+   "unitsPerCarton": null,
+   "specVersion": null,
+   "createdAt": null,
+   "updatedAt": null,
+   "retiredAt": null,
+   "legacy": true,
+   "batchCount": 4
+  },
+  {
+   "id": "PRD-02",
+   "manufacturerId": "ORG-M01",
+   "name": "Insulin glargine 100 IU/mL",
+   "category": "Antidiabetic biologic (cold chain)",
+   "strength": "100 IU/mL",
+   "form": "Injection vial",
+   "shelfLifeDays": 540,
+   "prescriptionRequired": true,
+   "storageProfileId": "SP-COLD",
+   "status": "active",
+   "productCode": null,
+   "unitsPerCarton": null,
+   "specVersion": null,
+   "createdAt": null,
+   "updatedAt": null,
+   "retiredAt": null,
+   "legacy": true,
+   "batchCount": 1
+  },
+  {
+   "id": "PRD-03",
+   "manufacturerId": "ORG-M01",
+   "name": "Alprazolam 0.5 mg tablets",
+   "category": "Anxiolytic (high-risk)",
+   "strength": "0.5 mg",
+   "form": "Tablet",
+   "shelfLifeDays": 730,
+   "prescriptionRequired": true,
+   "storageProfileId": "SP-AMB",
+   "status": "active",
+   "productCode": null,
+   "unitsPerCarton": null,
+   "specVersion": null,
+   "createdAt": null,
+   "updatedAt": null,
+   "retiredAt": null,
+   "legacy": true,
+   "batchCount": 1
+  },
+  {
+   "id": "PRD-04",
+   "manufacturerId": "ORG-M01",
+   "name": "Demo Analgesic 25 mg tablets",
+   "category": "Analgesic (fictional)",
+   "strength": "25 mg",
+   "form": "Tablet",
+   "shelfLifeDays": 720,
+   "prescriptionRequired": true,
+   "storageProfileId": "SP-AMB",
+   "status": "draft",
+   "productCode": "DEMO-PRD-901",
+   "unitsPerCarton": 50,
+   "specVersion": 1,
+   "createdAt": "2026-11-28T04:31:10.000Z",
+   "updatedAt": "2026-11-28T04:31:10.000Z",
+   "retiredAt": null,
+   "legacy": false,
+   "batchCount": 0
+  }
+ ],
+ "storageProfiles": [
+  {
+   "id": "SP-AMB",
+   "label": "Ambient 15–25 °C, 30–60 % RH (illustrative)",
+   "minTempC": 15.0,
+   "maxTempC": 25.0,
+   "minHumidityPct": 30.0,
+   "maxHumidityPct": 60.0
+  },
+  {
+   "id": "SP-COLD",
+   "label": "Cold chain 2–8 °C, 30–65 % RH (illustrative)",
+   "minTempC": 2.0,
+   "maxTempC": 8.0,
+   "minHumidityPct": 30.0,
+   "maxHumidityPct": 65.0
+  }
+ ],
+ "forms": [
+  "Tablet",
+  "Capsule",
+  "Injection vial",
+  "Oral solution",
+  "Syrup",
+  "Inhaler",
+  "Patch",
+  "Other"
+ ],
+ "eligibility": {
+  "policyId": "demo_policy_v1",
+  "eligible": true,
+  "checks": [
+   {
+    "id": "organization_active",
+    "label": "Organisation account is active",
+    "passed": true,
+    "detail": "Sentinel Demo Pharmaceuticals · Active"
+   },
+   {
+    "id": "gmp_on_file",
+    "label": "GMP certificate on file",
+    "passed": true,
+    "detail": "DEMO-GMP-0101 · Under review. Not verified – accepted by the demo policy because it is on file and not rejected or expired."
+   },
+   {
+    "id": "licence_on_file",
+    "label": "Manufacturing licence on file",
+    "passed": true,
+    "detail": "DEMO-MFG-LIC-0980 · Submitted. Not verified – accepted by the demo policy because it is on file and not rejected or expired."
+   },
+   {
+    "id": "plant_registered",
+    "label": "Production facility registered",
+    "passed": true,
+    "detail": "Pune Plant 1"
+   }
+  ]
+ }
+}

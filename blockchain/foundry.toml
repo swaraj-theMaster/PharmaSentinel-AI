@@ -1,0 +1,20 @@
+# Foundry configuration for the PharmaSentinel AI ledger contract (Stage 8).
+# No git submodules / `forge install`: the tests use a small built-in cheatcode interface.
+[profile.default]
+src = "contracts"
+test = "test"
+out = "artifacts/forge-out"
+cache_path = "artifacts/forge-cache"
+libs = []
+solc_version = "0.8.30"
+# Shanghai = the hard fork configured in config/qbft-config.json (Besu QBFT network).
+evm_version = "shanghai"
+optimizer = true
+optimizer_runs = 200
+bytecode_hash = "none"
+cbor_metadata = false
+
+[lint]
+# Reviewed in Stage 8: reverts inside the anchorEvents loop are intentional – a batch of evidence
+# is all-or-nothing (docs/SMART_CONTRACT_SPEC.md §4).
+exclude_lints = ["require-revert-in-loop"]

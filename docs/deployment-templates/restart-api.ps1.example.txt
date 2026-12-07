@@ -1,0 +1,24 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Stage 13: restart ONLY the cloud API (Besu + gateway keep running), e.g. after a code fix.
+#   scripts\restart-api.ps1
+# 1. quiesce (writes refused, ledger worker finishes in-flight tx)  2. stop the API on 8000  3. start it again
+# Note: an API start reads whole collections during recovery (Firestore reads) - do not restart needlessly.
+$ErrorActionPreference = 'Stop'
+$Root = Split-Path -Parent $PSScriptRoot
+$TokenFile = Join-Path $Root 'backend\.runtime\quiesce.token'
+function Listening($port) { Get-NetTCPConnection -State Listen -LocalPort $port -ErrorAction SilentlyContinue }
+if (Listening 8000) {
+  if (Test-Path $TokenFile) {
+    try {
+      Invoke-RestMethod -Method Post -Uri 'http://127.0.0.1:8000/internal/quiesce' -Headers @{ 'X-Quiesce-Token' = (Get-Content $TokenFile -Raw).Trim() } -TimeoutSec 60 | Out-Null
+      Write-Host '[ok] API quiesced' -ForegroundColor Green
+    } catch { Write-Host "[warn] quiesce failed: $($_.Exception.Message)" -ForegroundColor Yellow }
+  }
+  foreach ($c in @(Listening 8000)) { Stop-Process -Id $c.OwningProcess -ErrorAction SilentlyContinue }
+  for ($i = 0; $i -lt 20 -and (Listening 8000); $i++) { Start-Sleep 1 }
+}
+$env:PHARMA_GATEWAY_KEY_FILE = 'C:\Users\YOUR_WINDOWS_USER\PharmaSentinelPrivate\system\gateway.key'
+& "$PSScriptRoot\start-cloud.ps1" -NoFrontend -ApiOnly
+for ($i = 0; $i -lt 60 -and -not (Listening 8000); $i++) { Start-Sleep 1 }
+if (Listening 8000) { Write-Host '[ok] API running again on 127.0.0.1:8000' -ForegroundColor Green } else { throw 'API did not start' }

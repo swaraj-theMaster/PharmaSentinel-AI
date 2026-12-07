@@ -1,0 +1,52 @@
+{
+ "order": {
+  "id": "ORD-06",
+  "buyerOrgId": "ORG-D01",
+  "sellerOrgId": "ORG-W01",
+  "destinationFacilityId": "FAC-D01",
+  "status": "pending",
+  "requestedAt": "2026-11-28T04:30:15Z",
+  "acceptedAt": null,
+  "requestedBy": "USR-D01",
+  "decidedBy": null,
+  "decisionNote": null,
+  "reservationId": null,
+  "items": [
+   {
+    "productId": "PRD-01",
+    "requestedUnits": 800,
+    "approvedUnits": 0,
+    "receivedUnits": 0,
+    "writtenOffUnits": null
+   }
+  ],
+  "completedAt": null,
+  "lossUnits": null
+ },
+ "buyer": {
+  "id": "ORG-D01",
+  "name": "Deccan Demo Distributors",
+  "type": "distributor",
+  "registrationRef": "DEMO-WS-0301",
+  "stateCode": "KA",
+  "city": "Bengaluru",
+  "status": "active"
+ },
+ "seller": {
+  "id": "ORG-W01",
+  "name": "Western Demo Storage Hub",
+  "type": "warehouse",
+  "registrationRef": "DEMO-WH-0201",
+  "stateCode": "MH",
+  "city": "Bhiwandi",
+  "status": "active"
+ },
+ "destination": {
+  "id": "FAC-D01",
+  "organizationId": "ORG-D01",
+  "name": "Bengaluru Depot",
+  "stateCode": "KA",
+  "city": "Bengaluru",
+  "capacityCartons": 800
+ }
+}

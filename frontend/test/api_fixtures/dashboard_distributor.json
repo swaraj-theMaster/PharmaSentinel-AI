@@ -1,0 +1,54 @@
+{
+ "kpis": [
+  {
+   "id": "incoming",
+   "label": "Incoming shipments",
+   "value": "1",
+   "caption": "Trucks on the way to you",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "outgoing",
+   "label": "Outgoing shipments",
+   "value": "0",
+   "caption": "To pharmacies",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "available",
+   "label": "Available units",
+   "value": "300",
+   "caption": "In your depot",
+   "emphasis": "good"
+  },
+  {
+   "id": "pharmacy_requests",
+   "label": "Pharmacy requests",
+   "value": "1",
+   "caption": "Waiting for your decision",
+   "emphasis": "attention"
+  },
+  {
+   "id": "purchases",
+   "label": "Open purchase orders",
+   "value": "1",
+   "caption": "Placed with warehouses",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "alerts",
+   "label": "Open alerts",
+   "value": "3",
+   "caption": "Need attention",
+   "emphasis": "attention"
+  }
+ ],
+ "chartTitle": "Stock by batch (FEFO order)",
+ "chartUnit": "units",
+ "chart": [
+  {
+   "label": "BAT-04 Â· exp 20 Jan 2027",
+   "value": 300
+  }
+ ]
+}

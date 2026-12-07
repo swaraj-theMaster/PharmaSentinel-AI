@@ -1,0 +1,478 @@
+[
+ {
+  "shipment": {
+   "id": "SHP-01",
+   "leg": "warehouse_to_distributor",
+   "sourceFacilityId": "FAC-W01",
+   "destinationFacilityId": "FAC-D01",
+   "status": "in_transit",
+   "packageIds": [
+    "PKG-001",
+    "PKG-002",
+    "PKG-003",
+    "PKG-004"
+   ],
+   "receivedPackageIds": [],
+   "orderId": "ORD-01",
+   "allocationId": "ALC-01",
+   "driverId": "DRV-01",
+   "truckId": "TRK-01",
+   "dispatchedAt": "2026-11-28T02:55:00Z",
+   "expectedAt": "2026-11-29T04:30:00Z",
+   "receivedAt": null,
+   "createdBy": null,
+   "pickupStartedAt": null,
+   "pickedUpAt": null,
+   "journeyId": null,
+   "arrivedAt": null,
+   "receivedBy": null,
+   "writtenOffPackageIds": null,
+   "lossCaseId": null
+  },
+  "source": {
+   "id": "FAC-W01",
+   "organizationId": "ORG-W01",
+   "name": "Bhiwandi Storage Hub",
+   "stateCode": "MH",
+   "city": "Bhiwandi",
+   "capacityCartons": 2000
+  },
+  "destination": {
+   "id": "FAC-D01",
+   "organizationId": "ORG-D01",
+   "name": "Bengaluru Depot",
+   "stateCode": "KA",
+   "city": "Bengaluru",
+   "capacityCartons": 800
+  },
+  "batchIds": [
+   "BAT-01"
+  ],
+  "driver": {
+   "id": "DRV-01",
+   "userId": "USR-DRV01",
+   "displayName": "Imran Shaikh (demo)",
+   "demoLicenseRef": "DEMO-DL-0001",
+   "verificationStatus": "submitted",
+   "available": false,
+   "truckId": "TRK-01"
+  },
+  "truck": {
+   "id": "TRK-01",
+   "driverId": "DRV-01",
+   "registrationNo": "MH-12-DEMO-0001",
+   "vehicleType": "Insulated box truck",
+   "capacityCartons": 4,
+   "available": false,
+   "activeShipmentId": "SHP-01",
+   "refrigerated": true
+  },
+  "journey": {
+   "id": "JRN-01",
+   "shipmentId": "SHP-01",
+   "routeId": "RTE-01",
+   "driverId": "DRV-01",
+   "truckId": "TRK-01",
+   "status": "moving",
+   "progressPct": 42.0,
+   "speedKph": 46.0,
+   "clockMultiplier": 1.0,
+   "trackingActive": true,
+   "offRoute": false,
+   "sequence": 128,
+   "updatedAt": "2026-11-28T04:28:00Z",
+   "startedAt": "2026-11-28T02:55:00Z",
+   "endedAt": null,
+   "allocationId": null,
+   "sourceFacilityId": null,
+   "destinationFacilityId": null,
+   "leg": null,
+   "pickedUpAt": null,
+   "simulated": null,
+   "simulatorVersion": null,
+   "arrivedAt": null,
+   "completedAt": null
+  }
+ },
+ {
+  "shipment": {
+   "id": "SHP-02",
+   "leg": "manufacturer_to_warehouse",
+   "sourceFacilityId": "FAC-M01",
+   "destinationFacilityId": "FAC-W01",
+   "status": "in_transit",
+   "packageIds": [
+    "PKG-013",
+    "PKG-014",
+    "PKG-015",
+    "PKG-016",
+    "PKG-017",
+    "PKG-018"
+   ],
+   "receivedPackageIds": [],
+   "orderId": null,
+   "allocationId": null,
+   "driverId": null,
+   "truckId": null,
+   "dispatchedAt": "2026-11-27T06:30:00Z",
+   "expectedAt": "2026-11-29T04:30:00Z",
+   "receivedAt": null,
+   "createdBy": null,
+   "pickupStartedAt": null,
+   "pickedUpAt": null,
+   "journeyId": null,
+   "arrivedAt": null,
+   "receivedBy": null,
+   "writtenOffPackageIds": null,
+   "lossCaseId": null
+  },
+  "source": {
+   "id": "FAC-M01",
+   "organizationId": "ORG-M01",
+   "name": "Pune Plant 1",
+   "stateCode": "MH",
+   "city": "Pune",
+   "capacityCartons": 500
+  },
+  "destination": {
+   "id": "FAC-W01",
+   "organizationId": "ORG-W01",
+   "name": "Bhiwandi Storage Hub",
+   "stateCode": "MH",
+   "city": "Bhiwandi",
+   "capacityCartons": 2000
+  },
+  "batchIds": [
+   "BAT-02"
+  ],
+  "driver": null,
+  "truck": null,
+  "journey": null
+ },
+ {
+  "shipment": {
+   "id": "SHP-06",
+   "leg": "distributor_to_pharmacy",
+   "sourceFacilityId": "FAC-D01",
+   "destinationFacilityId": "FAC-P01",
+   "status": "received",
+   "packageIds": [
+    "PKG-024"
+   ],
+   "receivedPackageIds": [
+    "PKG-024"
+   ],
+   "orderId": "ORD-02",
+   "allocationId": "ALC-03",
+   "driverId": "DRV-01",
+   "truckId": "TRK-01",
+   "dispatchedAt": "2026-11-10T00:30:00Z",
+   "expectedAt": null,
+   "receivedAt": "2026-11-10T04:30:00Z",
+   "createdBy": null,
+   "pickupStartedAt": null,
+   "pickedUpAt": null,
+   "journeyId": null,
+   "arrivedAt": null,
+   "receivedBy": null,
+   "writtenOffPackageIds": null,
+   "lossCaseId": null
+  },
+  "source": {
+   "id": "FAC-D01",
+   "organizationId": "ORG-D01",
+   "name": "Bengaluru Depot",
+   "stateCode": "KA",
+   "city": "Bengaluru",
+   "capacityCartons": 800
+  },
+  "destination": {
+   "id": "FAC-P01",
+   "organizationId": "ORG-P01",
+   "name": "Mysuru Store",
+   "stateCode": "KA",
+   "city": "Mysuru",
+   "capacityCartons": 60
+  },
+  "batchIds": [
+   "BAT-04"
+  ],
+  "driver": {
+   "id": "DRV-01",
+   "userId": "USR-DRV01",
+   "displayName": "Imran Shaikh (demo)",
+   "demoLicenseRef": "DEMO-DL-0001",
+   "verificationStatus": "submitted",
+   "available": false,
+   "truckId": "TRK-01"
+  },
+  "truck": {
+   "id": "TRK-01",
+   "driverId": "DRV-01",
+   "registrationNo": "MH-12-DEMO-0001",
+   "vehicleType": "Insulated box truck",
+   "capacityCartons": 4,
+   "available": false,
+   "activeShipmentId": "SHP-01",
+   "refrigerated": true
+  },
+  "journey": {
+   "id": "JRN-03",
+   "shipmentId": "SHP-06",
+   "routeId": "RTE-02",
+   "driverId": "DRV-01",
+   "truckId": "TRK-01",
+   "status": "completed",
+   "progressPct": 100.0,
+   "speedKph": 0.0,
+   "clockMultiplier": 1.0,
+   "trackingActive": false,
+   "offRoute": false,
+   "sequence": 96,
+   "updatedAt": "2026-11-10T04:30:00Z",
+   "startedAt": "2026-11-10T00:30:00Z",
+   "endedAt": "2026-11-10T04:30:00Z",
+   "allocationId": null,
+   "sourceFacilityId": null,
+   "destinationFacilityId": null,
+   "leg": null,
+   "pickedUpAt": null,
+   "simulated": null,
+   "simulatorVersion": null,
+   "arrivedAt": null,
+   "completedAt": null
+  }
+ },
+ {
+  "shipment": {
+   "id": "SHP-03",
+   "leg": "manufacturer_to_warehouse",
+   "sourceFacilityId": "FAC-M01",
+   "destinationFacilityId": "FAC-W01",
+   "status": "received",
+   "packageIds": [
+    "PKG-001",
+    "PKG-002",
+    "PKG-003",
+    "PKG-004",
+    "PKG-005",
+    "PKG-006",
+    "PKG-007",
+    "PKG-008",
+    "PKG-009",
+    "PKG-010",
+    "PKG-011",
+    "PKG-012"
+   ],
+   "receivedPackageIds": [
+    "PKG-001",
+    "PKG-002",
+    "PKG-003",
+    "PKG-004",
+    "PKG-005",
+    "PKG-006",
+    "PKG-007",
+    "PKG-008",
+    "PKG-009",
+    "PKG-010",
+    "PKG-011",
+    "PKG-012"
+   ],
+   "orderId": null,
+   "allocationId": null,
+   "driverId": null,
+   "truckId": null,
+   "dispatchedAt": "2026-10-07T00:00:00Z",
+   "expectedAt": null,
+   "receivedAt": "2026-10-08T06:00:00Z",
+   "createdBy": null,
+   "pickupStartedAt": null,
+   "pickedUpAt": null,
+   "journeyId": null,
+   "arrivedAt": null,
+   "receivedBy": null,
+   "writtenOffPackageIds": null,
+   "lossCaseId": null
+  },
+  "source": {
+   "id": "FAC-M01",
+   "organizationId": "ORG-M01",
+   "name": "Pune Plant 1",
+   "stateCode": "MH",
+   "city": "Pune",
+   "capacityCartons": 500
+  },
+  "destination": {
+   "id": "FAC-W01",
+   "organizationId": "ORG-W01",
+   "name": "Bhiwandi Storage Hub",
+   "stateCode": "MH",
+   "city": "Bhiwandi",
+   "capacityCartons": 2000
+  },
+  "batchIds": [
+   "BAT-01"
+  ],
+  "driver": null,
+  "truck": null,
+  "journey": null
+ },
+ {
+  "shipment": {
+   "id": "SHP-05",
+   "leg": "warehouse_to_distributor",
+   "sourceFacilityId": "FAC-W01",
+   "destinationFacilityId": "FAC-D01",
+   "status": "received",
+   "packageIds": [
+    "PKG-024",
+    "PKG-025",
+    "PKG-026",
+    "PKG-027"
+   ],
+   "receivedPackageIds": [
+    "PKG-024",
+    "PKG-025",
+    "PKG-026",
+    "PKG-027"
+   ],
+   "orderId": "ORD-04",
+   "allocationId": "ALC-02",
+   "driverId": "DRV-01",
+   "truckId": "TRK-01",
+   "dispatchedAt": "2026-01-08T05:00:00Z",
+   "expectedAt": null,
+   "receivedAt": "2026-01-10T09:00:00Z",
+   "createdBy": null,
+   "pickupStartedAt": null,
+   "pickedUpAt": null,
+   "journeyId": null,
+   "arrivedAt": null,
+   "receivedBy": null,
+   "writtenOffPackageIds": null,
+   "lossCaseId": null
+  },
+  "source": {
+   "id": "FAC-W01",
+   "organizationId": "ORG-W01",
+   "name": "Bhiwandi Storage Hub",
+   "stateCode": "MH",
+   "city": "Bhiwandi",
+   "capacityCartons": 2000
+  },
+  "destination": {
+   "id": "FAC-D01",
+   "organizationId": "ORG-D01",
+   "name": "Bengaluru Depot",
+   "stateCode": "KA",
+   "city": "Bengaluru",
+   "capacityCartons": 800
+  },
+  "batchIds": [
+   "BAT-04"
+  ],
+  "driver": {
+   "id": "DRV-01",
+   "userId": "USR-DRV01",
+   "displayName": "Imran Shaikh (demo)",
+   "demoLicenseRef": "DEMO-DL-0001",
+   "verificationStatus": "submitted",
+   "available": false,
+   "truckId": "TRK-01"
+  },
+  "truck": {
+   "id": "TRK-01",
+   "driverId": "DRV-01",
+   "registrationNo": "MH-12-DEMO-0001",
+   "vehicleType": "Insulated box truck",
+   "capacityCartons": 4,
+   "available": false,
+   "activeShipmentId": "SHP-01",
+   "refrigerated": true
+  },
+  "journey": {
+   "id": "JRN-02",
+   "shipmentId": "SHP-05",
+   "routeId": "RTE-01",
+   "driverId": "DRV-01",
+   "truckId": "TRK-01",
+   "status": "completed",
+   "progressPct": 100.0,
+   "speedKph": 0.0,
+   "clockMultiplier": 1.0,
+   "trackingActive": false,
+   "offRoute": false,
+   "sequence": 512,
+   "updatedAt": "2026-01-10T09:00:00Z",
+   "startedAt": "2026-01-08T05:00:00Z",
+   "endedAt": "2026-01-10T09:00:00Z",
+   "allocationId": null,
+   "sourceFacilityId": null,
+   "destinationFacilityId": null,
+   "leg": null,
+   "pickedUpAt": null,
+   "simulated": null,
+   "simulatorVersion": null,
+   "arrivedAt": null,
+   "completedAt": null
+  }
+ },
+ {
+  "shipment": {
+   "id": "SHP-04",
+   "leg": "manufacturer_to_warehouse",
+   "sourceFacilityId": "FAC-M01",
+   "destinationFacilityId": "FAC-W01",
+   "status": "received",
+   "packageIds": [
+    "PKG-024",
+    "PKG-025",
+    "PKG-026",
+    "PKG-027"
+   ],
+   "receivedPackageIds": [
+    "PKG-024",
+    "PKG-025",
+    "PKG-026",
+    "PKG-027"
+   ],
+   "orderId": null,
+   "allocationId": null,
+   "driverId": null,
+   "truckId": null,
+   "dispatchedAt": "2025-12-14T00:00:00Z",
+   "expectedAt": null,
+   "receivedAt": "2025-12-15T07:00:00Z",
+   "createdBy": null,
+   "pickupStartedAt": null,
+   "pickedUpAt": null,
+   "journeyId": null,
+   "arrivedAt": null,
+   "receivedBy": null,
+   "writtenOffPackageIds": null,
+   "lossCaseId": null
+  },
+  "source": {
+   "id": "FAC-M01",
+   "organizationId": "ORG-M01",
+   "name": "Pune Plant 1",
+   "stateCode": "MH",
+   "city": "Pune",
+   "capacityCartons": 500
+  },
+  "destination": {
+   "id": "FAC-W01",
+   "organizationId": "ORG-W01",
+   "name": "Bhiwandi Storage Hub",
+   "stateCode": "MH",
+   "city": "Bhiwandi",
+   "capacityCartons": 2000
+  },
+  "batchIds": [
+   "BAT-04"
+  ],
+  "driver": null,
+  "truck": null,
+  "journey": null
+ }
+]

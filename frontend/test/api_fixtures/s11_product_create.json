@@ -1,0 +1,51 @@
+{
+ "product": {
+  "id": "PRD-04",
+  "manufacturerId": "ORG-M01",
+  "name": "Demo Analgesic 25 mg tablets",
+  "category": "Analgesic (fictional)",
+  "strength": "25 mg",
+  "form": "Tablet",
+  "shelfLifeDays": 720,
+  "prescriptionRequired": true,
+  "storageProfileId": "SP-AMB",
+  "status": "draft",
+  "productCode": "DEMO-PRD-901",
+  "unitsPerCarton": 50,
+  "specVersion": 1,
+  "createdAt": "2026-11-28T04:31:10.000Z",
+  "updatedAt": "2026-11-28T04:31:10.000Z",
+  "retiredAt": null,
+  "legacy": false,
+  "batchCount": 0,
+  "versions": [
+   {
+    "id": "PRD-04__v1",
+    "productId": "PRD-04",
+    "version": 1,
+    "name": "Demo Analgesic 25 mg tablets",
+    "strength": "25 mg",
+    "form": "Tablet",
+    "category": "Analgesic (fictional)",
+    "storageProfileId": "SP-AMB",
+    "prescriptionRequired": true,
+    "unitsPerCarton": 50,
+    "shelfLifeDays": 720,
+    "createdAt": "2026-11-28T04:31:10.000Z",
+    "createdBy": "USR-M01",
+    "reason": "initial specification",
+    "immutable": true
+   }
+  ],
+  "history": [
+   {
+    "at": "2026-11-28T04:31:10.000Z",
+    "by": "USR-M01",
+    "action": "created",
+    "status": "draft"
+   }
+  ],
+  "batches": []
+ },
+ "auditEventId": "EVT-62"
+}

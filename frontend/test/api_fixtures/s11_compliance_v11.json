@@ -1,0 +1,128 @@
+{
+ "policyVersion": "demo-compliance-1.1",
+ "organizationId": "ORG-W01",
+ "role": "warehouse",
+ "assessedAt": "2026-12-01T23:28:47.150200+00:00",
+ "periodDays": 90,
+ "components": [
+  {
+   "component": "documents",
+   "label": "Document compliance",
+   "weight": 30,
+   "status": "confirmed_compliant",
+   "score": 100.0,
+   "evidence": 1,
+   "deductions": [],
+   "notes": [
+    "DOC-03 (warehouse_licence): no OCR assessment yet – judged on its review status only."
+   ],
+   "inputs": {
+    "requiredTypes": [
+     "warehouse_licence"
+    ]
+   },
+   "weightUsed": 30.0
+  },
+  {
+   "component": "inventory_custody",
+   "label": "Inventory & custody",
+   "weight": 25,
+   "status": "confirmed_compliant",
+   "score": 100.0,
+   "evidence": 16,
+   "deductions": [],
+   "notes": [],
+   "inputs": {
+    "cartonsHeld": 14,
+    "receiptsInPeriod": 2
+   },
+   "weightUsed": 25.0
+  },
+  {
+   "component": "transport_storage",
+   "label": "Transportation & storage",
+   "weight": 20,
+   "status": "violations_found",
+   "score": 70.0,
+   "evidence": 3,
+   "deductions": [
+    {
+     "points": 15,
+     "reason": "Humidity above illustrative limit in ambient store (ALT-02) – FAC-W01",
+     "refs": [
+      "ALT-02"
+     ]
+    },
+    {
+     "points": 15,
+     "reason": "Temperature excursion (simulated sensor) (ALT-15) – SHP-08",
+     "refs": [
+      "ALT-15"
+     ]
+    }
+   ],
+   "notes": [
+    "Route deviations are attributed to the driver, not to the organisation (no deduction)."
+   ],
+   "inputs": {
+    "journeysAsSender": 1,
+    "journeysAsReceiver": 0,
+    "facilitySensors": 2
+   },
+   "weightUsed": 20.0
+  },
+  {
+   "component": "blockchain_integrity",
+   "label": "Blockchain integrity",
+   "weight": 15,
+   "status": "confirmed_compliant",
+   "score": 100.0,
+   "evidence": 6,
+   "deductions": [],
+   "notes": [
+    "No cached integrity verification covering this organisation – event statuses only."
+   ],
+   "inputs": {
+    "confirmed": 6,
+    "pending": 0,
+    "failed": 0,
+    "mismatch": 0
+   },
+   "weightUsed": 15.0
+  },
+  {
+   "component": "role_specific",
+   "label": "Role-specific transactions",
+   "weight": 10,
+   "status": "confirmed_compliant",
+   "score": 100.0,
+   "evidence": 7,
+   "deductions": [],
+   "notes": [
+    "Evidence: shipments sent and received in the period."
+   ],
+   "inputs": {
+    "graphFindings": 0,
+    "outgoing": 3,
+    "incoming": 4,
+    "lateReceipts": 0
+   },
+   "weightUsed": 10.0
+  }
+ ],
+ "overallScore": 94.0,
+ "band": "higher_demo_compliance",
+ "reliability": "reliable",
+ "evidenceCoverage": 1.0,
+ "priorityFlags": [],
+ "priorityReview": false,
+ "weightsNote": "Weights of not-applicable or insufficient components are redistributed proportionally over the assessed components (weightUsed). Policy 1.1 keeps the 1.0 weights.",
+ "disclaimer": "Academic prototype policy with illustrative weights – not real government criteria. A low score never suspends an account automatically.",
+ "reviewAdjustments": [],
+ "previousAssessmentId": null,
+ "differencesFromPrevious": [
+  "First assessment of this organisation with this policy."
+ ],
+ "trigger": "manual",
+ "id": "ORG-W01__20261201232847__p11"
+}

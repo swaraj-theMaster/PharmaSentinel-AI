@@ -1,0 +1,5 @@
+{
+ "code": "forbidden",
+ "message": "Only the demo regulator can view the synthetic registry (organisations can never create or edit the registry entries their own documents are compared with).",
+ "correlationId": "req-1ee62d333e3b"
+}

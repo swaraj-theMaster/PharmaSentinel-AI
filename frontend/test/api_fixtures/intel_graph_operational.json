@@ -1,0 +1,247 @@
+{
+ "scope": "operational",
+ "ruleVersion": "graph-rules-1.1",
+ "computedAt": "2026-12-01T23:28:43.346088+00:00",
+ "counts": {
+  "nodes": 8,
+  "authorizedEdges": 6,
+  "observedEdges": 3,
+  "transfers": 8,
+  "weaklyConnectedComponents": 5,
+  "nonTrivialStronglyConnected": 0
+ },
+ "betweennessMethod": "exact",
+ "metrics": {
+  "ORG-D01": {
+   "type": "distributor",
+   "name": "Deccan Demo Distributors",
+   "inDegree": 1,
+   "outDegree": 1,
+   "unitsIn": 1200,
+   "unitsOut": 100,
+   "transfersIn": 3,
+   "transfersOut": 1,
+   "degreeCentrality": 0.2857,
+   "betweenness": 0.0476,
+   "authorizedPartners": 2
+  },
+  "ORG-D02": {
+   "type": "distributor",
+   "name": "Coromandel Demo Distributors",
+   "inDegree": 0,
+   "outDegree": 0,
+   "unitsIn": 0,
+   "unitsOut": 0,
+   "transfersIn": 0,
+   "transfersOut": 0,
+   "degreeCentrality": 0.0,
+   "betweenness": 0.0,
+   "authorizedPartners": 2
+  },
+  "ORG-M01": {
+   "type": "manufacturer",
+   "name": "Sentinel Demo Pharmaceuticals",
+   "inDegree": 0,
+   "outDegree": 1,
+   "unitsIn": 0,
+   "unitsOut": 3200,
+   "transfersIn": 0,
+   "transfersOut": 4,
+   "degreeCentrality": 0.1429,
+   "betweenness": 0.0,
+   "authorizedPartners": 1
+  },
+  "ORG-M02": {
+   "type": "manufacturer",
+   "name": "Gujarat Demo Formulations",
+   "inDegree": 0,
+   "outDegree": 0,
+   "unitsIn": 0,
+   "unitsOut": 0,
+   "transfersIn": 0,
+   "transfersOut": 0,
+   "degreeCentrality": 0.0,
+   "betweenness": 0.0,
+   "authorizedPartners": 1
+  },
+  "ORG-M03": {
+   "type": "manufacturer",
+   "name": "Fixture Demo Labs",
+   "inDegree": 0,
+   "outDegree": 0,
+   "unitsIn": 0,
+   "unitsOut": 0,
+   "transfersIn": 0,
+   "transfersOut": 0,
+   "degreeCentrality": 0.0,
+   "betweenness": 0.0,
+   "authorizedPartners": 0
+  },
+  "ORG-P01": {
+   "type": "pharmacy",
+   "name": "Demo Community Pharmacy",
+   "inDegree": 1,
+   "outDegree": 0,
+   "unitsIn": 100,
+   "unitsOut": 0,
+   "transfersIn": 1,
+   "transfersOut": 0,
+   "degreeCentrality": 0.1429,
+   "betweenness": 0.0,
+   "authorizedPartners": 1
+  },
+  "ORG-P02": {
+   "type": "pharmacy",
+   "name": "Capital Demo Pharmacy",
+   "inDegree": 0,
+   "outDegree": 0,
+   "unitsIn": 0,
+   "unitsOut": 0,
+   "transfersIn": 0,
+   "transfersOut": 0,
+   "degreeCentrality": 0.0,
+   "betweenness": 0.0,
+   "authorizedPartners": 1
+  },
+  "ORG-W01": {
+   "type": "warehouse",
+   "name": "Western Demo Storage Hub",
+   "inDegree": 1,
+   "outDegree": 1,
+   "unitsIn": 3200,
+   "unitsOut": 1200,
+   "transfersIn": 4,
+   "transfersOut": 3,
+   "degreeCentrality": 0.2857,
+   "betweenness": 0.0476,
+   "authorizedPartners": 4
+  }
+ },
+ "weaklyConnected": [
+  {
+   "members": [
+    "ORG-D01",
+    "ORG-M01",
+    "ORG-P01",
+    "ORG-W01"
+   ]
+  },
+  {
+   "members": [
+    "ORG-D02"
+   ]
+  },
+  {
+   "members": [
+    "ORG-M02"
+   ]
+  },
+  {
+   "members": [
+    "ORG-M03"
+   ]
+  },
+  {
+   "members": [
+    "ORG-P02"
+   ]
+  }
+ ],
+ "stronglyConnected": [],
+ "findings": [],
+ "notes": [
+  {
+   "kind": "high_connectivity",
+   "nodes": [
+    "ORG-D01"
+   ],
+   "edges": [],
+   "refs": [],
+   "text": "ORG-D01 (distributor) is among the most connected organisations (degree centrality 0.2857); all its observed transfers follow authorised links. High connectivity alone is not suspicious – no finding."
+  },
+  {
+   "kind": "high_connectivity",
+   "nodes": [
+    "ORG-W01"
+   ],
+   "edges": [],
+   "refs": [],
+   "text": "ORG-W01 (warehouse) is among the most connected organisations (degree centrality 0.2857); all its observed transfers follow authorised links. High connectivity alone is not suspicious – no finding."
+  },
+  {
+   "kind": "high_connectivity",
+   "nodes": [
+    "ORG-M01"
+   ],
+   "edges": [],
+   "refs": [],
+   "text": "ORG-M01 (manufacturer) is among the most connected organisations (degree centrality 0.1429); all its observed transfers follow authorised links. High connectivity alone is not suspicious – no finding."
+  }
+ ],
+ "edges": [
+  {
+   "from": "ORG-D01",
+   "to": "ORG-P01",
+   "transfers": 1,
+   "units": 100,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "SHP-06"
+   ]
+  },
+  {
+   "from": "ORG-M01",
+   "to": "ORG-W01",
+   "transfers": 4,
+   "units": 3200,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "SHP-02",
+    "SHP-03",
+    "SHP-04",
+    "SHP-07"
+   ]
+  },
+  {
+   "from": "ORG-W01",
+   "to": "ORG-D01",
+   "transfers": 3,
+   "units": 1200,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "SHP-01",
+    "SHP-05",
+    "SHP-08"
+   ]
+  }
+ ],
+ "authorized": [
+  {
+   "from": "ORG-D01",
+   "to": "ORG-P01"
+  },
+  {
+   "from": "ORG-D02",
+   "to": "ORG-P02"
+  },
+  {
+   "from": "ORG-M01",
+   "to": "ORG-W01"
+  },
+  {
+   "from": "ORG-M02",
+   "to": "ORG-W01"
+  },
+  {
+   "from": "ORG-W01",
+   "to": "ORG-D01"
+  },
+  {
+   "from": "ORG-W01",
+   "to": "ORG-D02"
+  }
+ ]
+}

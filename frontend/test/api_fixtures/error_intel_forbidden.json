@@ -1,0 +1,5 @@
+{
+ "code": "forbidden",
+ "message": "Only the regulator can use this view.",
+ "correlationId": "req-e1dcd6ff6b8f"
+}

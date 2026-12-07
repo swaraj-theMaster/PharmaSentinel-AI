@@ -1,0 +1,40 @@
+[
+ {
+  "id": "TRQ-01",
+  "orderId": "ORD-01",
+  "sourceFacilityId": "FAC-W01",
+  "destinationFacilityId": "FAC-D01",
+  "totalCartons": 6,
+  "remainingCartons": 2,
+  "status": "partially_allocated",
+  "createdAt": "2026-11-26T09:30:00Z",
+  "packageIds": [
+   "PKG-001",
+   "PKG-002",
+   "PKG-003",
+   "PKG-004",
+   "PKG-005",
+   "PKG-006"
+  ],
+  "requiresColdChain": false,
+  "leg": "warehouse_to_distributor"
+ },
+ {
+  "id": "TRQ-02",
+  "orderId": "ORD-04",
+  "sourceFacilityId": "FAC-W01",
+  "destinationFacilityId": "FAC-D01",
+  "totalCartons": 4,
+  "remainingCartons": 0,
+  "status": "filled",
+  "createdAt": "2026-01-06T08:00:00Z",
+  "packageIds": [
+   "PKG-024",
+   "PKG-025",
+   "PKG-026",
+   "PKG-027"
+  ],
+  "requiresColdChain": false,
+  "leg": "warehouse_to_distributor"
+ }
+]

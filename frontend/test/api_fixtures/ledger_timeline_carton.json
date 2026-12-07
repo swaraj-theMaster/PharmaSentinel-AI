@@ -1,0 +1,49 @@
+{
+ "ref": "QR-PKG-038",
+ "items": [
+  {
+   "id": "0x1adf71cd656c052c6d81a7bbf4d5455756e97cf5ba2d14597c7343fb722a115e",
+   "eventKey": "CARTONS_REGISTERED|BAT-06",
+   "eventType": "CARTONS_REGISTERED",
+   "label": "Cartons registered",
+   "origin": "native",
+   "entityType": "BATCH",
+   "entityId": "BAT-06",
+   "refs": [
+    "BAT-06",
+    "PKG-038",
+    "PKG-039",
+    "QR-PKG-038",
+    "QR-PKG-039"
+   ],
+   "cartonIds": [
+    "PKG-038",
+    "PKG-039"
+   ],
+   "operationTime": "2026-11-28T04:31:00+00:00",
+   "createdAt": "2026-11-28T04:31:00+00:00",
+   "status": "confirmed",
+   "statusText": "Protected on the blockchain",
+   "payloadHash": "0x0fbd8663e0f01174c3ccac5e705ff2af93542c9c67e9297812a69a95ffef01e7",
+   "sequence": 11,
+   "attempts": 1,
+   "lastError": null,
+   "recovered": false,
+   "tx": {
+    "hash": "0x66f6047438664249057cebeada09e9ce4493fba7d8acfb2bb9832aefeb81eabf",
+    "blockNumber": 2,
+    "blockHash": "0x1a9bf54a2c5558ea0c268c4843e67db8ec9e1181f95129fb043d84e5f784e34d",
+    "logIndex": 10,
+    "contractAddress": "0x54aB702c48Cb4BdcD55eb23Ce7388832f1A532FD",
+    "chainId": 31337,
+    "network": "anvil-test",
+    "gasUsed": 1375828,
+    "effectiveGasPrice": 0,
+    "feeWei": 0,
+    "confirmedAt": "2026-12-01T23:27:58.689892+00:00",
+    "submittedAt": null,
+    "sequence": 11
+   }
+  }
+ ]
+}

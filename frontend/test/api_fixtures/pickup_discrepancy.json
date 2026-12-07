@@ -1,0 +1,16 @@
+{
+ "discrepancy": {
+  "number": 1,
+  "kind": "damaged",
+  "label": "Damaged carton",
+  "note": "Fixture: one box corner is crushed.",
+  "packageIds": [
+   "PKG-010"
+  ],
+  "at": "2026-11-28T04:30:35Z",
+  "by": "USR-DRV03",
+  "alertId": "ALT-13"
+ },
+ "alertId": "ALT-13",
+ "auditEventId": "EVT-37"
+}

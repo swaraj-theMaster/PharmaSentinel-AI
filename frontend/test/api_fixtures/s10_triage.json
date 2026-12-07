@@ -1,0 +1,770 @@
+{
+ "items": [
+  {
+   "source": "alert",
+   "id": "ALT-20",
+   "evidenceType": "compliance_warning",
+   "evidenceLabel": "Compliance warning (academic policy, not an official violation)",
+   "title": "Compliance priority review – ORG-M01",
+   "severity": "high",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-M01"
+   ],
+   "stateCodes": [
+    "MH"
+   ],
+   "shipmentId": null,
+   "entityType": "organization",
+   "entityId": "ORG-M01",
+   "raisedAt": "2026-12-01T23:28:43.633Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-03T23:28:43.633Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-20",
+   "linkedRecords": []
+  },
+  {
+   "source": "finding",
+   "id": "FND-E96BB7CB1A3583B3",
+   "evidenceType": "compliance_warning",
+   "evidenceLabel": "Compliance warning (academic policy, not an official violation)",
+   "title": "Compliance priority review – ORG-M01",
+   "severity": "high",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-M01"
+   ],
+   "stateCodes": [
+    "MH"
+   ],
+   "shipmentId": null,
+   "entityType": "organization",
+   "entityId": "ORG-M01",
+   "raisedAt": "2026-12-01T23:28:43.616Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-03T23:28:43.616Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [
+    "ALT-16"
+   ],
+   "aiGenerated": false,
+   "correlationGroup": "finding:FND-E96BB7CB1A3583B3",
+   "linkedRecords": [
+    "alert:ALT-16"
+   ]
+  },
+  {
+   "source": "alert",
+   "id": "ALT-16",
+   "evidenceType": "blockchain_integrity",
+   "evidenceLabel": "Blockchain integrity discrepancy",
+   "title": "Integrity mismatch on PKG-038: database differs from blockchain evidence",
+   "severity": "high",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-M01"
+   ],
+   "stateCodes": [
+    "MH"
+   ],
+   "shipmentId": null,
+   "entityType": "package",
+   "entityId": "PKG-038",
+   "raisedAt": "2026-12-01T23:27:59.461Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-03T23:27:59.461Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "finding:FND-E96BB7CB1A3583B3",
+   "linkedRecords": [
+    "finding:FND-E96BB7CB1A3583B3"
+   ]
+  },
+  {
+   "source": "alert",
+   "id": "ALT-15",
+   "evidenceType": "storage",
+   "evidenceLabel": "Temperature excursion",
+   "title": "Temperature excursion (simulated sensor)",
+   "severity": "high",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-W01",
+    "ORG-D01",
+    "ORG-M01"
+   ],
+   "stateCodes": [
+    "KA",
+    "MH"
+   ],
+   "shipmentId": "SHP-08",
+   "entityType": "device",
+   "entityId": "DEV-JRN-04",
+   "raisedAt": "2026-11-28T04:30:11.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-11-30T04:30:11.000Z",
+   "overdue": true,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "finding:FND-6A764B326C6A5A47",
+   "linkedRecords": [
+    "alert:ALT-18",
+    "alert:ALT-13",
+    "finding:FND-6A764B326C6A5A47"
+   ]
+  },
+  {
+   "source": "alert",
+   "id": "ALT-08",
+   "evidenceType": "prescription",
+   "evidenceLabel": "Refused dispensing attempt (prescription rule)",
+   "title": "Dispensing blocked: quantity exceeds prescription",
+   "severity": "high",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-P01"
+   ],
+   "stateCodes": [
+    "KA"
+   ],
+   "shipmentId": null,
+   "entityType": "prescription",
+   "entityId": "[withheld]",
+   "raisedAt": "2026-11-28T01:30:00.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-11-30T01:30:00.000Z",
+   "overdue": true,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-08",
+   "linkedRecords": []
+  },
+  {
+   "source": "alert",
+   "id": "ALT-19",
+   "evidenceType": "ml_anomaly",
+   "evidenceLabel": "Statistical ML anomaly (not proof)",
+   "title": "Statistical anomaly – pharmacy week ORG-P01@2026-12-01",
+   "severity": "medium",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-P01"
+   ],
+   "stateCodes": [
+    "KA"
+   ],
+   "shipmentId": null,
+   "entityType": "pharmacy_week",
+   "entityId": "ORG-P01@2026-12-01",
+   "raisedAt": "2026-12-01T23:28:42.214Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-06T23:28:42.214Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "finding:FND-2AD52BF570123345",
+   "linkedRecords": [
+    "finding:FND-2AD52BF570123345"
+   ]
+  },
+  {
+   "source": "finding",
+   "id": "FND-2AD52BF570123345",
+   "evidenceType": "ml_anomaly",
+   "evidenceLabel": "Statistical ML anomaly (not proof)",
+   "title": "Statistical anomaly – pharmacy week ORG-P01@2026-12-01",
+   "severity": "medium",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-P01"
+   ],
+   "stateCodes": [
+    "KA"
+   ],
+   "shipmentId": null,
+   "entityType": "pharmacy_week",
+   "entityId": "ORG-P01@2026-12-01",
+   "raisedAt": "2026-12-01T23:28:42.183Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-06T23:28:42.183Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [
+    "ORG-P01"
+   ],
+   "aiGenerated": true,
+   "correlationGroup": "finding:FND-2AD52BF570123345",
+   "linkedRecords": [
+    "alert:ALT-19"
+   ]
+  },
+  {
+   "source": "alert",
+   "id": "ALT-18",
+   "evidenceType": "ml_anomaly",
+   "evidenceLabel": "Statistical ML anomaly (not proof)",
+   "title": "Statistical anomaly – shipment SHP-08",
+   "severity": "medium",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-D01",
+    "ORG-W01"
+   ],
+   "stateCodes": [
+    "KA",
+    "MH"
+   ],
+   "shipmentId": "SHP-08",
+   "entityType": "shipment",
+   "entityId": "SHP-08",
+   "raisedAt": "2026-12-01T23:28:41.827Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-06T23:28:41.827Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "finding:FND-6A764B326C6A5A47",
+   "linkedRecords": [
+    "alert:ALT-13",
+    "alert:ALT-15",
+    "finding:FND-6A764B326C6A5A47"
+   ]
+  },
+  {
+   "source": "finding",
+   "id": "FND-6A764B326C6A5A47",
+   "evidenceType": "ml_anomaly",
+   "evidenceLabel": "Statistical ML anomaly (not proof)",
+   "title": "Statistical anomaly – shipment SHP-08",
+   "severity": "medium",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-D01",
+    "ORG-W01"
+   ],
+   "stateCodes": [
+    "KA",
+    "MH"
+   ],
+   "shipmentId": "SHP-08",
+   "entityType": "shipment",
+   "entityId": "SHP-08",
+   "raisedAt": "2026-12-01T23:28:41.812Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-06T23:28:41.812Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [
+    "JRN-04",
+    "PKG-007",
+    "PKG-008",
+    "PKG-009",
+    "PKG-010",
+    "SHP-08"
+   ],
+   "aiGenerated": true,
+   "correlationGroup": "finding:FND-6A764B326C6A5A47",
+   "linkedRecords": [
+    "alert:ALT-18",
+    "alert:ALT-13",
+    "alert:ALT-15"
+   ]
+  },
+  {
+   "source": "alert",
+   "id": "ALT-17",
+   "evidenceType": "ocr_registry",
+   "evidenceLabel": "OCR registry mismatch (not proof of forgery)",
+   "title": "OCR registry mismatch – DOC-13",
+   "severity": "medium",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-M01"
+   ],
+   "stateCodes": [
+    "MH"
+   ],
+   "shipmentId": null,
+   "entityType": "document",
+   "entityId": "DOC-13",
+   "raisedAt": "2026-12-01T23:28:41.434Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-06T23:28:41.434Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "finding:FND-091A7D9AC7F8430C",
+   "linkedRecords": [
+    "finding:FND-091A7D9AC7F8430C"
+   ]
+  },
+  {
+   "source": "finding",
+   "id": "FND-091A7D9AC7F8430C",
+   "evidenceType": "ocr_registry",
+   "evidenceLabel": "OCR registry mismatch (not proof of forgery)",
+   "title": "OCR registry mismatch – DOC-13",
+   "severity": "medium",
+   "triageStatus": "acknowledged",
+   "sourceStatus": "acknowledged",
+   "organizationIds": [
+    "ORG-M01"
+   ],
+   "stateCodes": [
+    "MH"
+   ],
+   "shipmentId": null,
+   "entityType": "document",
+   "entityId": "DOC-13",
+   "raisedAt": "2026-12-01T23:28:41.420Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-06T23:28:41.420Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [
+    "DOC-13"
+   ],
+   "aiGenerated": false,
+   "correlationGroup": "finding:FND-091A7D9AC7F8430C",
+   "linkedRecords": [
+    "alert:ALT-17"
+   ]
+  },
+  {
+   "source": "alert",
+   "id": "ALT-14",
+   "evidenceType": "delay",
+   "evidenceLabel": "Delivery delay",
+   "title": "Journey problem: Traffic / road closed",
+   "severity": "medium",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-W01",
+    "ORG-D01",
+    "ORG-M01"
+   ],
+   "stateCodes": [
+    "KA",
+    "MH"
+   ],
+   "shipmentId": null,
+   "entityType": "journey",
+   "entityId": "JRN-04",
+   "raisedAt": "2026-11-28T04:30:41.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-03T04:30:41.000Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-14",
+   "linkedRecords": []
+  },
+  {
+   "source": "alert",
+   "id": "ALT-13",
+   "evidenceType": "scan_mismatch",
+   "evidenceLabel": "Delivery discrepancy",
+   "title": "Pickup problem: damaged carton",
+   "severity": "medium",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-W01",
+    "ORG-D01",
+    "ORG-M01"
+   ],
+   "stateCodes": [
+    "KA",
+    "MH"
+   ],
+   "shipmentId": "SHP-08",
+   "entityType": "shipment",
+   "entityId": "SHP-08",
+   "raisedAt": "2026-11-28T04:30:35.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-03T04:30:35.000Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "finding:FND-6A764B326C6A5A47",
+   "linkedRecords": [
+    "alert:ALT-18",
+    "alert:ALT-15",
+    "finding:FND-6A764B326C6A5A47"
+   ]
+  },
+  {
+   "source": "alert",
+   "id": "ALT-11",
+   "evidenceType": "certificate",
+   "evidenceLabel": "Document / certificate",
+   "title": "Manufacturing licence correction requested",
+   "severity": "medium",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-M01"
+   ],
+   "stateCodes": [
+    "MH"
+   ],
+   "shipmentId": null,
+   "entityType": "document",
+   "entityId": "DOC-02",
+   "raisedAt": "2026-11-28T04:30:23.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-03T04:30:23.000Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-11",
+   "linkedRecords": []
+  },
+  {
+   "source": "alert",
+   "id": "ALT-01",
+   "evidenceType": "delay",
+   "evidenceLabel": "Delivery delay",
+   "title": "Shipment SHP-01 is running behind the demo schedule",
+   "severity": "medium",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-W01",
+    "ORG-D01",
+    "ORG-M01"
+   ],
+   "stateCodes": [
+    "KA",
+    "MH"
+   ],
+   "shipmentId": "SHP-01",
+   "entityType": "shipment",
+   "entityId": "SHP-01",
+   "raisedAt": "2026-11-28T04:05:00.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-03T04:05:00.000Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-01",
+   "linkedRecords": []
+  },
+  {
+   "source": "alert",
+   "id": "ALT-02",
+   "evidenceType": "storage",
+   "evidenceLabel": "Humidity excursion",
+   "title": "Humidity above illustrative limit in ambient store",
+   "severity": "medium",
+   "triageStatus": "acknowledged",
+   "sourceStatus": "acknowledged",
+   "organizationIds": [
+    "ORG-W01"
+   ],
+   "stateCodes": [
+    "MH"
+   ],
+   "shipmentId": null,
+   "entityType": "facility",
+   "entityId": "FAC-W01",
+   "raisedAt": "2026-11-28T03:50:00.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-03T03:50:00.000Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-02",
+   "linkedRecords": []
+  },
+  {
+   "source": "alert",
+   "id": "ALT-06",
+   "evidenceType": "certificate",
+   "evidenceLabel": "Document / certificate",
+   "title": "Licence for Gujarat Demo Formulations expires in 20 days",
+   "severity": "medium",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-M02"
+   ],
+   "stateCodes": [
+    "GJ"
+   ],
+   "shipmentId": null,
+   "entityType": "document",
+   "entityId": "DOC-06",
+   "raisedAt": "2026-11-26T04:30:00.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-01T04:30:00.000Z",
+   "overdue": true,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-06",
+   "linkedRecords": []
+  },
+  {
+   "source": "alert",
+   "id": "ALT-09",
+   "evidenceType": "route_deviation",
+   "evidenceLabel": "Route deviation",
+   "title": "Route deviation reported for a Chennai delivery",
+   "severity": "medium",
+   "triageStatus": "resolved",
+   "sourceStatus": "resolved",
+   "organizationIds": [
+    "ORG-D02"
+   ],
+   "stateCodes": [
+    "TN"
+   ],
+   "shipmentId": "SHP-D02-07",
+   "entityType": "shipment",
+   "entityId": "SHP-D02-07",
+   "raisedAt": "2026-11-23T04:30:00.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-11-28T04:30:00.000Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-09",
+   "linkedRecords": []
+  },
+  {
+   "source": "alert",
+   "id": "ALT-12",
+   "evidenceType": "certificate",
+   "evidenceLabel": "Document / certificate",
+   "title": "New account application",
+   "severity": "low",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-M03"
+   ],
+   "stateCodes": [
+    "MH"
+   ],
+   "shipmentId": null,
+   "entityType": "account_application",
+   "entityId": "DCbox0BpMaImwcKSSELXSdOZwCC5",
+   "raisedAt": "2026-11-28T04:30:29.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-08T04:30:29.000Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-12",
+   "linkedRecords": []
+  },
+  {
+   "source": "alert",
+   "id": "ALT-05",
+   "evidenceType": "device",
+   "evidenceLabel": "Sensor offline",
+   "title": "Sensor DEV-D01-AMB has not reported recently",
+   "severity": "low",
+   "triageStatus": "acknowledged",
+   "sourceStatus": "acknowledged",
+   "organizationIds": [
+    "ORG-D01"
+   ],
+   "stateCodes": [
+    "KA"
+   ],
+   "shipmentId": null,
+   "entityType": "device",
+   "entityId": "DEV-D01-AMB",
+   "raisedAt": "2026-11-28T03:57:00.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-08T03:57:00.000Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-05",
+   "linkedRecords": []
+  },
+  {
+   "source": "alert",
+   "id": "ALT-04",
+   "evidenceType": "pending_dispatch",
+   "evidenceLabel": "Pending dispatch",
+   "title": "Batch BAT-03 has not been dispatched",
+   "severity": "low",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-M01"
+   ],
+   "stateCodes": [
+    "MH"
+   ],
+   "shipmentId": null,
+   "entityType": "batch",
+   "entityId": "BAT-03",
+   "raisedAt": "2026-11-27T20:30:00.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-07T20:30:00.000Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-04",
+   "linkedRecords": []
+  },
+  {
+   "source": "alert",
+   "id": "ALT-03",
+   "evidenceType": "expiry",
+   "evidenceLabel": "Expiry",
+   "title": "Batch BAT-04 expires within 60 days",
+   "severity": "low",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-D01",
+    "ORG-P01",
+    "ORG-M01"
+   ],
+   "stateCodes": [
+    "KA",
+    "MH"
+   ],
+   "shipmentId": null,
+   "entityType": "batch",
+   "entityId": "BAT-04",
+   "raisedAt": "2026-11-27T04:30:00.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-07T04:30:00.000Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-03",
+   "linkedRecords": []
+  },
+  {
+   "source": "alert",
+   "id": "ALT-10",
+   "evidenceType": "certificate",
+   "evidenceLabel": "Document / certificate",
+   "title": "Pharmacy registration awaiting documents",
+   "severity": "low",
+   "triageStatus": "new",
+   "sourceStatus": "open",
+   "organizationIds": [
+    "ORG-P02"
+   ],
+   "stateCodes": [
+    "DL"
+   ],
+   "shipmentId": null,
+   "entityType": "organization",
+   "entityId": "ORG-P02",
+   "raisedAt": "2026-11-25T04:30:00.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-12-05T04:30:00.000Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-10",
+   "linkedRecords": []
+  },
+  {
+   "source": "alert",
+   "id": "ALT-07",
+   "evidenceType": "scan_mismatch",
+   "evidenceLabel": "Delivery discrepancy",
+   "title": "Duplicate carton scan rejected during receipt",
+   "severity": "low",
+   "triageStatus": "resolved",
+   "sourceStatus": "resolved",
+   "organizationIds": [
+    "ORG-W01",
+    "ORG-D01"
+   ],
+   "stateCodes": [
+    "KA",
+    "MH"
+   ],
+   "shipmentId": "SHP-05",
+   "entityType": "shipment",
+   "entityId": "SHP-05",
+   "raisedAt": "2026-01-10T09:00:00.000Z",
+   "assignee": null,
+   "deadlineAt": "2026-01-20T09:00:00.000Z",
+   "overdue": false,
+   "caseIds": [],
+   "refs": [],
+   "aiGenerated": false,
+   "correlationGroup": "alert:ALT-07",
+   "linkedRecords": []
+  }
+ ],
+ "page": 1,
+ "size": 25,
+ "total": 24,
+ "correlatedIncidentGroups": 18,
+ "facets": {
+  "evidenceType": {
+   "compliance_warning": 2,
+   "blockchain_integrity": 1,
+   "storage": 2,
+   "prescription": 1,
+   "ml_anomaly": 4,
+   "ocr_registry": 2,
+   "delay": 2,
+   "scan_mismatch": 2,
+   "certificate": 4,
+   "route_deviation": 1,
+   "device": 1,
+   "pending_dispatch": 1,
+   "expiry": 1
+  },
+  "triageStatus": {
+   "new": 19,
+   "acknowledged": 3,
+   "resolved": 2
+  },
+  "severity": {
+   "high": 5,
+   "medium": 13,
+   "low": 6
+  }
+ },
+ "computedAt": "2026-12-01T23:28:45.434Z"
+}

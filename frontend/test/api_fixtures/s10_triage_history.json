@@ -1,0 +1,17 @@
+{
+ "items": [
+  {
+   "toStatus": "under_review",
+   "action": "start_review",
+   "sourceId": "ALT-05",
+   "at": "2026-11-28T04:31:03.000Z",
+   "reason": null,
+   "fromStatus": "acknowledged",
+   "id": "REV-0001",
+   "visibility": "regulator",
+   "byLabel": "CDSCO Regulator (demo)",
+   "by": "USR-R01",
+   "source": "alert"
+  }
+ ]
+}

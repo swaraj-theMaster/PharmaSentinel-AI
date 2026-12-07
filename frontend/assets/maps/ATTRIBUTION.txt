@@ -1,0 +1,10 @@
+India state and union-territory boundaries:
+"India State Boundaries (States/Admin2)" by DataMeet India community – https://github.com/datameet/maps
+(commit b3fbbde595310b397a55d718e0958ce249a4fa1f), a community derivative of Survey of India boundaries
+(states / UTs as of January 2020; Jammu & Kashmir and Ladakh updated as per the Survey of India map, 2021).
+Licence: Creative Commons Attribution 4.0 International – https://creativecommons.org/licenses/by/4.0/
+(DataMeet maps README: datasets are shared under CC BY 4.0 unless explicitly stated; repository code: MIT,
+see DATAMEET_LICENSE_MIT.txt).
+Changes made for PharmaSentinel AI: topology-aware simplification (mapshaper, 2 %), coordinates rounded to
+0.001 degrees, canonical state codes added. Simplified display map for an academic prototype – not an official
+Survey of India map; boundaries are not authoritative at this scale.

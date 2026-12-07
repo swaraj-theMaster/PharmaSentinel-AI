@@ -1,0 +1,48 @@
+{
+ "enabled": true,
+ "mode": "anvil",
+ "network": "anvil-test",
+ "consensus": "Anvil (single local dev node, instant mining)",
+ "expectedChainId": 31337,
+ "contractAddress": "0x54aB702c48Cb4BdcD55eb23Ce7388832f1A532FD",
+ "deployBlock": 1,
+ "deployTxHash": "0x25aeea8d103ecc94254e240e2df9d1663a5f4022c7d86505dd65d950666023c2",
+ "available": true,
+ "identityOk": true,
+ "problem": null,
+ "node": {
+  "chainId": 31337,
+  "latestBlock": 2,
+  "latestBlockHash": "0x1a9bf54a2c5558ea0c268c4843e67db8ec9e1181f95129fb043d84e5f784e34d",
+  "latestBlockTime": 1796167679,
+  "gasPrice": 1000000000,
+  "peerCount": null,
+  "validators": null,
+  "eventCount": 11
+ },
+ "counts": {
+  "pending": 0,
+  "submitted": 0,
+  "confirmed": 11,
+  "retry_required": 0,
+  "failed": 0,
+  "integrity_mismatch": 0,
+  "integrityDiscrepancies": 0
+ },
+ "worker": {
+  "running": false,
+  "lastError": null,
+  "cycles": 0,
+  "state": {
+   "since": "2026-12-01T23:27:58.133905+00:00",
+   "workerId": "fixtures",
+   "detail": null,
+   "state": "ok",
+   "network": "anvil-test"
+  }
+ },
+ "gasPriceWei": 1000000000,
+ "configuredValidators": null,
+ "reconciliation": null,
+ "migration": null
+}

@@ -1,0 +1,26 @@
+{
+ "order": {
+  "id": "ORD-06",
+  "buyerOrgId": "ORG-D01",
+  "sellerOrgId": "ORG-W01",
+  "destinationFacilityId": "FAC-D01",
+  "status": "pending",
+  "requestedAt": "2026-11-28T04:30:15Z",
+  "acceptedAt": null,
+  "requestedBy": "USR-D01",
+  "decidedBy": null,
+  "decisionNote": null,
+  "reservationId": null,
+  "items": [
+   {
+    "productId": "PRD-01",
+    "requestedUnits": 800,
+    "approvedUnits": 0,
+    "receivedUnits": 0,
+    "writtenOffUnits": null
+   }
+  ],
+  "completedAt": null,
+  "lossUnits": null
+ }
+}

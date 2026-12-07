@@ -1,0 +1,673 @@
+{
+ "mode": "research",
+ "available": true,
+ "dataset": "full-s20261201",
+ "layer": "ml",
+ "layerLabel": "Observations flagged by the active Isolation Forest models",
+ "models": {
+  "shipment": "shipment-if-20261201-232824-0f7f",
+  "order": "order-if-20261201-232829-2c51",
+  "pharmacy_week": "pharmacy_week-if-20261201-232835-eab9"
+ },
+ "states": [
+  {
+   "code": "AP",
+   "name": "Andhra Pradesh",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "AR",
+   "name": "Arunachal Pradesh",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "AS",
+   "name": "Assam",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "BR",
+   "name": "Bihar",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "CG",
+   "name": "Chhattisgarh",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "GA",
+   "name": "Goa",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "GJ",
+   "name": "Gujarat",
+   "kind": "state",
+   "observedOrganizations": 16,
+   "observations": 1186,
+   "count": 105,
+   "rate": 656.2,
+   "ratePer100Observations": 8.85,
+   "class": "moderate",
+   "byKind": {
+    "shipment": {
+     "observations": 467,
+     "ml": 78,
+     "scenarios": 35,
+     "rules": 196
+    },
+    "order": {
+     "observations": 509,
+     "ml": 0,
+     "scenarios": 39,
+     "rules": 23
+    },
+    "pharmacy_week": {
+     "observations": 210,
+     "ml": 27,
+     "scenarios": 13,
+     "rules": 22
+    }
+   }
+  },
+  {
+   "code": "HR",
+   "name": "Haryana",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "HP",
+   "name": "Himachal Pradesh",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "JH",
+   "name": "Jharkhand",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "KA",
+   "name": "Karnataka",
+   "kind": "state",
+   "observedOrganizations": 18,
+   "observations": 1070,
+   "count": 104,
+   "rate": 577.8,
+   "ratePer100Observations": 9.72,
+   "class": "moderate",
+   "byKind": {
+    "shipment": {
+     "observations": 343,
+     "ml": 78,
+     "scenarios": 33,
+     "rules": 134
+    },
+    "order": {
+     "observations": 454,
+     "ml": 0,
+     "scenarios": 31,
+     "rules": 32
+    },
+    "pharmacy_week": {
+     "observations": 273,
+     "ml": 26,
+     "scenarios": 19,
+     "rules": 24
+    }
+   }
+  },
+  {
+   "code": "KL",
+   "name": "Kerala",
+   "kind": "state",
+   "observedOrganizations": 14,
+   "observations": 555,
+   "count": 51,
+   "rate": 364.3,
+   "ratePer100Observations": 9.19,
+   "class": "moderate",
+   "byKind": {
+    "shipment": {
+     "observations": 206,
+     "ml": 48,
+     "scenarios": 18,
+     "rules": 84
+    },
+    "order": {
+     "observations": 223,
+     "ml": 0,
+     "scenarios": 11,
+     "rules": 22
+    },
+    "pharmacy_week": {
+     "observations": 126,
+     "ml": 3,
+     "scenarios": 6,
+     "rules": 5
+    }
+   }
+  },
+  {
+   "code": "MP",
+   "name": "Madhya Pradesh",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "MH",
+   "name": "Maharashtra",
+   "kind": "state",
+   "observedOrganizations": 16,
+   "observations": 719,
+   "count": 56,
+   "rate": 350.0,
+   "ratePer100Observations": 7.79,
+   "class": "moderate",
+   "byKind": {
+    "shipment": {
+     "observations": 270,
+     "ml": 41,
+     "scenarios": 21,
+     "rules": 109
+    },
+    "order": {
+     "observations": 302,
+     "ml": 0,
+     "scenarios": 23,
+     "rules": 23
+    },
+    "pharmacy_week": {
+     "observations": 147,
+     "ml": 15,
+     "scenarios": 11,
+     "rules": 12
+    }
+   }
+  },
+  {
+   "code": "MN",
+   "name": "Manipur",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "ML",
+   "name": "Meghalaya",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "MZ",
+   "name": "Mizoram",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "NL",
+   "name": "Nagaland",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "OD",
+   "name": "Odisha",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "PB",
+   "name": "Punjab",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "RJ",
+   "name": "Rajasthan",
+   "kind": "state",
+   "observedOrganizations": 17,
+   "observations": 829,
+   "count": 96,
+   "rate": 564.7,
+   "ratePer100Observations": 11.58,
+   "class": "high",
+   "byKind": {
+    "shipment": {
+     "observations": 292,
+     "ml": 66,
+     "scenarios": 32,
+     "rules": 123
+    },
+    "order": {
+     "observations": 327,
+     "ml": 0,
+     "scenarios": 30,
+     "rules": 18
+    },
+    "pharmacy_week": {
+     "observations": 210,
+     "ml": 30,
+     "scenarios": 20,
+     "rules": 29
+    }
+   }
+  },
+  {
+   "code": "SK",
+   "name": "Sikkim",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "TN",
+   "name": "Tamil Nadu",
+   "kind": "state",
+   "observedOrganizations": 14,
+   "observations": 798,
+   "count": 95,
+   "rate": 678.6,
+   "ratePer100Observations": 11.9,
+   "class": "high",
+   "byKind": {
+    "shipment": {
+     "observations": 340,
+     "ml": 89,
+     "scenarios": 35,
+     "rules": 130
+    },
+    "order": {
+     "observations": 374,
+     "ml": 0,
+     "scenarios": 25,
+     "rules": 25
+    },
+    "pharmacy_week": {
+     "observations": 84,
+     "ml": 6,
+     "scenarios": 5,
+     "rules": 11
+    }
+   }
+  },
+  {
+   "code": "TG",
+   "name": "Telangana",
+   "kind": "state",
+   "observedOrganizations": 17,
+   "observations": 1320,
+   "count": 118,
+   "rate": 694.1,
+   "ratePer100Observations": 8.94,
+   "class": "moderate",
+   "byKind": {
+    "shipment": {
+     "observations": 475,
+     "ml": 103,
+     "scenarios": 35,
+     "rules": 178
+    },
+    "order": {
+     "observations": 614,
+     "ml": 0,
+     "scenarios": 52,
+     "rules": 38
+    },
+    "pharmacy_week": {
+     "observations": 231,
+     "ml": 15,
+     "scenarios": 19,
+     "rules": 20
+    }
+   }
+  },
+  {
+   "code": "TR",
+   "name": "Tripura",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "UP",
+   "name": "Uttar Pradesh",
+   "kind": "state",
+   "observedOrganizations": 9,
+   "observations": 420,
+   "count": 39,
+   "rate": 433.3,
+   "ratePer100Observations": 9.29,
+   "class": "moderate",
+   "byKind": {
+    "shipment": {
+     "observations": 123,
+     "ml": 25,
+     "scenarios": 11,
+     "rules": 41
+    },
+    "order": {
+     "observations": 171,
+     "ml": 0,
+     "scenarios": 17,
+     "rules": 7
+    },
+    "pharmacy_week": {
+     "observations": 126,
+     "ml": 14,
+     "scenarios": 7,
+     "rules": 5
+    }
+   }
+  },
+  {
+   "code": "UK",
+   "name": "Uttarakhand",
+   "kind": "state",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "WB",
+   "name": "West Bengal",
+   "kind": "state",
+   "observedOrganizations": 16,
+   "observations": 800,
+   "count": 75,
+   "rate": 468.8,
+   "ratePer100Observations": 9.38,
+   "class": "moderate",
+   "byKind": {
+    "shipment": {
+     "observations": 286,
+     "ml": 67,
+     "scenarios": 31,
+     "rules": 101
+    },
+    "order": {
+     "observations": 367,
+     "ml": 0,
+     "scenarios": 28,
+     "rules": 21
+    },
+    "pharmacy_week": {
+     "observations": 147,
+     "ml": 8,
+     "scenarios": 9,
+     "rules": 10
+    }
+   }
+  },
+  {
+   "code": "AN",
+   "name": "Andaman and Nicobar Islands",
+   "kind": "union_territory",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "CH",
+   "name": "Chandigarh",
+   "kind": "union_territory",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "DH",
+   "name": "Dadra and Nagar Haveli and Daman and Diu",
+   "kind": "union_territory",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "DL",
+   "name": "Delhi",
+   "kind": "union_territory",
+   "observedOrganizations": 13,
+   "observations": 573,
+   "count": 44,
+   "rate": 338.5,
+   "ratePer100Observations": 7.68,
+   "class": "moderate",
+   "byKind": {
+    "shipment": {
+     "observations": 198,
+     "ml": 38,
+     "scenarios": 20,
+     "rules": 79
+    },
+    "order": {
+     "observations": 249,
+     "ml": 0,
+     "scenarios": 23,
+     "rules": 19
+    },
+    "pharmacy_week": {
+     "observations": 126,
+     "ml": 6,
+     "scenarios": 6,
+     "rules": 8
+    }
+   }
+  },
+  {
+   "code": "JK",
+   "name": "Jammu and Kashmir",
+   "kind": "union_territory",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "LA",
+   "name": "Ladakh",
+   "kind": "union_territory",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "LD",
+   "name": "Lakshadweep",
+   "kind": "union_territory",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "PY",
+   "name": "Puducherry",
+   "kind": "union_territory",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  },
+  {
+   "code": "UNASSIGNED",
+   "name": "Unassigned / unknown location",
+   "kind": "unassigned",
+   "observedOrganizations": 0,
+   "observations": 0,
+   "count": 0,
+   "rate": null,
+   "ratePer100Observations": null,
+   "class": "no_records",
+   "byKind": {}
+  }
+ ],
+ "national": {
+  "distinctRecords": 783
+ },
+ "computedAt": "2026-12-01T23:28:45.390971+00:00",
+ "stateMapping": {
+  "DL": "DL",
+  "GJ": "GJ",
+  "KA": "KA",
+  "KL": "KL",
+  "MH": "MH",
+  "RJ": "RJ",
+  "TN": "TN",
+  "TS": "TG",
+  "UP": "UP",
+  "WB": "WB"
+ },
+ "label": "Isolated synthetic research dataset — not operational data and not real pharmaceutical activity.",
+ "denominator": "observations",
+ "thresholds": {
+  "per100Observations": [
+   5.0,
+   10.0
+  ],
+  "minimumObservations": 50
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "severityRationale": "OCR of the uploaded file disagrees with the synthetic academic registry or the upload details.",
+ "explanation": "Unknown reference – not in the synthetic registry. Reference DEMO-GMP-0193 is not in the synthetic registry (exact match on the normalised number; no automatic correction is attempted). The page also differs from the details entered at upload. Synthetic academic registry only – not a CDSCO or any official verification.",
+ "evidence": {
+  "assessmentId": "DOC-13__v2__544484f03185__ocr-config-1.0",
+  "outcome": "unknown_reference",
+  "comparisons": [
+   {
+    "matches": false,
+    "field": "referenceNumber",
+    "source": "upload details",
+    "extracted": "DEMO-GMP-0193",
+    "expected": "DEMO-GMP-0103"
+   },
+   {
+    "matches": true,
+    "field": "expiryDate",
+    "source": "upload details",
+    "extracted": "2029-01-14",
+    "expected": "2029-01-14"
+   }
+  ]
+ },
+ "entityId": "DOC-13",
+ "title": "OCR registry mismatch – DOC-13",
+ "organizationIds": [
+  "ORG-M01"
+ ],
+ "alertId": "ALT-17",
+ "dedupeKey": "ocr:DOC-13__v2__544484f03185__ocr-config-1.0",
+ "kind": "ocr_registry",
+ "version": "ocr-assessment-1.0",
+ "automaticAction": "none (human review only)",
+ "assessedAt": "2026-12-01T23:28:41.420871+00:00",
+ "refs": [
+  "DOC-13"
+ ],
+ "id": "FND-091A7D9AC7F8430C",
+ "reviewStatus": "acknowledged",
+ "entityType": "document",
+ "reviewHistory": [
+  {
+   "status": "acknowledged",
+   "note": "fixture",
+   "by": "USR-R01",
+   "at": "2026-12-01T23:28:43.986548+00:00"
+  }
+ ],
+ "severity": "medium"
+}

@@ -1,0 +1,79 @@
+{
+ "orderId": "ORD-06",
+ "productId": "PRD-01",
+ "facilityId": "FAC-W01",
+ "requestedUnits": 800,
+ "plannedUnits": 800,
+ "outcome": "full",
+ "cartons": [
+  {
+   "packageId": "PKG-007",
+   "batchId": "BAT-01",
+   "batchNumber": "TRM-2610-A",
+   "expiresAt": "2028-10-04T00:00:00Z",
+   "units": 100
+  },
+  {
+   "packageId": "PKG-008",
+   "batchId": "BAT-01",
+   "batchNumber": "TRM-2610-A",
+   "expiresAt": "2028-10-04T00:00:00Z",
+   "units": 100
+  },
+  {
+   "packageId": "PKG-009",
+   "batchId": "BAT-01",
+   "batchNumber": "TRM-2610-A",
+   "expiresAt": "2028-10-04T00:00:00Z",
+   "units": 100
+  },
+  {
+   "packageId": "PKG-010",
+   "batchId": "BAT-01",
+   "batchNumber": "TRM-2610-A",
+   "expiresAt": "2028-10-04T00:00:00Z",
+   "units": 100
+  },
+  {
+   "packageId": "PKG-011",
+   "batchId": "BAT-01",
+   "batchNumber": "TRM-2610-A",
+   "expiresAt": "2028-10-04T00:00:00Z",
+   "units": 100
+  },
+  {
+   "packageId": "PKG-012",
+   "batchId": "BAT-01",
+   "batchNumber": "TRM-2610-A",
+   "expiresAt": "2028-10-04T00:00:00Z",
+   "units": 100
+  },
+  {
+   "packageId": "PKG-028",
+   "batchId": "BAT-05",
+   "batchNumber": "TRM-2611-D",
+   "expiresAt": "2028-11-27T00:00:00Z",
+   "units": 100
+  },
+  {
+   "packageId": "PKG-029",
+   "batchId": "BAT-05",
+   "batchNumber": "TRM-2611-D",
+   "expiresAt": "2028-11-27T00:00:00Z",
+   "units": 100
+  }
+ ],
+ "eligibleUnits": 1600,
+ "excluded": [
+  {
+   "packageId": "PKG-005",
+   "batchId": "BAT-01",
+   "reason": "reserved"
+  },
+  {
+   "packageId": "PKG-006",
+   "batchId": "BAT-01",
+   "reason": "reserved"
+  }
+ ]
+}

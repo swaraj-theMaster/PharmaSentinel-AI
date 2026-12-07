@@ -1,0 +1,20 @@
+[
+ {
+  "code": "gmp_certificate",
+  "label": "GMP certificate",
+  "required": true,
+  "roles": []
+ },
+ {
+  "code": "manufacturing_licence",
+  "label": "Manufacturing licence",
+  "required": true,
+  "roles": []
+ },
+ {
+  "code": "facility_document",
+  "label": "Facility / organisation document",
+  "required": false,
+  "roles": []
+ }
+]

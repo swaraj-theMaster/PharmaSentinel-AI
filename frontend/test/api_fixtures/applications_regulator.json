@@ -1,0 +1,59 @@
+[
+ {
+  "uid": "DCbox0BpMaImwcKSSELXSdOZwCC5",
+  "id": "APP-01",
+  "role": "manufacturer",
+  "status": "submitted",
+  "statusLabel": "Submitted – waiting for the regulator",
+  "applicantName": "Fixture Applicant (demo)",
+  "email": "fixture.maker@demo.example",
+  "organizationId": "ORG-M03",
+  "facilityId": "FAC-M03",
+  "driverId": null,
+  "truckId": null,
+  "details": {
+   "capacityCartons": 300,
+   "organizationName": "Fixture Demo Labs",
+   "registrationRef": "DEMO-MFG-0901",
+   "stateCode": "MH",
+   "facilityName": "Nashik Plant",
+   "city": "Nashik"
+  },
+  "createdAt": "2026-11-28T04:30:25Z",
+  "updatedAt": "2026-11-28T04:30:29Z",
+  "submittedAt": "2026-11-28T04:30:29Z",
+  "decidedAt": null,
+  "decidedBy": null,
+  "decidedByLabel": null,
+  "decisionRemarks": null,
+  "submissionCount": 1,
+  "history": [
+   {
+    "at": "2026-11-28T04:30:25Z",
+    "action": "registered",
+    "by": "DCbox0BpMaImwcKSSELXSdOZwCC5",
+    "byLabel": "Fixture Applicant (demo)",
+    "remarks": null
+   },
+   {
+    "at": "2026-11-28T04:30:26Z",
+    "action": "details_saved",
+    "by": "DCbox0BpMaImwcKSSELXSdOZwCC5",
+    "byLabel": "Fixture Applicant (demo)",
+    "remarks": null
+   },
+   {
+    "at": "2026-11-28T04:30:29Z",
+    "action": "submitted",
+    "by": "DCbox0BpMaImwcKSSELXSdOZwCC5",
+    "byLabel": "Fixture Applicant (demo)",
+    "remarks": null
+   }
+  ],
+  "accountStatus": "pending",
+  "ownerName": "Fixture Demo Labs",
+  "requiredDocuments": 2,
+  "acceptedDocuments": 0,
+  "documentsToReview": 2
+ }
+]

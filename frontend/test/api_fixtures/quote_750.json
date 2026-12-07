@@ -1,0 +1,11 @@
+{
+ "productId": "PRD-01",
+ "requestedUnits": 750,
+ "availableUnits": 1600,
+ "lowerUnits": 700,
+ "lowerCartons": 7,
+ "higherUnits": 800,
+ "higherCartons": 8,
+ "exact": false,
+ "exceedsStock": false
+}

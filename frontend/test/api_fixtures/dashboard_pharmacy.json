@@ -1,0 +1,59 @@
+{
+ "kpis": [
+  {
+   "id": "available",
+   "label": "Available units",
+   "value": "70",
+   "caption": "Ready to dispense",
+   "emphasis": "good"
+  },
+  {
+   "id": "pending_orders",
+   "label": "Open orders",
+   "value": "1",
+   "caption": "Waiting for delivery",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "dispensed",
+   "label": "Units dispensed",
+   "value": "30",
+   "caption": "Last 30 days Â· 4 records",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "near_expiry",
+   "label": "Near-expiry batches",
+   "value": "1",
+   "caption": "Expiring within 90 days",
+   "emphasis": "attention"
+  },
+  {
+   "id": "alerts",
+   "label": "Open alerts",
+   "value": "2",
+   "caption": "Need attention",
+   "emphasis": "attention"
+  }
+ ],
+ "chartTitle": "Units dispensed per week",
+ "chartUnit": "units",
+ "chart": [
+  {
+   "label": "3 weeks ago",
+   "value": 0
+  },
+  {
+   "label": "2 weeks ago",
+   "value": 10
+  },
+  {
+   "label": "Last week",
+   "value": 14
+  },
+  {
+   "label": "This week",
+   "value": 6
+  }
+ ]
+}

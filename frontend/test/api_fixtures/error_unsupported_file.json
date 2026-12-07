@@ -1,0 +1,8 @@
+{
+ "code": "unsupported_file",
+ "message": "HTML, XML and SVG files are not accepted. Upload a PDF, PNG or JPEG file.",
+ "fieldErrors": {
+  "file": "Unsupported file type."
+ },
+ "correlationId": "req-47273a017e81"
+}

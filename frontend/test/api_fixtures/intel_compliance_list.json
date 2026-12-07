@@ -1,0 +1,38 @@
+{
+ "items": [
+  {
+   "id": "ORG-D01__20261201232843__p11",
+   "organizationId": "ORG-D01",
+   "role": "distributor",
+   "assessedAt": "2026-12-01T23:28:43.381012+00:00",
+   "overallScore": 99.0,
+   "band": "higher_demo_compliance",
+   "reliability": "reliable",
+   "evidenceCoverage": 1.0,
+   "priorityReview": false,
+   "priorityFlags": [],
+   "policyVersion": "demo-compliance-1.1"
+  },
+  {
+   "id": "ORG-M01__20261201232843__p11",
+   "organizationId": "ORG-M01",
+   "role": "manufacturer",
+   "assessedAt": "2026-12-01T23:28:43.507307+00:00",
+   "overallScore": 76.88,
+   "band": "needs_attention",
+   "reliability": "reliable",
+   "evidenceCoverage": 1.0,
+   "priorityReview": true,
+   "priorityFlags": [
+    {
+     "flag": "confirmed_integrity_mismatch",
+     "refs": [
+      "ALT-16"
+     ],
+     "text": "A blockchain-backed integrity mismatch is open – priority review regardless of the overall score."
+    }
+   ],
+   "policyVersion": "demo-compliance-1.1"
+  }
+ ]
+}

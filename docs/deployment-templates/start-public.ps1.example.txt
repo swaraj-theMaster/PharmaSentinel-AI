@@ -1,0 +1,45 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Stage 13 Phase D (prepared, NOT yet approved for use): starts the operational stack for a PUBLIC demo:
+#   Besu (2026118) + cloud FastAPI (127.0.0.1:8000, docs off) + public gateway (127.0.0.1:8088).
+# It does NOT open the tunnel. Opening Tailscale Funnel is a separate, manual, approved step (docs/PHASE_F_G_PLAN.md).
+#   scripts\start-public.ps1 -IHaveApproval
+param([switch]$IHaveApproval)
+$ErrorActionPreference = 'Stop'
+$Root = Split-Path -Parent $PSScriptRoot
+$Priv = 'C:\Users\YOUR_WINDOWS_USER\PharmaSentinelPrivate'
+$Python = Join-Path $Root 'backend\.venv\Scripts\python.exe'
+if (-not $IHaveApproval) { throw 'Starting the operational public stack needs the user''s written approval. Re-run with -IHaveApproval.' }
+
+& "$PSScriptRoot\public-preflight.ps1"
+if ($LASTEXITCODE) { throw 'Preflight failed - nothing was started.' }
+
+# shared gateway secret (random per installation, private file, never printed)
+$sys = Join-Path $Priv 'system'
+New-Item -ItemType Directory -Force $sys | Out-Null
+$keyFile = Join-Path $sys 'gateway.key'
+if (-not (Test-Path $keyFile)) {
+  $bytes = New-Object byte[] 48; [Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($bytes)
+  [IO.File]::WriteAllText($keyFile, [Convert]::ToBase64String($bytes))
+}
+$env:PHARMA_GATEWAY_KEY_FILE = $keyFile
+
+& "$PSScriptRoot\start-cloud.ps1" -NoFrontend
+for ($i = 0; $i -lt 60; $i++) {
+  if (Get-NetTCPConnection -State Listen -LocalPort 8000 -ErrorAction SilentlyContinue) { break }; Start-Sleep 1
+}
+
+$gwCmd = @"
+`$env:PHARMA_GATEWAY_KEY_FILE='$keyFile'
+`$env:GATEWAY_UPSTREAM='http://127.0.0.1:8000'
+`$env:GATEWAY_PORT='8088'
+`$env:GATEWAY_TRUST_XFF_FROM='127.0.0.1'   # verified 2026-12-07: Funnel replaces X-Forwarded-For (see STAGE_13_PROGRESS)
+Set-Location '$Root\backend'
+& '$Python' -m gateway.app
+"@
+Start-Process powershell -ArgumentList '-NoExit', '-ExecutionPolicy', 'Bypass', '-Command', $gwCmd | Out-Null
+for ($i = 0; $i -lt 30; $i++) {
+  try { Invoke-RestMethod -Uri 'http://127.0.0.1:8088/healthz' -TimeoutSec 2 | Out-Null; break } catch { Start-Sleep 1 }
+}
+& "$PSScriptRoot\public-health.ps1"
+Write-Host '[ok] Public stack running on LOCALHOST only. The tunnel is still closed.' -ForegroundColor Green

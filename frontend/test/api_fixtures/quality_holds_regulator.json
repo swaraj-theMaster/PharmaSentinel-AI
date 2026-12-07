@@ -1,0 +1,362 @@
+[
+ {
+  "package": {
+   "id": "PKG-007",
+   "batchId": "BAT-01",
+   "qrId": "QR-PKG-007",
+   "initialUnits": 100,
+   "remainingUnits": 100,
+   "ownerOrgId": "ORG-D01",
+   "custodianType": "facility",
+   "custodianId": "FAC-D01",
+   "state": "held",
+   "ledgerStatus": "not_integrated",
+   "ledgerTxRef": null,
+   "dispensedUnits": null,
+   "openedAt": null,
+   "exhaustedAt": null,
+   "custodyChangedAt": "2026-11-28T04:30:47+00:00",
+   "lastReceivedShipmentId": "SHP-08",
+   "holdKind": "storage_excursion",
+   "holdReason": "Unresolved storage excursion on the truck sensor during JRN-04 (ALT-15).",
+   "heldAt": "2026-11-28T04:30:47+00:00",
+   "holdShipmentId": "SHP-08",
+   "holdJourneyId": "JRN-04",
+   "holdAlertIds": [
+    "ALT-15"
+   ],
+   "holdDecision": null,
+   "holdReleasedAt": null,
+   "holdCaseId": null,
+   "qualityReviewFlag": null,
+   "writtenOffUnits": null,
+   "writtenOffAt": null,
+   "lossDisposition": null
+  },
+  "batch": {
+   "id": "BAT-01",
+   "productId": "PRD-01",
+   "manufacturerId": "ORG-M01",
+   "batchNumber": "TRM-2610-A",
+   "manufacturedAt": "2026-10-05T00:00:00+00:00",
+   "expiresAt": "2028-10-04T00:00:00+00:00",
+   "totalUnits": 1200,
+   "cartonCount": 12,
+   "status": "in_distribution",
+   "plannedWarehouseFacilityId": "FAC-W01",
+   "qrPayload": "BAT-01",
+   "ledgerStatus": "not_integrated",
+   "ledgerTxRef": null,
+   "createdAt": null,
+   "createdBy": null,
+   "productSpec": null
+  },
+  "productName": "Tramadol HCl 50 mg tablets",
+  "facility": {
+   "id": "FAC-D01",
+   "organizationId": "ORG-D01",
+   "name": "Bengaluru Depot",
+   "stateCode": "KA",
+   "city": "Bengaluru",
+   "capacityCartons": 800
+  },
+  "alerts": [
+   {
+    "id": "ALT-15",
+    "title": "Temperature excursion (simulated sensor)",
+    "description": "Temperature excursion (simulated sensor DEV-JRN-04, truck on SHP-08): 27.31°C outside 15.0–25.0°C for 3 readings.",
+    "category": "storage",
+    "severity": "high",
+    "status": "open",
+    "entityType": "device",
+    "entityId": "DEV-JRN-04",
+    "organizationIds": [
+     "ORG-W01",
+     "ORG-D01",
+     "ORG-M01"
+    ],
+    "driverIds": [
+     "DRV-03"
+    ],
+    "stateCode": "MH",
+    "raisedAt": "2026-11-28T04:30:11+00:00",
+    "dedupeKey": "sensor:DEV-JRN-04:temperature:1",
+    "conditionEndedAt": null,
+    "journeyId": "JRN-04",
+    "ruleBased": true,
+    "shipmentId": "SHP-08",
+    "packageIds": []
+   }
+  ]
+ },
+ {
+  "package": {
+   "id": "PKG-008",
+   "batchId": "BAT-01",
+   "qrId": "QR-PKG-008",
+   "initialUnits": 100,
+   "remainingUnits": 100,
+   "ownerOrgId": "ORG-D01",
+   "custodianType": "facility",
+   "custodianId": "FAC-D01",
+   "state": "held",
+   "ledgerStatus": "not_integrated",
+   "ledgerTxRef": null,
+   "dispensedUnits": null,
+   "openedAt": null,
+   "exhaustedAt": null,
+   "custodyChangedAt": "2026-11-28T04:30:47+00:00",
+   "lastReceivedShipmentId": "SHP-08",
+   "holdKind": "storage_excursion",
+   "holdReason": "Unresolved storage excursion on the truck sensor during JRN-04 (ALT-15).",
+   "heldAt": "2026-11-28T04:30:47+00:00",
+   "holdShipmentId": "SHP-08",
+   "holdJourneyId": "JRN-04",
+   "holdAlertIds": [
+    "ALT-15"
+   ],
+   "holdDecision": null,
+   "holdReleasedAt": null,
+   "holdCaseId": null,
+   "qualityReviewFlag": null,
+   "writtenOffUnits": null,
+   "writtenOffAt": null,
+   "lossDisposition": null
+  },
+  "batch": {
+   "id": "BAT-01",
+   "productId": "PRD-01",
+   "manufacturerId": "ORG-M01",
+   "batchNumber": "TRM-2610-A",
+   "manufacturedAt": "2026-10-05T00:00:00+00:00",
+   "expiresAt": "2028-10-04T00:00:00+00:00",
+   "totalUnits": 1200,
+   "cartonCount": 12,
+   "status": "in_distribution",
+   "plannedWarehouseFacilityId": "FAC-W01",
+   "qrPayload": "BAT-01",
+   "ledgerStatus": "not_integrated",
+   "ledgerTxRef": null,
+   "createdAt": null,
+   "createdBy": null,
+   "productSpec": null
+  },
+  "productName": "Tramadol HCl 50 mg tablets",
+  "facility": {
+   "id": "FAC-D01",
+   "organizationId": "ORG-D01",
+   "name": "Bengaluru Depot",
+   "stateCode": "KA",
+   "city": "Bengaluru",
+   "capacityCartons": 800
+  },
+  "alerts": [
+   {
+    "id": "ALT-15",
+    "title": "Temperature excursion (simulated sensor)",
+    "description": "Temperature excursion (simulated sensor DEV-JRN-04, truck on SHP-08): 27.31°C outside 15.0–25.0°C for 3 readings.",
+    "category": "storage",
+    "severity": "high",
+    "status": "open",
+    "entityType": "device",
+    "entityId": "DEV-JRN-04",
+    "organizationIds": [
+     "ORG-W01",
+     "ORG-D01",
+     "ORG-M01"
+    ],
+    "driverIds": [
+     "DRV-03"
+    ],
+    "stateCode": "MH",
+    "raisedAt": "2026-11-28T04:30:11+00:00",
+    "dedupeKey": "sensor:DEV-JRN-04:temperature:1",
+    "conditionEndedAt": null,
+    "journeyId": "JRN-04",
+    "ruleBased": true,
+    "shipmentId": "SHP-08",
+    "packageIds": []
+   }
+  ]
+ },
+ {
+  "package": {
+   "id": "PKG-009",
+   "batchId": "BAT-01",
+   "qrId": "QR-PKG-009",
+   "initialUnits": 100,
+   "remainingUnits": 100,
+   "ownerOrgId": "ORG-D01",
+   "custodianType": "facility",
+   "custodianId": "FAC-D01",
+   "state": "held",
+   "ledgerStatus": "not_integrated",
+   "ledgerTxRef": null,
+   "dispensedUnits": null,
+   "openedAt": null,
+   "exhaustedAt": null,
+   "custodyChangedAt": "2026-11-28T04:30:47+00:00",
+   "lastReceivedShipmentId": "SHP-08",
+   "holdKind": "storage_excursion",
+   "holdReason": "Unresolved storage excursion on the truck sensor during JRN-04 (ALT-15).",
+   "heldAt": "2026-11-28T04:30:47+00:00",
+   "holdShipmentId": "SHP-08",
+   "holdJourneyId": "JRN-04",
+   "holdAlertIds": [
+    "ALT-15"
+   ],
+   "holdDecision": null,
+   "holdReleasedAt": null,
+   "holdCaseId": null,
+   "qualityReviewFlag": null,
+   "writtenOffUnits": null,
+   "writtenOffAt": null,
+   "lossDisposition": null
+  },
+  "batch": {
+   "id": "BAT-01",
+   "productId": "PRD-01",
+   "manufacturerId": "ORG-M01",
+   "batchNumber": "TRM-2610-A",
+   "manufacturedAt": "2026-10-05T00:00:00+00:00",
+   "expiresAt": "2028-10-04T00:00:00+00:00",
+   "totalUnits": 1200,
+   "cartonCount": 12,
+   "status": "in_distribution",
+   "plannedWarehouseFacilityId": "FAC-W01",
+   "qrPayload": "BAT-01",
+   "ledgerStatus": "not_integrated",
+   "ledgerTxRef": null,
+   "createdAt": null,
+   "createdBy": null,
+   "productSpec": null
+  },
+  "productName": "Tramadol HCl 50 mg tablets",
+  "facility": {
+   "id": "FAC-D01",
+   "organizationId": "ORG-D01",
+   "name": "Bengaluru Depot",
+   "stateCode": "KA",
+   "city": "Bengaluru",
+   "capacityCartons": 800
+  },
+  "alerts": [
+   {
+    "id": "ALT-15",
+    "title": "Temperature excursion (simulated sensor)",
+    "description": "Temperature excursion (simulated sensor DEV-JRN-04, truck on SHP-08): 27.31°C outside 15.0–25.0°C for 3 readings.",
+    "category": "storage",
+    "severity": "high",
+    "status": "open",
+    "entityType": "device",
+    "entityId": "DEV-JRN-04",
+    "organizationIds": [
+     "ORG-W01",
+     "ORG-D01",
+     "ORG-M01"
+    ],
+    "driverIds": [
+     "DRV-03"
+    ],
+    "stateCode": "MH",
+    "raisedAt": "2026-11-28T04:30:11+00:00",
+    "dedupeKey": "sensor:DEV-JRN-04:temperature:1",
+    "conditionEndedAt": null,
+    "journeyId": "JRN-04",
+    "ruleBased": true,
+    "shipmentId": "SHP-08",
+    "packageIds": []
+   }
+  ]
+ },
+ {
+  "package": {
+   "id": "PKG-010",
+   "batchId": "BAT-01",
+   "qrId": "QR-PKG-010",
+   "initialUnits": 100,
+   "remainingUnits": 100,
+   "ownerOrgId": "ORG-D01",
+   "custodianType": "facility",
+   "custodianId": "FAC-D01",
+   "state": "held",
+   "ledgerStatus": "not_integrated",
+   "ledgerTxRef": null,
+   "dispensedUnits": null,
+   "openedAt": null,
+   "exhaustedAt": null,
+   "custodyChangedAt": "2026-11-28T04:30:47+00:00",
+   "lastReceivedShipmentId": "SHP-08",
+   "holdKind": "storage_excursion",
+   "holdReason": "Unresolved storage excursion on the truck sensor during JRN-04 (ALT-15).",
+   "heldAt": "2026-11-28T04:30:47+00:00",
+   "holdShipmentId": "SHP-08",
+   "holdJourneyId": "JRN-04",
+   "holdAlertIds": [
+    "ALT-15"
+   ],
+   "holdDecision": null,
+   "holdReleasedAt": null,
+   "holdCaseId": null,
+   "qualityReviewFlag": null,
+   "writtenOffUnits": null,
+   "writtenOffAt": null,
+   "lossDisposition": null
+  },
+  "batch": {
+   "id": "BAT-01",
+   "productId": "PRD-01",
+   "manufacturerId": "ORG-M01",
+   "batchNumber": "TRM-2610-A",
+   "manufacturedAt": "2026-10-05T00:00:00+00:00",
+   "expiresAt": "2028-10-04T00:00:00+00:00",
+   "totalUnits": 1200,
+   "cartonCount": 12,
+   "status": "in_distribution",
+   "plannedWarehouseFacilityId": "FAC-W01",
+   "qrPayload": "BAT-01",
+   "ledgerStatus": "not_integrated",
+   "ledgerTxRef": null,
+   "createdAt": null,
+   "createdBy": null,
+   "productSpec": null
+  },
+  "productName": "Tramadol HCl 50 mg tablets",
+  "facility": {
+   "id": "FAC-D01",
+   "organizationId": "ORG-D01",
+   "name": "Bengaluru Depot",
+   "stateCode": "KA",
+   "city": "Bengaluru",
+   "capacityCartons": 800
+  },
+  "alerts": [
+   {
+    "id": "ALT-15",
+    "title": "Temperature excursion (simulated sensor)",
+    "description": "Temperature excursion (simulated sensor DEV-JRN-04, truck on SHP-08): 27.31°C outside 15.0–25.0°C for 3 readings.",
+    "category": "storage",
+    "severity": "high",
+    "status": "open",
+    "entityType": "device",
+    "entityId": "DEV-JRN-04",
+    "organizationIds": [
+     "ORG-W01",
+     "ORG-D01",
+     "ORG-M01"
+    ],
+    "driverIds": [
+     "DRV-03"
+    ],
+    "stateCode": "MH",
+    "raisedAt": "2026-11-28T04:30:11+00:00",
+    "dedupeKey": "sensor:DEV-JRN-04:temperature:1",
+    "conditionEndedAt": null,
+    "journeyId": "JRN-04",
+    "ruleBased": true,
+    "shipmentId": "SHP-08",
+    "packageIds": []
+   }
+  ]
+ }
+]

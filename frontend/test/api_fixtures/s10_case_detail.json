@@ -1,0 +1,271 @@
+{
+ "case": {
+  "origin": "manual",
+  "deadlineAt": "2026-12-05T04:31:04.000Z",
+  "status": "decision_pending",
+  "createdByLabel": "CDSCO Regulator (demo)",
+  "title": "Stale depot sensor review",
+  "driverIds": [],
+  "createdBy": "USR-R01",
+  "organizationIds": [
+   "ORG-D01"
+  ],
+  "disclosedToOrganizationIds": [
+   "ORG-D01"
+  ],
+  "official": false,
+  "priority": "medium",
+  "evidenceCategories": [
+   "device"
+  ],
+  "packageIds": [],
+  "resolution": null,
+  "summary": "Fixture case",
+  "shipmentIds": [],
+  "latestActivityAt": "2026-11-28T04:31:09.000Z",
+  "id": "CASE-0001",
+  "createdAt": "2026-11-28T04:31:04.000Z",
+  "policy": "demo-investigation-1.0",
+  "linkedFindingIds": [],
+  "stateCodes": [
+   "KA"
+  ],
+  "assignee": null,
+  "batchIds": [],
+  "linkedAlertIds": [
+   "ALT-05"
+  ]
+ },
+ "events": [
+  {
+   "at": "2026-11-28T04:31:04.000Z",
+   "refs": [
+    "ALT-05"
+   ],
+   "id": "IEV-00001",
+   "text": "Case opened: Stale depot sensor review",
+   "visibility": "regulator",
+   "caseId": "CASE-0001",
+   "byLabel": "CDSCO Regulator (demo)",
+   "by": "USR-R01",
+   "kind": "case_opened"
+  },
+  {
+   "at": "2026-11-28T04:31:05.000Z",
+   "refs": [
+    "CLR-0001",
+    "DEV-D01-AMB"
+   ],
+   "id": "IEV-00002",
+   "text": "Clarification CLR-0001 requested from ORG-D01: Please explain why the depot sensor stopped reporting.",
+   "visibility": "shared",
+   "caseId": "CASE-0001",
+   "byLabel": "CDSCO Regulator (demo)",
+   "by": "USR-R01",
+   "kind": "clarification_requested",
+   "clarificationId": "CLR-0001"
+  },
+  {
+   "at": "2026-11-28T04:31:06.000Z",
+   "refs": [
+    "CLR-0001"
+   ],
+   "id": "IEV-00003",
+   "text": "Deccan Demo Distributors responded to CLR-0001",
+   "visibility": "shared",
+   "caseId": "CASE-0001",
+   "byLabel": "Deccan Demo Distributors",
+   "by": "USR-D01",
+   "kind": "clarification_response",
+   "clarificationId": "CLR-0001"
+  },
+  {
+   "at": "2026-11-28T04:31:07.000Z",
+   "refs": [
+    "CLR-0001"
+   ],
+   "id": "IEV-00004",
+   "text": "Clarification CLR-0001: accepted – Thank you – accepted.",
+   "visibility": "shared",
+   "caseId": "CASE-0001",
+   "byLabel": "CDSCO Regulator (demo)",
+   "by": "USR-R01",
+   "kind": "clarification_reviewed",
+   "clarificationId": "CLR-0001"
+  },
+  {
+   "at": "2026-11-28T04:31:08.000Z",
+   "refs": [],
+   "id": "IEV-00005",
+   "text": "Internal fixture note",
+   "visibility": "regulator",
+   "caseId": "CASE-0001",
+   "byLabel": "CDSCO Regulator (demo)",
+   "by": "USR-R01",
+   "kind": "note"
+  },
+  {
+   "at": "2026-11-28T04:31:09.000Z",
+   "refs": [
+    "RDC-0001"
+   ],
+   "id": "IEV-00006",
+   "visibility": "shared",
+   "ledgerEventIds": [],
+   "caseId": "CASE-0001",
+   "byLabel": "CDSCO Regulator (demo)",
+   "by": "USR-R01",
+   "text": "Decision RDC-0001: Record: no further action required – Sensor fixed, explanation accepted. Record: no further action required.",
+   "kind": "decision",
+   "decisionId": "RDC-0001"
+  }
+ ],
+ "evidence": [
+  {
+   "refId": "ALT-05",
+   "reason": "evidence used to open the case",
+   "id": "CASE-0001__alert__ALT-05",
+   "type": "alert",
+   "caseId": "CASE-0001",
+   "sourceFingerprint": "312abadd6fb6434d1fc9c4ef57b26441adfc7e7e93d2a7f6f1d7b065e35a807d",
+   "capturedAt": "2026-11-28T04:31:04.000Z",
+   "capturedBy": "USR-R01",
+   "version": null,
+   "snapshot": {
+    "stateCode": "KA",
+    "seq": 5,
+    "status": "investigating",
+    "entityId": "DEV-D01-AMB",
+    "organizationIds": [
+     "ORG-D01"
+    ],
+    "category": "device",
+    "title": "Sensor DEV-D01-AMB has not reported recently",
+    "description": "No simulated heartbeat for 48 minutes. The last known value is kept; the device is marked stale.",
+    "dedupeKey": "stale:DEV-D01-AMB",
+    "driverIds": [],
+    "triage": {
+     "lastActionAt": "2026-11-28T04:31:03.000Z"
+    },
+    "raisedAt": "2026-11-28T03:57:00.000Z",
+    "statusChangedBy": "USR-R01",
+    "statusChangedAt": "2026-11-28T04:31:03.000Z",
+    "id": "ALT-05",
+    "entityType": "device",
+    "severity": "low"
+   },
+   "currentStatus": "current",
+   "newerAssessmentId": null,
+   "assessment": null,
+   "ocr": null
+  }
+ ],
+ "clarifications": [
+  {
+   "recipientId": "ORG-D01",
+   "responses": [
+    {
+     "at": "2026-11-28T04:31:06.000Z",
+     "byLabel": "Deccan Demo Distributors",
+     "by": "USR-D01",
+     "documentIds": [],
+     "n": 1,
+     "documentChecksums": {},
+     "text": "The sensor battery was replaced; readings resumed."
+    }
+   ],
+   "respondedAt": "2026-11-28T04:31:06.000Z",
+   "recipientType": "organization",
+   "status": "accepted",
+   "id": "CLR-0001",
+   "requestedAt": "2026-11-28T04:31:05.000Z",
+   "requestedBy": "USR-R01",
+   "caseId": "CASE-0001",
+   "dueAt": "2026-12-03T04:31:05.000Z",
+   "reviews": [
+    {
+     "at": "2026-11-28T04:31:07.000Z",
+     "outcome": "accepted",
+     "shared": true,
+     "by": "USR-R01",
+     "remarks": "Thank you – accepted."
+    }
+   ],
+   "refs": [
+    "DEV-D01-AMB"
+   ],
+   "question": "Please explain why the depot sensor stopped reporting."
+  }
+ ],
+ "decisions": [
+  {
+   "at": "2026-11-28T04:31:09.000Z",
+   "targetOrgId": "ORG-D01",
+   "reason": "Sensor fixed, explanation accepted",
+   "communicatedTo": [
+    "ORG-D01"
+   ],
+   "official": false,
+   "packageIds": [],
+   "message": null,
+   "shipmentId": null,
+   "id": "RDC-0001",
+   "type": "no_further_action",
+   "policy": "demo-intervention-1.0",
+   "effects": [
+    "Record: no further action required."
+   ],
+   "caseId": "CASE-0001",
+   "by": "USR-R01",
+   "ledgerEventIds": [],
+   "label": "Record: no further action required"
+  }
+ ],
+ "shipments": [],
+ "cartons": [],
+ "ledgerEvents": [],
+ "integrityVerification": null,
+ "compliance": {
+  "ORG-D01": {
+   "id": "ORG-D01__20261201232843__p11",
+   "overallScore": 99.0,
+   "band": "higher_demo_compliance",
+   "reliability": "reliable",
+   "evidenceCoverage": 1.0,
+   "priorityFlags": [],
+   "assessedAt": "2026-12-01T23:28:43.381Z",
+   "policyVersion": "demo-compliance-1.1"
+  }
+ },
+ "audit": [
+  {
+   "action": "Opened investigation CASE-0001: Stale depot sensor review",
+   "actorUid": "USR-R01",
+   "id": "EVT-57",
+   "entityId": "CASE-0001",
+   "organizationIds": [
+    "ORG-D01"
+   ],
+   "driverIds": [],
+   "entityType": "investigation",
+   "actorLabel": "CDSCO Regulator (demo)",
+   "occurredAt": "2026-11-28T04:31:04.000Z"
+  },
+  {
+   "action": "Case note on CASE-0001 (regulator-only)",
+   "actorUid": "USR-R01",
+   "id": "EVT-61",
+   "entityId": "CASE-0001",
+   "organizationIds": [],
+   "driverIds": [],
+   "entityType": "investigation",
+   "actorLabel": "CDSCO Regulator (demo)",
+   "occurredAt": "2026-11-28T04:31:08.000Z"
+  }
+ ],
+ "openCargoObligations": [],
+ "labels": {
+  "policy": "demo-investigation-1.0",
+  "note": "Academic demonstration case – not an official CDSCO investigation or enforcement action."
+ }
+}

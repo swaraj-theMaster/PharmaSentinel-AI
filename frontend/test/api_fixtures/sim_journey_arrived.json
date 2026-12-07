@@ -1,0 +1,350 @@
+{
+ "journey": {
+  "id": "JRN-04",
+  "shipmentId": "SHP-08",
+  "routeId": "RTE-JRN-04",
+  "driverId": "DRV-03",
+  "truckId": "TRK-03",
+  "status": "arrived",
+  "progressPct": 100.0,
+  "speedKph": 0.0,
+  "clockMultiplier": 20,
+  "trackingActive": true,
+  "offRoute": false,
+  "sequence": 66,
+  "updatedAt": "2026-11-28T04:30:13+00:00",
+  "startedAt": "2026-11-28T04:30:02+00:00",
+  "endedAt": null,
+  "allocationId": "ALC-04",
+  "sourceFacilityId": "FAC-W01",
+  "destinationFacilityId": "FAC-D01",
+  "leg": "warehouse_to_distributor",
+  "pickedUpAt": "2026-11-28T04:30:39+00:00",
+  "simulated": true,
+  "simulatorVersion": "sim-v1",
+  "arrivedAt": "2026-11-28T04:30:13+00:00",
+  "completedAt": null
+ },
+ "shipment": {
+  "id": "SHP-08",
+  "leg": "warehouse_to_distributor",
+  "sourceFacilityId": "FAC-W01",
+  "destinationFacilityId": "FAC-D01",
+  "status": "awaiting_receipt",
+  "packageIds": [
+   "PKG-007",
+   "PKG-008",
+   "PKG-009",
+   "PKG-010"
+  ],
+  "receivedPackageIds": [],
+  "orderId": "ORD-06",
+  "allocationId": "ALC-04",
+  "driverId": "DRV-03",
+  "truckId": "TRK-03",
+  "dispatchedAt": "2026-11-28T04:30:39+00:00",
+  "expectedAt": null,
+  "receivedAt": null,
+  "createdBy": "USR-DRV03",
+  "ledgerStatus": "not_integrated",
+  "ledgerTxRef": null,
+  "pickupStartedAt": "2026-11-28T04:30:31+00:00",
+  "pickedUpAt": "2026-11-28T04:30:39+00:00",
+  "journeyId": "JRN-04",
+  "arrivedAt": "2026-11-28T04:30:13+00:00",
+  "receivedBy": null,
+  "writtenOffPackageIds": null,
+  "lossCaseId": null
+ },
+ "source": {
+  "id": "FAC-W01",
+  "organizationId": "ORG-W01",
+  "name": "Bhiwandi Storage Hub",
+  "stateCode": "MH",
+  "city": "Bhiwandi",
+  "capacityCartons": 2000
+ },
+ "destination": {
+  "id": "FAC-D01",
+  "organizationId": "ORG-D01",
+  "name": "Bengaluru Depot",
+  "stateCode": "KA",
+  "city": "Bengaluru",
+  "capacityCartons": 800
+ },
+ "driver": {
+  "id": "DRV-03",
+  "userId": "USR-DRV03",
+  "displayName": "Meena Iyer (demo)",
+  "demoLicenseRef": "DEMO-DL-0003",
+  "verificationStatus": "submitted",
+  "available": true,
+  "truckId": "TRK-03",
+  "stateCode": null
+ },
+ "truck": {
+  "id": "TRK-03",
+  "driverId": "DRV-03",
+  "registrationNo": "MH-04-DEMO-0003",
+  "vehicleType": "Refrigerated van",
+  "capacityCartons": 4,
+  "available": false,
+  "activeShipmentId": "SHP-08",
+  "refrigerated": true
+ },
+ "cartonCount": 4,
+ "legacy": false,
+ "live": {
+  "journeyId": "JRN-04",
+  "shipmentId": "SHP-08",
+  "driverId": "DRV-03",
+  "truckId": "TRK-03",
+  "routeId": "RTE-JRN-04",
+  "status": "arrived",
+  "sequence": 66,
+  "x": 9.3,
+  "y": 3.2,
+  "headingDeg": 0.0,
+  "segmentFrom": "J-C6",
+  "segmentTo": "F-D01",
+  "segmentPosKm": 1.3,
+  "distanceKm": 12.2,
+  "plannedDistanceKm": 12.2,
+  "progressPct": 100.0,
+  "speedKph": 0.0,
+  "targetSpeedKph": 80,
+  "clockMultiplier": 20,
+  "simElapsedSec": 570.0,
+  "offRoute": false,
+  "pendingTurn": null,
+  "junctionOptions": {},
+  "nextJunction": "F-D01",
+  "travelledNodes": [
+   "F-W01",
+   "J-B1",
+   "J-B2",
+   "J-B3",
+   "J-B4",
+   "J-B5",
+   "J-B6",
+   "J-C6",
+   "F-D01"
+  ],
+  "trackingActive": true,
+  "updatedAt": "2026-11-28T04:30:00+00:00",
+  "simulated": true,
+  "fault": null,
+  "controllerConnected": true
+ },
+ "route": {
+  "version": "fictional-net-v1",
+  "nodes": [
+   "F-W01",
+   "J-B1",
+   "J-B2",
+   "J-B3",
+   "J-B4",
+   "J-B5",
+   "J-B6",
+   "J-C6",
+   "F-D01"
+  ],
+  "cumulativeKm": [
+   0.0,
+   1.3,
+   2.9,
+   4.5,
+   6.1,
+   7.7,
+   9.3,
+   10.9,
+   12.2
+  ],
+  "totalKm": 12.2,
+  "startNode": "F-W01",
+  "destinationNode": "F-D01"
+ },
+ "canControl": true,
+ "events": [
+  {
+   "id": "JEV-0001",
+   "kind": "route_assigned",
+   "message": "Planned fictional route RTE-JRN-04: 8 roads, 12.2 km (fictional-net-v1)",
+   "at": "2026-11-28T04:30:01+00:00",
+   "simElapsedSec": 0.0
+  },
+  {
+   "id": "JEV-0002",
+   "kind": "command_play",
+   "message": "Started at 40 km/h",
+   "at": "2026-11-28T04:30:02+00:00",
+   "simElapsedSec": 0.0
+  },
+  {
+   "id": "JEV-0003",
+   "kind": "command_pause",
+   "message": "Paused (tracking stays on)",
+   "at": "2026-11-28T04:30:06+00:00",
+   "simElapsedSec": 30.0
+  },
+  {
+   "id": "JEV-0004",
+   "kind": "issue_reported",
+   "message": "Driver reported: Traffic / road closed on JRN-04 / SHP-08 – Fixture: road works ahead.",
+   "at": "2026-11-28T04:30:41+00:00",
+   "simElapsedSec": 30.0
+  },
+  {
+   "id": "JEV-0005",
+   "kind": "command_resume",
+   "message": "Resumed at 40 km/h",
+   "at": "2026-11-28T04:30:07+00:00",
+   "simElapsedSec": 30.0
+  },
+  {
+   "id": "JEV-0006",
+   "kind": "command_set_speed",
+   "message": "Speed set to 80 km/h",
+   "at": "2026-11-28T04:30:08+00:00",
+   "simElapsedSec": 30.0
+  },
+  {
+   "id": "JEV-0007",
+   "kind": "command_set_time_multiplier",
+   "message": "Simulation time 20x (vehicle speed unchanged)",
+   "at": "2026-11-28T04:30:09+00:00",
+   "simElapsedSec": 30.0
+  },
+  {
+   "id": "JEV-0008",
+   "kind": "arrived",
+   "message": "Truck arrived: JRN-04 / SHP-08 reached the destination (Meena Iyer (demo), truck MH-04-DEMO-0003). Waiting for the receiver to scan and confirm the delivery.",
+   "at": "2026-11-28T04:30:13+00:00",
+   "simElapsedSec": 570.0
+  }
+ ],
+ "note": "Simulated journey on a fictional road network. No real GPS, no real roads.",
+ "limits": {
+  "speedMinKph": 10,
+  "speedMaxKph": 80,
+  "speedStepKph": 10,
+  "timeMultipliers": [
+   1,
+   2,
+   5,
+   10,
+   20
+  ]
+ },
+ "devices": [
+  {
+   "deviceId": "DEV-JRN-04",
+   "label": "Truck TRK-03 cargo box (virtual)",
+   "facilityId": null,
+   "shipmentId": "SHP-08",
+   "journeyId": "JRN-04",
+   "storageProfileId": "SP-AMB",
+   "limits": {
+    "maxHumidityPct": 60.0,
+    "minHumidityPct": 30.0,
+    "minTempC": 15.0,
+    "maxTempC": 25.0
+   },
+   "scenario": "temperature_excursion",
+   "temperatureC": 28.46,
+   "humidityPct": 44.8,
+   "readingAt": "2026-11-28T04:30:00+00:00",
+   "sequence": 12,
+   "ageSeconds": 1.0,
+   "health": "excursion",
+   "simulated": true,
+   "history": [
+    {
+     "seq": 1,
+     "temperatureC": 19.95,
+     "humidityPct": 45.1,
+     "at": "2026-11-28T04:30:00.000Z",
+     "scenario": "normal"
+    },
+    {
+     "seq": 2,
+     "temperatureC": 20.06,
+     "humidityPct": 45.0,
+     "at": "2026-11-28T04:30:00.000Z",
+     "scenario": "normal"
+    },
+    {
+     "seq": 3,
+     "temperatureC": 19.91,
+     "humidityPct": 45.0,
+     "at": "2026-11-28T04:30:00.000Z",
+     "scenario": "normal"
+    },
+    {
+     "seq": 4,
+     "temperatureC": 19.84,
+     "humidityPct": 45.1,
+     "at": "2026-11-28T04:30:00.000Z",
+     "scenario": "normal"
+    },
+    {
+     "seq": 5,
+     "temperatureC": 19.8,
+     "humidityPct": 45.0,
+     "at": "2026-11-28T04:30:00.000Z",
+     "scenario": "normal"
+    },
+    {
+     "seq": 6,
+     "temperatureC": 19.93,
+     "humidityPct": 45.0,
+     "at": "2026-11-28T04:30:00.000Z",
+     "scenario": "normal"
+    },
+    {
+     "seq": 7,
+     "temperatureC": 23.24,
+     "humidityPct": 45.0,
+     "at": "2026-11-28T04:30:00.000Z",
+     "scenario": "temperature_excursion"
+    },
+    {
+     "seq": 8,
+     "temperatureC": 25.16,
+     "humidityPct": 44.9,
+     "at": "2026-11-28T04:30:00.000Z",
+     "scenario": "temperature_excursion"
+    },
+    {
+     "seq": 9,
+     "temperatureC": 26.41,
+     "humidityPct": 44.9,
+     "at": "2026-11-28T04:30:00.000Z",
+     "scenario": "temperature_excursion"
+    },
+    {
+     "seq": 10,
+     "temperatureC": 27.31,
+     "humidityPct": 44.9,
+     "at": "2026-11-28T04:30:00.000Z",
+     "scenario": "temperature_excursion"
+    },
+    {
+     "seq": 11,
+     "temperatureC": 28.0,
+     "humidityPct": 44.8,
+     "at": "2026-11-28T04:30:00.000Z",
+     "scenario": "temperature_excursion"
+    },
+    {
+     "seq": 12,
+     "temperatureC": 28.46,
+     "humidityPct": 44.8,
+     "at": "2026-11-28T04:30:00.000Z",
+     "scenario": "temperature_excursion"
+    }
+   ],
+   "canSetScenario": true
+  }
+ ]
+}

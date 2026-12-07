@@ -1,0 +1,24 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Safely stops the cloud-connected FastAPI backend, Besu validators, and local frontend ports.
+$ErrorActionPreference = 'Stop'
+$Root = Split-Path -Parent $PSScriptRoot
+$Python = Join-Path $Root 'backend\.venv\Scripts\python.exe'
+$TokenFile = Join-Path $Root 'backend\.runtime\quiesce.token'
+
+if (Test-Path $TokenFile) {
+  $tok = (Get-Content $TokenFile -Raw).Trim()
+  try {
+    Invoke-RestMethod -Method Post -Uri 'http://127.0.0.1:8000/internal/quiesce' -Headers @{ 'X-Quiesce-Token' = $tok } -TimeoutSec 25 | Out-Null
+    Write-Host '[ok] Backend quiesced safely.' -ForegroundColor Green
+  } catch {
+    Write-Host '[warn] Backend quiesce skipped (not running or already stopped).' -ForegroundColor Yellow
+  }
+}
+
+Get-NetTCPConnection -State Listen -ErrorAction SilentlyContinue | Where-Object { $_.LocalPort -in 7357, 8000 } | ForEach-Object {
+  Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue
+}
+
+& $Python (Join-Path $Root 'blockchain\scripts\besunet.py') stop
+Write-Host '[ok] Cloud-connected local services stopped.' -ForegroundColor Green

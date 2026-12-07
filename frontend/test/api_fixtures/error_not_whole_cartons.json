@@ -1,0 +1,8 @@
+{
+ "code": "quantity_not_whole_cartons",
+ "message": "Cartons are shipped whole and never split, so 750 units cannot be supplied exactly. Choose 700 units (7 cartons) or 800 units (8 cartons).",
+ "fieldErrors": {
+  "requestedUnits": "Choose 700 units (7 cartons) or 800 units (8 cartons)."
+ },
+ "correlationId": "req-6df0897f3272"
+}

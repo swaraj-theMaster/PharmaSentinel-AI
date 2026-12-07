@@ -1,0 +1,11 @@
+{
+ "uid": "USR-M01",
+ "role": "manufacturer",
+ "displayName": "Asha Kulkarni (demo)",
+ "email": "manufacturer@demo.example",
+ "status": "active",
+ "organizationId": "ORG-M01",
+ "driverId": null,
+ "phone": "+91 90000 00001",
+ "isDemoAccount": true
+}

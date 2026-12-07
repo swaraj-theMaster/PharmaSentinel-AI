@@ -1,0 +1,5 @@
+{
+ "code": "forbidden",
+ "message": "Only the assigned driver can drive this truck. Others can watch it.",
+ "correlationId": "req-5cc27950d531"
+}

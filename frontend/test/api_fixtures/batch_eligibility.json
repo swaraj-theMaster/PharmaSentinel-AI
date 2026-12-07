@@ -1,0 +1,30 @@
+{
+ "policyId": "demo_policy_v1",
+ "eligible": true,
+ "checks": [
+  {
+   "id": "organization_active",
+   "label": "Organisation account is active",
+   "passed": true,
+   "detail": "Sentinel Demo Pharmaceuticals · Active"
+  },
+  {
+   "id": "gmp_on_file",
+   "label": "GMP certificate on file",
+   "passed": true,
+   "detail": "DEMO-GMP-0101 · Under review. Not verified – accepted by the demo policy because it is on file and not rejected or expired."
+  },
+  {
+   "id": "licence_on_file",
+   "label": "Manufacturing licence on file",
+   "passed": true,
+   "detail": "DEMO-MFG-LIC-0101 · Submitted. Not verified – accepted by the demo policy because it is on file and not rejected or expired."
+  },
+  {
+   "id": "plant_registered",
+   "label": "Production facility registered",
+   "passed": true,
+   "detail": "Pune Plant 1"
+  }
+ ]
+}

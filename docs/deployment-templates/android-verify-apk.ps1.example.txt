@@ -1,0 +1,63 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Stage 14: verify a release APK (no password needed). Prints a report and exits 1 on any failure.
+#   scripts\android-verify-apk.ps1 [-Apk <path>] [-ApiHost <host>]
+param(
+  [string]$Apk = (Get-ChildItem (Join-Path $env:USERPROFILE 'PharmaSentinelPrivate\android\release') -Filter 'PharmaSentinel-AI-v*.apk' |
+                  Sort-Object LastWriteTime | Select-Object -Last 1).FullName,
+  [string]$ApiHost = 'your-api-host.example',
+  [string]$Json = ''
+)
+$ErrorActionPreference = 'Stop'
+$sdk = if ($env:ANDROID_HOME) { $env:ANDROID_HOME } else { Join-Path $env:LOCALAPPDATA 'Android\Sdk' }
+$bt = Get-ChildItem (Join-Path $sdk 'build-tools') -Directory | Sort-Object Name | Select-Object -Last 1
+$apksigner = Join-Path $bt.FullName 'apksigner.bat'
+$aapt = Join-Path $bt.FullName 'aapt2.exe'
+$fail = @(); $r = [ordered]@{ apk = (Split-Path $Apk -Leaf) }
+function Check($name, $ok, $detail) { $script:r[$name] = $detail; if (-not $ok) { $script:fail += "$name ($detail)" }
+  Write-Host ("[{0}] {1}: {2}" -f $(if ($ok) { 'ok' } else { 'FAIL' }), $name, $detail) -ForegroundColor $(if ($ok) { 'Green' } else { 'Red' }) }
+
+$r.sizeMB = [math]::Round((Get-Item $Apk).Length / 1MB, 1)
+$r.sha256 = (Get-FileHash $Apk -Algorithm SHA256).Hash.ToLower()
+Write-Host "APK $Apk  $($r.sizeMB) MB  sha256 $($r.sha256)"
+
+$sig = (& $apksigner verify --verbose --print-certs $Apk 2>&1) -join "`n"
+Check 'signature' ($sig -match 'Verifies' -and $LASTEXITCODE -eq 0) (($sig -split "`n" | Where-Object { $_ -match 'Verified using v\d.*true' }) -join '; ')
+$dn = ([regex]::Match($sig, 'Signer #1 certificate DN: (.+)')).Groups[1].Value
+Check 'not debug key' ($dn -and $dn -notmatch 'Android Debug') $dn
+$r.certSha256 = ([regex]::Match($sig, 'Signer #1 certificate SHA-256 digest: ([0-9a-f]+)')).Groups[1].Value
+$r.certSha1 = ([regex]::Match($sig, 'Signer #1 certificate SHA-1 digest: ([0-9a-f]+)')).Groups[1].Value
+
+$badging = (& $aapt dump badging $Apk 2>&1) -join "`n"
+$pkg = [regex]::Match($badging, "package: name='([^']+)' versionCode='(\d+)' versionName='([^']+)'")
+Check 'application id' ($pkg.Groups[1].Value -eq 'com.pharmasentinel.ai') $pkg.Groups[1].Value
+$r.versionCode = $pkg.Groups[2].Value; $r.versionName = $pkg.Groups[3].Value
+$r.minSdk = ([regex]::Match($badging, "minSdkVersion:'(\d+)'")).Groups[1].Value
+$r.targetSdk = ([regex]::Match($badging, "targetSdkVersion:'(\d+)'")).Groups[1].Value
+Write-Host "version $($r.versionName) ($($r.versionCode)), minSdk $($r.minSdk), targetSdk $($r.targetSdk)"
+Check 'release (not debuggable)' ($badging -notmatch 'application-debuggable') 'no application-debuggable flag'
+$perms = [regex]::Matches($badging, "uses-permission: name='([^']+)'(?: maxSdkVersion='(\d+)')?") |
+  ForEach-Object { if ($_.Groups[2].Value) { "$($_.Groups[1].Value) (max SDK $($_.Groups[2].Value))" } else { $_.Groups[1].Value } }
+$r.permissions = @($perms)
+$allowed = '^android\.permission\.(INTERNET|CAMERA|ACCESS_NETWORK_STATE)$|^com\.google\.android\.providers\.gsf\.permission\.READ_GSERVICES$|^com\.pharmasentinel\.ai\.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION$'
+$extra = @($perms | Where-Object { $_ -notmatch $allowed })
+Check 'permissions' ($extra.Count -eq 0) ("{0}{1}" -f ($perms -join ', '), $(if ($extra) { " | UNEXPECTED: $($extra -join ', ')" } else { '' }))
+$r.abis = ([regex]::Match($badging, "native-code: (.+)")).Groups[1].Value
+Write-Host "native code: $($r.abis)"
+
+# what the Dart code was compiled with (strings in libapp.so for arm64)
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+$zip = [IO.Compression.ZipFile]::OpenRead($Apk)
+try {
+  $e = $zip.Entries | Where-Object { $_.FullName -eq 'lib/arm64-v8a/libapp.so' } | Select-Object -First 1
+  $ms = New-Object IO.MemoryStream; $s = $e.Open(); $s.CopyTo($ms); $s.Dispose()
+  $txt = [Text.Encoding]::ASCII.GetString($ms.ToArray())
+  $r.hasDebugKeystoreFile = [bool]($zip.Entries | Where-Object { $_.FullName -match '\.(jks|keystore|p12)$' })
+} finally { $zip.Dispose() }
+Check 'https API host compiled in' ($txt.Contains("https://$ApiHost/api/v1")) "https://$ApiHost/api/v1"
+Check 'production Firebase project' ($txt.Contains('your-firebase-project-id') -and $txt.Contains(':android:')) 'your-firebase-project-id + Android app id'
+Check 'no keystore inside APK' (-not $r.hasDebugKeystoreFile) 'no .jks/.keystore/.p12 entries'
+Check 'no service-account material' (-not ($txt -match 'BEGIN PRIVATE KEY|private_key_id|service_account')) 'no private key / service account strings'
+if ($Json) { $r | ConvertTo-Json -Depth 4 | Set-Content -Encoding utf8 $Json }
+if ($fail.Count) { Write-Host "FAILED: $($fail -join '; ')" -ForegroundColor Red; exit 1 }
+Write-Host '[ok] APK verification passed.' -ForegroundColor Green

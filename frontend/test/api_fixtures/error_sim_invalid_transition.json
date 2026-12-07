@@ -1,0 +1,5 @@
+{
+ "code": "invalid_transition",
+ "message": "Only a paused truck can be resumed.",
+ "correlationId": "req-8a1ebff20b0a"
+}

@@ -1,0 +1,96 @@
+{
+ "findingsByKind": {
+  "ml_anomaly": 2,
+  "graph_flow": 0,
+  "ocr_registry": 1,
+  "compliance_warning": 1
+ },
+ "blockchainIntegrityAlerts": 1,
+ "openFindings": 4,
+ "assessments": 2,
+ "models": {
+  "shipment": {
+   "version": "shipment-if-20261201-232824-0f7f",
+   "threshold": 0.44292343962389313,
+   "trainedAt": "2026-12-01T23:28:24.112167+00:00",
+   "test": {
+    "n": 64,
+    "positives": 5,
+    "tp": 5,
+    "fp": 7,
+    "tn": 52,
+    "fn": 0,
+    "accuracy": 0.8906,
+    "precision": 0.4167,
+    "recall": 1.0,
+    "f1": 0.5882,
+    "false_positive_rate": 0.1186,
+    "false_negative_rate": 0.0,
+    "roc_auc": 0.9695,
+    "average_precision": 0.7342
+   },
+   "label": "Completed delivery leg (truck journey)"
+  },
+  "order": {
+   "version": "order-if-20261201-232829-2c51",
+   "threshold": 0.5495071949642559,
+   "trainedAt": "2026-12-01T23:28:29.738677+00:00",
+   "test": {
+    "n": 128,
+    "positives": 8,
+    "tp": 1,
+    "fp": 2,
+    "tn": 118,
+    "fn": 7,
+    "accuracy": 0.9297,
+    "precision": 0.3333,
+    "recall": 0.125,
+    "f1": 0.1818,
+    "false_positive_rate": 0.0167,
+    "false_negative_rate": 0.875,
+    "roc_auc": 0.7219,
+    "average_precision": 0.2032
+   },
+   "label": "Purchase request"
+  },
+  "pharmacy_week": {
+   "version": "pharmacy_week-if-20261201-232835-eab9",
+   "threshold": 0.5657805307754931,
+   "trainedAt": "2026-12-01T23:28:35.305898+00:00",
+   "test": {
+    "n": 40,
+    "positives": 3,
+    "tp": 0,
+    "fp": 1,
+    "tn": 36,
+    "fn": 3,
+    "accuracy": 0.9,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "false_positive_rate": 0.027,
+    "false_negative_rate": 1.0,
+    "roc_auc": 0.7297,
+    "average_precision": 0.3135
+   },
+   "label": "Pharmacy dispensing activity (trailing 7 days)"
+  }
+ },
+ "ocrStates": {
+  "waiting": 4,
+  "processing": 0,
+  "completed": 2,
+  "failed": 0,
+  "retry_required": 0
+ },
+ "graphComputedAt": "2026-12-01T23:28:43.346088+00:00",
+ "evidenceCategories": {
+  "ml_anomaly": "Statistical anomaly (Isolation Forest) – prompts human review",
+  "graph_flow": "Deterministic graph rule (NetworkX) – not machine learning",
+  "ocr_registry": "OCR + synthetic academic registry comparison",
+  "compliance_warning": "Academic compliance policy",
+  "blockchain_integrity": "Stage 8 blockchain-backed integrity verification",
+  "rule": "Existing deterministic business rules (Stages 5–8)",
+  "infrastructure": "Infrastructure problems (e.g. blockchain unavailable) – not misconduct"
+ }
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stage 14: only the private cache sub-folder with files the user downloaded in the app. -->
+<paths>
+    <cache-path name="shared_files" path="shared_files/" />
+</paths>

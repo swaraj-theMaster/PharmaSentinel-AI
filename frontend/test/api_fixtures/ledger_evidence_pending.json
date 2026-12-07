@@ -1,0 +1,63 @@
+{
+ "ref": "BAT-06",
+ "overall": "pending",
+ "counts": {
+  "pending": 2
+ },
+ "items": [
+  {
+   "id": "0x1adf71cd656c052c6d81a7bbf4d5455756e97cf5ba2d14597c7343fb722a115e",
+   "eventKey": "CARTONS_REGISTERED|BAT-06",
+   "eventType": "CARTONS_REGISTERED",
+   "label": "Cartons registered",
+   "origin": "native",
+   "entityType": "BATCH",
+   "entityId": "BAT-06",
+   "refs": [
+    "BAT-06",
+    "PKG-038",
+    "PKG-039",
+    "QR-PKG-038",
+    "QR-PKG-039"
+   ],
+   "cartonIds": [
+    "PKG-038",
+    "PKG-039"
+   ],
+   "operationTime": "2026-11-28T04:31:00+00:00",
+   "createdAt": "2026-11-28T04:31:00+00:00",
+   "status": "pending",
+   "statusText": "Waiting to be written to the blockchain",
+   "payloadHash": "0x0fbd8663e0f01174c3ccac5e705ff2af93542c9c67e9297812a69a95ffef01e7",
+   "sequence": null,
+   "attempts": 0,
+   "lastError": null,
+   "recovered": false,
+   "tx": null
+  },
+  {
+   "id": "0x7bdae3f5da4e46963981b0881972c6220b95bf43882964800bbb4d7c65672a82",
+   "eventKey": "BATCH_CREATED|BAT-06",
+   "eventType": "BATCH_CREATED",
+   "label": "Batch created",
+   "origin": "native",
+   "entityType": "BATCH",
+   "entityId": "BAT-06",
+   "refs": [
+    "BAT-06",
+    "FX-S8-01"
+   ],
+   "cartonIds": [],
+   "operationTime": "2026-11-28T04:31:00+00:00",
+   "createdAt": "2026-11-28T04:31:00+00:00",
+   "status": "pending",
+   "statusText": "Waiting to be written to the blockchain",
+   "payloadHash": "0xfa17a010188fa31e6522c151355a33b289f71b8a3e47bd7d8a093ec1957d04ce",
+   "sequence": null,
+   "attempts": 0,
+   "lastError": null,
+   "recovered": false,
+   "tx": null
+  }
+ ]
+}

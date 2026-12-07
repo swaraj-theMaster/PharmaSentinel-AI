@@ -1,0 +1,56 @@
+{
+ "clarification": {
+  "id": "CLR-0001",
+  "caseId": "CASE-0001",
+  "recipientType": "organization",
+  "recipientId": "ORG-D01",
+  "question": "Please explain why the depot sensor stopped reporting.",
+  "refs": [
+   "DEV-D01-AMB"
+  ],
+  "requestedAt": "2026-11-28T04:31:05.000Z",
+  "dueAt": "2026-12-03T04:31:05.000Z",
+  "status": "requested",
+  "respondedAt": null,
+  "responses": [],
+  "reviews": [],
+  "overdue": true
+ },
+ "case": {
+  "origin": "manual",
+  "deadlineAt": "2026-12-05T04:31:04.000Z",
+  "status": "awaiting_clarification",
+  "createdByLabel": "CDSCO Regulator (demo)",
+  "title": "Stale depot sensor review",
+  "driverIds": [],
+  "createdBy": "USR-R01",
+  "organizationIds": [
+   "ORG-D01"
+  ],
+  "disclosedToOrganizationIds": [
+   "ORG-D01"
+  ],
+  "official": false,
+  "priority": "medium",
+  "evidenceCategories": [
+   "device"
+  ],
+  "packageIds": [],
+  "resolution": null,
+  "summary": "Fixture case",
+  "shipmentIds": [],
+  "latestActivityAt": "2026-11-28T04:31:05.000Z",
+  "id": "CASE-0001",
+  "createdAt": "2026-11-28T04:31:04.000Z",
+  "policy": "demo-investigation-1.0",
+  "linkedFindingIds": [],
+  "stateCodes": [
+   "KA"
+  ],
+  "assignee": null,
+  "batchIds": [],
+  "linkedAlertIds": [
+   "ALT-05"
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "uid": "DCbox0BpMaImwcKSSELXSdOZwCC5",
+ "role": "manufacturer",
+ "displayName": "Fixture Applicant (demo)",
+ "email": "fixture.maker@demo.example",
+ "status": "pending",
+ "organizationId": null,
+ "driverId": null,
+ "phone": null,
+ "isDemoAccount": false
+}

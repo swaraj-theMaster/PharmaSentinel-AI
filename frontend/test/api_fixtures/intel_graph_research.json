@@ -1,0 +1,749 @@
+{
+ "scope": "research",
+ "ruleVersion": "graph-rules-1.1",
+ "computedAt": "2026-12-01T23:28:43.266766+00:00",
+ "counts": {
+  "nodes": 15,
+  "authorizedEdges": 15,
+  "observedEdges": 19,
+  "transfers": 31,
+  "weaklyConnectedComponents": 1,
+  "nonTrivialStronglyConnected": 2
+ },
+ "betweennessMethod": "exact",
+ "metrics": {
+  "RM1": {
+   "type": "manufacturer",
+   "name": "Research Manufacturer 1",
+   "inDegree": 0,
+   "outDegree": 2,
+   "unitsIn": 0,
+   "unitsOut": 7200,
+   "transfersIn": 0,
+   "transfersOut": 4,
+   "degreeCentrality": 0.1429,
+   "betweenness": 0.0,
+   "authorizedPartners": 2
+  },
+  "RW1": {
+   "type": "warehouse",
+   "name": "Research Warehouse 1",
+   "inDegree": 1,
+   "outDegree": 2,
+   "unitsIn": 6000,
+   "unitsOut": 6600,
+   "transfersIn": 3,
+   "transfersOut": 5,
+   "degreeCentrality": 0.2143,
+   "betweenness": 0.0495,
+   "authorizedPartners": 3
+  },
+  "RW2": {
+   "type": "warehouse",
+   "name": "Research Warehouse 2",
+   "inDegree": 1,
+   "outDegree": 2,
+   "unitsIn": 1200,
+   "unitsOut": 900,
+   "transfersIn": 1,
+   "transfersOut": 2,
+   "degreeCentrality": 0.2143,
+   "betweenness": 0.0165,
+   "authorizedPartners": 2
+  },
+  "RD1": {
+   "type": "distributor",
+   "name": "Research Distributor 1 (large, legitimate hub)",
+   "inDegree": 2,
+   "outDegree": 7,
+   "unitsIn": 6100,
+   "unitsOut": 2800,
+   "transfersIn": 5,
+   "transfersOut": 14,
+   "degreeCentrality": 0.6429,
+   "betweenness": 0.1264,
+   "authorizedPartners": 8
+  },
+  "RD2": {
+   "type": "distributor",
+   "name": "Research Distributor 2",
+   "inDegree": 2,
+   "outDegree": 2,
+   "unitsIn": 870,
+   "unitsOut": 450,
+   "transfersIn": 2,
+   "transfersOut": 2,
+   "degreeCentrality": 0.2857,
+   "betweenness": 0.0604,
+   "authorizedPartners": 3
+  },
+  "RD3": {
+   "type": "distributor",
+   "name": "Research Distributor 3",
+   "inDegree": 2,
+   "outDegree": 2,
+   "unitsIn": 780,
+   "unitsOut": 420,
+   "transfersIn": 2,
+   "transfersOut": 2,
+   "degreeCentrality": 0.2857,
+   "betweenness": 0.0879,
+   "authorizedPartners": 2
+  },
+  "RP1": {
+   "type": "pharmacy",
+   "name": "Research Pharmacy 1",
+   "inDegree": 1,
+   "outDegree": 0,
+   "unitsIn": 400,
+   "unitsOut": 0,
+   "transfersIn": 2,
+   "transfersOut": 0,
+   "degreeCentrality": 0.0714,
+   "betweenness": 0.0,
+   "authorizedPartners": 1
+  },
+  "RP2": {
+   "type": "pharmacy",
+   "name": "Research Pharmacy 2",
+   "inDegree": 1,
+   "outDegree": 1,
+   "unitsIn": 400,
+   "unitsOut": 100,
+   "transfersIn": 2,
+   "transfersOut": 1,
+   "degreeCentrality": 0.1429,
+   "betweenness": 0.0,
+   "authorizedPartners": 1
+  },
+  "RP3": {
+   "type": "pharmacy",
+   "name": "Research Pharmacy 3",
+   "inDegree": 1,
+   "outDegree": 0,
+   "unitsIn": 400,
+   "unitsOut": 0,
+   "transfersIn": 2,
+   "transfersOut": 0,
+   "degreeCentrality": 0.0714,
+   "betweenness": 0.0,
+   "authorizedPartners": 1
+  },
+  "RP4": {
+   "type": "pharmacy",
+   "name": "Research Pharmacy 4",
+   "inDegree": 1,
+   "outDegree": 0,
+   "unitsIn": 400,
+   "unitsOut": 0,
+   "transfersIn": 2,
+   "transfersOut": 0,
+   "degreeCentrality": 0.0714,
+   "betweenness": 0.0,
+   "authorizedPartners": 1
+  },
+  "RP5": {
+   "type": "pharmacy",
+   "name": "Research Pharmacy 5",
+   "inDegree": 2,
+   "outDegree": 1,
+   "unitsIn": 700,
+   "unitsOut": 280,
+   "transfersIn": 3,
+   "transfersOut": 1,
+   "degreeCentrality": 0.2143,
+   "betweenness": 0.0659,
+   "authorizedPartners": 2
+  },
+  "RP6": {
+   "type": "pharmacy",
+   "name": "Research Pharmacy 6",
+   "inDegree": 2,
+   "outDegree": 0,
+   "unitsIn": 800,
+   "unitsOut": 0,
+   "transfersIn": 3,
+   "transfersOut": 0,
+   "degreeCentrality": 0.1429,
+   "betweenness": 0.0,
+   "authorizedPartners": 1
+  },
+  "RP7": {
+   "type": "pharmacy",
+   "name": "Research Pharmacy 7",
+   "inDegree": 1,
+   "outDegree": 0,
+   "unitsIn": 400,
+   "unitsOut": 0,
+   "transfersIn": 2,
+   "transfersOut": 0,
+   "degreeCentrality": 0.0714,
+   "betweenness": 0.0,
+   "authorizedPartners": 1
+  },
+  "RP8": {
+   "type": "pharmacy",
+   "name": "Research Pharmacy 8",
+   "inDegree": 1,
+   "outDegree": 0,
+   "unitsIn": 150,
+   "unitsOut": 0,
+   "transfersIn": 1,
+   "transfersOut": 0,
+   "degreeCentrality": 0.0714,
+   "betweenness": 0.0,
+   "authorizedPartners": 1
+  },
+  "RP9": {
+   "type": "pharmacy",
+   "name": "Research Pharmacy 9",
+   "inDegree": 1,
+   "outDegree": 0,
+   "unitsIn": 150,
+   "unitsOut": 0,
+   "transfersIn": 1,
+   "transfersOut": 0,
+   "degreeCentrality": 0.0714,
+   "betweenness": 0.0,
+   "authorizedPartners": 1
+  }
+ },
+ "weaklyConnected": [
+  {
+   "members": [
+    "RD1",
+    "RD2",
+    "RD3",
+    "RM1",
+    "RP1",
+    "RP2",
+    "RP3",
+    "RP4",
+    "RP5",
+    "RP6",
+    "RP7",
+    "RP8",
+    "RP9",
+    "RW1",
+    "RW2"
+   ]
+  }
+ ],
+ "stronglyConnected": [
+  {
+   "members": [
+    "RD2",
+    "RD3",
+    "RP5"
+   ]
+  },
+  {
+   "members": [
+    "RD1",
+    "RP2"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "kind": "unauthorized_transfer",
+   "severity": "high",
+   "nodes": [
+    "RW2",
+    "RP6"
+   ],
+   "edges": [
+    {
+     "from": "RW2",
+     "to": "RP6"
+    }
+   ],
+   "refs": [
+    "RSHP-028"
+   ],
+   "units": 400,
+   "rule": "observed transfer without an active authorised supply link (seller → buyer)",
+   "text": "1 transfer(s), 400 units, from RW2 (warehouse) to RP6 (pharmacy) although no active supply link RW2 → RP6 exists.",
+   "key": "unauthorized_transfer:RW2>RP6"
+  },
+  {
+   "kind": "unexpected_role_transfer",
+   "severity": "medium",
+   "nodes": [
+    "RW2",
+    "RP6"
+   ],
+   "edges": [
+    {
+     "from": "RW2",
+     "to": "RP6"
+    }
+   ],
+   "refs": [
+    "RSHP-028"
+   ],
+   "units": 400,
+   "rule": "role pair outside manufacturer→warehouse→distributor→pharmacy (returns excepted)",
+   "text": "A warehouse sent medicines to a pharmacy (RW2 → RP6), which is not part of the expected forward flow and is not recorded as a return.",
+   "key": "unexpected_role_transfer:RW2>RP6"
+  },
+  {
+   "kind": "unauthorized_transfer",
+   "severity": "high",
+   "nodes": [
+    "RD3",
+    "RD2"
+   ],
+   "edges": [
+    {
+     "from": "RD3",
+     "to": "RD2"
+    }
+   ],
+   "refs": [
+    "RSHP-031"
+   ],
+   "units": 270,
+   "rule": "observed transfer without an active authorised supply link (seller → buyer)",
+   "text": "1 transfer(s), 270 units, from RD3 (distributor) to RD2 (distributor) although no active supply link RD3 → RD2 exists.",
+   "key": "unauthorized_transfer:RD3>RD2"
+  },
+  {
+   "kind": "unexpected_role_transfer",
+   "severity": "medium",
+   "nodes": [
+    "RD3",
+    "RD2"
+   ],
+   "edges": [
+    {
+     "from": "RD3",
+     "to": "RD2"
+    }
+   ],
+   "refs": [
+    "RSHP-031"
+   ],
+   "units": 270,
+   "rule": "role pair outside manufacturer→warehouse→distributor→pharmacy (returns excepted)",
+   "text": "A distributor sent medicines to a distributor (RD3 → RD2), which is not part of the expected forward flow and is not recorded as a return.",
+   "key": "unexpected_role_transfer:RD3>RD2"
+  },
+  {
+   "kind": "unauthorized_transfer",
+   "severity": "high",
+   "nodes": [
+    "RP5",
+    "RD3"
+   ],
+   "edges": [
+    {
+     "from": "RP5",
+     "to": "RD3"
+    }
+   ],
+   "refs": [
+    "RSHP-030"
+   ],
+   "units": 280,
+   "rule": "observed transfer without an active authorised supply link (seller → buyer)",
+   "text": "1 transfer(s), 280 units, from RP5 (pharmacy) to RD3 (distributor) although no active supply link RP5 → RD3 exists.",
+   "key": "unauthorized_transfer:RP5>RD3"
+  },
+  {
+   "kind": "unexpected_role_transfer",
+   "severity": "medium",
+   "nodes": [
+    "RP5",
+    "RD3"
+   ],
+   "edges": [
+    {
+     "from": "RP5",
+     "to": "RD3"
+    }
+   ],
+   "refs": [
+    "RSHP-030"
+   ],
+   "units": 280,
+   "rule": "role pair outside manufacturer→warehouse→distributor→pharmacy (returns excepted)",
+   "text": "A pharmacy sent medicines to a distributor (RP5 → RD3), which is not part of the expected forward flow and is not recorded as a return.",
+   "key": "unexpected_role_transfer:RP5>RD3"
+  },
+  {
+   "kind": "circular_flow",
+   "severity": "high",
+   "nodes": [
+    "RD3",
+    "RD2",
+    "RP5"
+   ],
+   "edges": [
+    {
+     "from": "RD3",
+     "to": "RD2"
+    },
+    {
+     "from": "RD2",
+     "to": "RP5"
+    },
+    {
+     "from": "RP5",
+     "to": "RD3"
+    }
+   ],
+   "refs": [
+    "RSHP-029",
+    "RSHP-030",
+    "RSHP-031"
+   ],
+   "units": 850,
+   "rule": "directed cycle in the observed transfer graph (length ≤ 6), not explained by returns",
+   "text": "Medicines moved in a closed loop RD3 → RD2 → RP5 → RD3. Unexplained circular flows deserve review.",
+   "key": "circular_flow:RD3>RD2>RP5"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "legitimate_return",
+   "nodes": [
+    "RP2",
+    "RD1"
+   ],
+   "edges": [
+    {
+     "from": "RP2",
+     "to": "RD1"
+    }
+   ],
+   "refs": [
+    "RSHP-027"
+   ],
+   "text": "RP2 → RD1: 1 recorded return(s) along the authorised link RD1 → RP2. Not a finding."
+  },
+  {
+   "kind": "high_connectivity",
+   "nodes": [
+    "RD1"
+   ],
+   "edges": [],
+   "refs": [],
+   "text": "RD1 (distributor) is among the most connected organisations (degree centrality 0.6429); all its observed transfers follow authorised links. High connectivity alone is not suspicious – no finding."
+  }
+ ],
+ "edges": [
+  {
+   "from": "RM1",
+   "to": "RW1",
+   "transfers": 3,
+   "units": 6000,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-001",
+    "RSHP-002",
+    "RSHP-003"
+   ]
+  },
+  {
+   "from": "RM1",
+   "to": "RW2",
+   "transfers": 1,
+   "units": 1200,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-004"
+   ]
+  },
+  {
+   "from": "RW1",
+   "to": "RD1",
+   "transfers": 4,
+   "units": 6000,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-005",
+    "RSHP-006",
+    "RSHP-007",
+    "RSHP-008"
+   ]
+  },
+  {
+   "from": "RW1",
+   "to": "RD2",
+   "transfers": 1,
+   "units": 600,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-009"
+   ]
+  },
+  {
+   "from": "RW2",
+   "to": "RD3",
+   "transfers": 1,
+   "units": 500,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-010"
+   ]
+  },
+  {
+   "from": "RW2",
+   "to": "RP6",
+   "transfers": 1,
+   "units": 400,
+   "authorized": false,
+   "returns": 0,
+   "refs": [
+    "RSHP-028"
+   ]
+  },
+  {
+   "from": "RD1",
+   "to": "RP1",
+   "transfers": 2,
+   "units": 400,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-011",
+    "RSHP-012"
+   ]
+  },
+  {
+   "from": "RD1",
+   "to": "RP2",
+   "transfers": 2,
+   "units": 400,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-013",
+    "RSHP-014"
+   ]
+  },
+  {
+   "from": "RD1",
+   "to": "RP3",
+   "transfers": 2,
+   "units": 400,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-015",
+    "RSHP-016"
+   ]
+  },
+  {
+   "from": "RD1",
+   "to": "RP4",
+   "transfers": 2,
+   "units": 400,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-017",
+    "RSHP-018"
+   ]
+  },
+  {
+   "from": "RD1",
+   "to": "RP5",
+   "transfers": 2,
+   "units": 400,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-019",
+    "RSHP-020"
+   ]
+  },
+  {
+   "from": "RD1",
+   "to": "RP6",
+   "transfers": 2,
+   "units": 400,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-021",
+    "RSHP-022"
+   ]
+  },
+  {
+   "from": "RD1",
+   "to": "RP7",
+   "transfers": 2,
+   "units": 400,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-023",
+    "RSHP-024"
+   ]
+  },
+  {
+   "from": "RD2",
+   "to": "RP8",
+   "transfers": 1,
+   "units": 150,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-025"
+   ]
+  },
+  {
+   "from": "RD2",
+   "to": "RP5",
+   "transfers": 1,
+   "units": 300,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-029"
+   ]
+  },
+  {
+   "from": "RD3",
+   "to": "RP9",
+   "transfers": 1,
+   "units": 150,
+   "authorized": true,
+   "returns": 0,
+   "refs": [
+    "RSHP-026"
+   ]
+  },
+  {
+   "from": "RD3",
+   "to": "RD2",
+   "transfers": 1,
+   "units": 270,
+   "authorized": false,
+   "returns": 0,
+   "refs": [
+    "RSHP-031"
+   ]
+  },
+  {
+   "from": "RP2",
+   "to": "RD1",
+   "transfers": 1,
+   "units": 100,
+   "authorized": false,
+   "returns": 1,
+   "refs": [
+    "RSHP-027"
+   ]
+  },
+  {
+   "from": "RP5",
+   "to": "RD3",
+   "transfers": 1,
+   "units": 280,
+   "authorized": false,
+   "returns": 0,
+   "refs": [
+    "RSHP-030"
+   ]
+  }
+ ],
+ "authorized": [
+  {
+   "from": "RD1",
+   "to": "RP1"
+  },
+  {
+   "from": "RD1",
+   "to": "RP2"
+  },
+  {
+   "from": "RD1",
+   "to": "RP3"
+  },
+  {
+   "from": "RD1",
+   "to": "RP4"
+  },
+  {
+   "from": "RD1",
+   "to": "RP5"
+  },
+  {
+   "from": "RD1",
+   "to": "RP6"
+  },
+  {
+   "from": "RD1",
+   "to": "RP7"
+  },
+  {
+   "from": "RD2",
+   "to": "RP5"
+  },
+  {
+   "from": "RD2",
+   "to": "RP8"
+  },
+  {
+   "from": "RD3",
+   "to": "RP9"
+  },
+  {
+   "from": "RM1",
+   "to": "RW1"
+  },
+  {
+   "from": "RM1",
+   "to": "RW2"
+  },
+  {
+   "from": "RW1",
+   "to": "RD1"
+  },
+  {
+   "from": "RW1",
+   "to": "RD2"
+  },
+  {
+   "from": "RW2",
+   "to": "RD3"
+  }
+ ],
+ "groundTruth": {
+  "unauthorized": [
+   [
+    "RW2",
+    "RP6"
+   ],
+   [
+    "RP5",
+    "RD3"
+   ],
+   [
+    "RD3",
+    "RD2"
+   ]
+  ],
+  "circular": [
+   [
+    "RD2",
+    "RP5",
+    "RD3"
+   ]
+  ],
+  "legitimateHub": "RD1",
+  "legitimateReturn": [
+   "RP2",
+   "RD1"
+  ]
+ },
+ "label": "Isolated synthetic research graph – not operational data."
+}

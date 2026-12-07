@@ -1,0 +1,54 @@
+{
+ "kpis": [
+  {
+   "id": "incoming",
+   "label": "Incoming shipments",
+   "value": "1",
+   "caption": "From manufacturers",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "available",
+   "label": "Available units",
+   "value": "600",
+   "caption": "Ready to allocate",
+   "emphasis": "good"
+  },
+  {
+   "id": "reserved",
+   "label": "Reserved units",
+   "value": "200",
+   "caption": "Held for accepted orders",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "requests",
+   "label": "Pending distributor requests",
+   "value": "1",
+   "caption": "Waiting for your decision",
+   "emphasis": "attention"
+  },
+  {
+   "id": "trucks",
+   "label": "Active outgoing trucks",
+   "value": "1",
+   "caption": "Left your facility",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "sensors",
+   "label": "Sensor issues",
+   "value": "1",
+   "caption": "Excursion or stale (simulated)",
+   "emphasis": "attention"
+  }
+ ],
+ "chartTitle": "Stock held by product",
+ "chartUnit": "units",
+ "chart": [
+  {
+   "label": "Tramadol HCl 50 mg tablets",
+   "value": 800
+  }
+ ]
+}

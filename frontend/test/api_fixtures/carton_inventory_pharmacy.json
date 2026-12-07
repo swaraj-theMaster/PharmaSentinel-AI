@@ -1,0 +1,82 @@
+{
+ "cartons": [
+  {
+   "package": {
+    "id": "PKG-024",
+    "batchId": "BAT-04",
+    "qrId": "QR-PKG-024",
+    "initialUnits": 100,
+    "remainingUnits": 65,
+    "ownerOrgId": "ORG-P01",
+    "custodianType": "facility",
+    "custodianId": "FAC-P01",
+    "state": "available",
+    "ledgerStatus": "not_integrated",
+    "ledgerTxRef": null,
+    "dispensedUnits": 35,
+    "openedAt": "2026-11-28T04:30:55+00:00",
+    "exhaustedAt": null,
+    "custodyChangedAt": null,
+    "lastReceivedShipmentId": null,
+    "holdKind": null,
+    "holdReason": null,
+    "heldAt": null,
+    "holdShipmentId": null,
+    "holdJourneyId": null,
+    "holdAlertIds": [],
+    "holdDecision": null,
+    "holdReleasedAt": null,
+    "holdCaseId": null,
+    "qualityReviewFlag": null,
+    "writtenOffUnits": null,
+    "writtenOffAt": null,
+    "lossDisposition": null
+   },
+   "batch": {
+    "id": "BAT-04",
+    "productId": "PRD-01",
+    "manufacturerId": "ORG-M01",
+    "batchNumber": "TRM-2512-Z",
+    "manufacturedAt": "2025-12-10T00:00:00+00:00",
+    "expiresAt": "2027-01-20T00:00:00+00:00",
+    "totalUnits": 400,
+    "cartonCount": 4,
+    "status": "in_distribution",
+    "plannedWarehouseFacilityId": "FAC-W01",
+    "qrPayload": "BAT-04",
+    "ledgerStatus": "not_integrated",
+    "ledgerTxRef": null,
+    "createdAt": null,
+    "createdBy": null,
+    "productSpec": null
+   },
+   "product": {
+    "id": "PRD-01",
+    "manufacturerId": "ORG-M01",
+    "name": "Tramadol HCl 50 mg tablets",
+    "category": "Opioid analgesic (high-risk)",
+    "strength": "50 mg",
+    "form": "Tablet",
+    "shelfLifeDays": 730,
+    "prescriptionRequired": true,
+    "storageProfileId": "SP-AMB",
+    "status": null,
+    "productCode": null,
+    "unitsPerCarton": null,
+    "specVersion": null
+   },
+   "facility": {
+    "id": "FAC-P01",
+    "organizationId": "ORG-P01",
+    "name": "Mysuru Store",
+    "stateCode": "KA",
+    "city": "Mysuru",
+    "capacityCartons": 60
+   },
+   "opened": true,
+   "expired": false,
+   "allocated": false
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,16 @@
+{
+ "confirmation": {
+  "id": "IDC-0001",
+  "patientId": "PAT-0001",
+  "referralId": "REF-0001",
+  "prescriptionId": "RX-01",
+  "pharmacyOrgId": "ORG-P01",
+  "mode": "simulated",
+  "confirmedBy": "USR-P01",
+  "confirmedAt": "2026-11-28T04:30:52+00:00",
+  "expiresAt": "2026-11-28T05:00:52+00:00",
+  "usedByDispensingId": null,
+  "usedAt": null
+ },
+ "note": "SIMULATED – no fingerprint was read, stored or matched. Valid for 30 minutes and for this patient, referral and prescription only."
+}

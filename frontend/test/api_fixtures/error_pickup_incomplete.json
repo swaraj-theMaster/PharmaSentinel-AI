@@ -1,0 +1,8 @@
+{
+ "code": "pickup_incomplete",
+ "message": "Scan every carton first: 3 cartons still missing (PKG-008, PKG-009, PKG-010). Partial pickup is not allowed.",
+ "fieldErrors": {
+  "missing": "PKG-008, PKG-009, PKG-010"
+ },
+ "correlationId": "req-55bdd247e014"
+}

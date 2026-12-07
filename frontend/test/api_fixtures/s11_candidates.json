@@ -1,0 +1,18 @@
+{
+ "items": [
+  {
+   "id": "ORG-D01",
+   "name": "Deccan Demo Distributors",
+   "type": "distributor",
+   "stateCode": "KA",
+   "city": "Bengaluru"
+  },
+  {
+   "id": "ORG-D02",
+   "name": "Coromandel Demo Distributors",
+   "type": "distributor",
+   "stateCode": "TN",
+   "city": "Chennai"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "links": [
+  {
+   "id": "ORG-D01__ORG-P01",
+   "sellerOrgId": "ORG-D01",
+   "buyerOrgId": "ORG-P01",
+   "active": true,
+   "version": null,
+   "agreedAt": null,
+   "authorizedAt": null,
+   "authorizedBy": null,
+   "effectiveAt": null,
+   "deactivatedAt": null,
+   "deactivationReason": null,
+   "requestId": null,
+   "origin": "seeded",
+   "history": [],
+   "seller": {
+    "id": "ORG-D01",
+    "name": "Deccan Demo Distributors",
+    "type": "distributor",
+    "stateCode": "KA"
+   },
+   "buyer": {
+    "id": "ORG-P01",
+    "name": "Demo Community Pharmacy",
+    "type": "pharmacy",
+    "stateCode": "KA"
+   }
+  }
+ ],
+ "requests": [
+  {
+   "note": "Second supplier (fixture)",
+   "history": [
+    {
+     "at": "2026-11-28T04:31:11.000Z",
+     "action": "requested",
+     "byOrgId": "ORG-P01",
+     "by": "USR-P01",
+     "note": "Second supplier (fixture)"
+    }
+   ],
+   "buyerOrgId": "ORG-P01",
+   "status": "requested",
+   "updatedAt": "2026-11-28T04:31:11.000Z",
+   "createdAt": "2026-11-28T04:31:11.000Z",
+   "sellerOrgId": "ORG-D02",
+   "linkId": "ORG-D02__ORG-P01",
+   "requestedBy": "USR-P01",
+   "id": "SLR-0001",
+   "counterpartyOrgId": "ORG-D02",
+   "requestedByOrgId": "ORG-P01",
+   "label": "Waiting for the counterparty",
+   "seller": {
+    "id": "ORG-D02",
+    "name": "Coromandel Demo Distributors",
+    "type": "distributor",
+    "stateCode": "TN"
+   },
+   "buyer": {
+    "id": "ORG-P01",
+    "name": "Demo Community Pharmacy",
+    "type": "pharmacy",
+    "stateCode": "KA"
+   }
+  }
+ ],
+ "allowedPartnerTypes": {
+  "sellTo": [],
+  "buyFrom": [
+   "distributor"
+  ]
+ },
+ "policy": "demo-supply-link-1.0"
+}

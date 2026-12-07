@@ -1,0 +1,66 @@
+{
+ "kpis": [
+  {
+   "id": "organizations",
+   "label": "Registered organisations",
+   "value": "7",
+   "caption": "Fictional demo entities",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "active_shipments",
+   "label": "Active shipments",
+   "value": "2",
+   "caption": "Across the network",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "alerts",
+   "label": "Unresolved alerts",
+   "value": "8",
+   "caption": "All categories",
+   "emphasis": "attention"
+  },
+  {
+   "id": "high_alerts",
+   "label": "High / critical alerts",
+   "value": "1",
+   "caption": "Need human review",
+   "emphasis": "critical"
+  },
+  {
+   "id": "documents",
+   "label": "Documents awaiting review",
+   "value": "7",
+   "caption": "OCR checks arrive in Stage 9",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "compliance",
+   "label": "Compliance scores",
+   "value": "Not computed",
+   "caption": "Scoring engine arrives in Stage 9",
+   "emphasis": "neutral"
+  }
+ ],
+ "chartTitle": "Unresolved alerts by severity",
+ "chartUnit": "alerts",
+ "chart": [
+  {
+   "label": "Critical",
+   "value": 0
+  },
+  {
+   "label": "High",
+   "value": 1
+  },
+  {
+   "label": "Medium",
+   "value": 3
+  },
+  {
+   "label": "Low",
+   "value": 4
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "checkedAt": "2026-11-28T04:30:24Z",
+ "expired": [],
+ "expiringSoon": [
+  "DOC-06"
+ ],
+ "alertsCreated": [],
+ "rule": "expired: expiry date <= server time; expiring soon: within 30 days. Runs only on request."
+}

@@ -1,0 +1,441 @@
+{
+ "models": {
+  "shipment": {
+   "kind": "shipment",
+   "label": "Completed delivery leg (truck journey)",
+   "active": "shipment-if-20261201-232824-0f7f",
+   "previous": null,
+   "features": [
+    {
+     "name": "delay_ratio",
+     "definition": "actual simulated travel time ÷ planned time at the default speed",
+     "unit": "ratio",
+     "source": "journey.sim.simElapsedSec, plannedDistanceKm",
+     "missingPolicy": "missing if no journey timing",
+     "interpretation": "1.0 = on plan; the existing delay rule fires above ≈1.5"
+    },
+    {
+     "name": "route_deviation_episodes",
+     "definition": "number of separate off-route episodes",
+     "unit": "count",
+     "source": "journey.sim.deviationEpisode",
+     "missingPolicy": "missing if the journey has no simulation state",
+     "interpretation": "0–1 is common"
+    },
+    {
+     "name": "temp_out_fraction",
+     "definition": "share of truck sensor readings outside the product temperature range",
+     "unit": "fraction",
+     "source": "sensor summary",
+     "missingPolicy": "missing if no sensor summary",
+     "interpretation": "0 = always in range"
+    },
+    {
+     "name": "temp_max_run",
+     "definition": "longest run of consecutive out-of-range temperature readings",
+     "unit": "readings",
+     "source": "sensor summary",
+     "missingPolicy": "missing if no sensor summary",
+     "interpretation": "≥3 = the existing excursion rule"
+    },
+    {
+     "name": "temp_peak_excess",
+     "definition": "largest distance outside the temperature range ÷ range width",
+     "unit": "fraction of range",
+     "source": "sensor summary + storage profile",
+     "missingPolicy": "missing if no sensor summary",
+     "interpretation": "how far, not only how long"
+    },
+    {
+     "name": "hum_out_fraction",
+     "definition": "share of readings outside the humidity range",
+     "unit": "fraction",
+     "source": "sensor summary",
+     "missingPolicy": "missing if no sensor summary",
+     "interpretation": ""
+    },
+    {
+     "name": "hum_max_run",
+     "definition": "longest run of consecutive out-of-range humidity readings",
+     "unit": "readings",
+     "source": "sensor summary",
+     "missingPolicy": "missing if no sensor summary",
+     "interpretation": "≥3 = excursion rule"
+    },
+    {
+     "name": "sensor_offline_fraction",
+     "definition": "offline seconds ÷ (observed + offline seconds)",
+     "unit": "fraction",
+     "source": "sensor summary",
+     "missingPolicy": "missing if no sensor summary",
+     "interpretation": "data completeness of the trip"
+    },
+    {
+     "name": "rejected_scan_ratio",
+     "definition": "rejected scan attempts ÷ all scan attempts (pickup + delivery)",
+     "unit": "fraction",
+     "source": "scan_events",
+     "missingPolicy": "missing if no scan records",
+     "interpretation": "wrong / foreign codes scanned"
+    },
+    {
+     "name": "missing_carton_ratio",
+     "definition": "cartons not received at the first receipt ÷ cartons shipped",
+     "unit": "fraction",
+     "source": "shipment.receivedPackageIds",
+     "missingPolicy": "always available after a receipt",
+     "interpretation": ""
+    },
+    {
+     "name": "cold_chain",
+     "definition": "1 if any carton needs the cold-chain profile",
+     "unit": "0/1",
+     "source": "product.storageProfileId",
+     "missingPolicy": "missing if the product is unknown",
+     "interpretation": "separates ambient and cold-chain patterns"
+    },
+    {
+     "name": "log_cartons",
+     "definition": "log(1 + cartons in the shipment)",
+     "unit": "log count",
+     "source": "shipment.packageIds",
+     "missingPolicy": "always available",
+     "interpretation": "size of the delivery"
+    }
+   ],
+   "algorithm": "sklearn.ensemble.IsolationForest",
+   "params": {
+    "bootstrap": false,
+    "contamination": "auto",
+    "max_features": 1.0,
+    "max_samples": "auto",
+    "n_estimators": 200,
+    "n_jobs": 1,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+   },
+   "threshold": 0.44292343962389313,
+   "thresholdMethod": "maximum F1 on the validation partition",
+   "scoreDefinition": "Isolation Forest anomaly score (Liu et al.) = −score_samples; not a probability",
+   "trainedAt": "2026-12-01T23:28:24.112167+00:00",
+   "trainingSeconds": 0.502,
+   "trainingDataset": {
+    "dir": "ds",
+    "seed": 21,
+    "mode": "small",
+    "generatorVersion": "synth-gen-1.1",
+    "featuresSha256": "ef835b1fb76b720cc8bd1f9fe162d49f07cc4b1650cc30858d8dd046ddfbcb49"
+   },
+   "split": {
+    "train": 161,
+    "validation": 75,
+    "test": 64
+   },
+   "splitPositives": {
+    "train": 11,
+    "validation": 7,
+    "test": 5
+   },
+   "splitMethod": "GroupShuffleSplit by organisation, seed 42 (60/20/20)",
+   "artifactSha256": "b6c04ad2f0e688ce293d0b3c2c8264bd76c9b26b53c648061d55ca7bbb8dcaa6",
+   "dependencies": {
+    "python": "3.13.16",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "joblib": "1.6.0"
+   },
+   "featureVersion": "features-1.1"
+  },
+  "order": {
+   "kind": "order",
+   "label": "Purchase request",
+   "active": "order-if-20261201-232829-2c51",
+   "previous": null,
+   "features": [
+    {
+     "name": "log_units",
+     "definition": "log(1 + units requested)",
+     "unit": "log units",
+     "source": "order_items",
+     "missingPolicy": "always available",
+     "interpretation": "size"
+    },
+    {
+     "name": "relative_units",
+     "definition": "units ÷ median units of the same buyer's orders in the previous 90 days",
+     "unit": "ratio",
+     "source": "orders (history before this order)",
+     "missingPolicy": "missing if fewer than 3 earlier orders",
+     "interpretation": "compares a buyer with its own normal volume"
+    },
+    {
+     "name": "orders_30d",
+     "definition": "number of the buyer's orders in the previous 30 days",
+     "unit": "count",
+     "source": "orders",
+     "missingPolicy": "0 is a real value",
+     "interpretation": "frequency"
+    },
+    {
+     "name": "days_since_prev",
+     "definition": "days since the buyer's previous order",
+     "unit": "days",
+     "source": "orders",
+     "missingPolicy": "missing for the first order",
+     "interpretation": "very small values = bursts"
+    },
+    {
+     "name": "items",
+     "definition": "number of product lines",
+     "unit": "count",
+     "source": "order_items",
+     "missingPolicy": "always available",
+     "interpretation": ""
+    },
+    {
+     "name": "units_vs_outflow",
+     "definition": "units ÷ units the buyer passed on (sold / dispensed) in the previous 30 days",
+     "unit": "ratio",
+     "source": "dispensing / onward shipments",
+     "missingPolicy": "missing if no outflow is recorded",
+     "interpretation": "buying far more than one passes on"
+    },
+    {
+     "name": "buyer_is_pharmacy",
+     "definition": "1 for a pharmacy buyer, 0 for a distributor",
+     "unit": "0/1",
+     "source": "organization.type",
+     "missingPolicy": "always available",
+     "interpretation": "role context, not an identity"
+    },
+    {
+     "name": "orders_1h",
+     "definition": "previous orders of the buyer in the hour before this order (current order excluded)",
+     "unit": "count",
+     "source": "orders",
+     "missingPolicy": "0 is a real value",
+     "interpretation": "several orders within an hour"
+    },
+    {
+     "name": "orders_24h",
+     "definition": "previous orders of the buyer in the 24 hours before (current order excluded)",
+     "unit": "count",
+     "source": "orders",
+     "missingPolicy": "0 is a real value",
+     "interpretation": "short-window burst"
+    },
+    {
+     "name": "orders_7d",
+     "definition": "previous orders of the buyer in the 7 days before (current order excluded)",
+     "unit": "count",
+     "source": "orders",
+     "missingPolicy": "0 is a real value",
+     "interpretation": ""
+    },
+    {
+     "name": "units_24h_rel",
+     "definition": "(units of this order + units of the buyer's previous orders in the last 24 h) ÷ the buyer's median order units of the previous 90 days (current order INCLUDED in the numerator)",
+     "unit": "ratio",
+     "source": "orders",
+     "missingPolicy": "missing if fewer than 3 earlier orders in 90 days",
+     "interpretation": "volume requested within one day vs. the buyer's normal single order"
+    },
+    {
+     "name": "min_gap_hours",
+     "definition": "smallest gap in hours between consecutive orders among this order and the buyer's 3 previous orders (current order INCLUDED)",
+     "unit": "hours",
+     "source": "orders",
+     "missingPolicy": "missing for the first order",
+     "interpretation": "very small = rapid repeats"
+    },
+    {
+     "name": "recent_vs_normal",
+     "definition": "(previous orders in the last 7 days + 1 for this order) ÷ the buyer's mean weekly orders in days 8–90 before (current order INCLUDED)",
+     "unit": "ratio",
+     "source": "orders",
+     "missingPolicy": "missing if fewer than 3 orders in days 8–90",
+     "interpretation": "recent activity vs. the buyer's own normal"
+    },
+    {
+     "name": "normal_weekly_orders",
+     "definition": "the buyer's mean weekly orders in days 8–90 before this order",
+     "unit": "orders / week",
+     "source": "orders",
+     "missingPolicy": "0 is a real value (no earlier activity)",
+     "interpretation": "context: legitimately busy buyers order often"
+    }
+   ],
+   "algorithm": "sklearn.ensemble.IsolationForest",
+   "params": {
+    "bootstrap": false,
+    "contamination": "auto",
+    "max_features": 1.0,
+    "max_samples": "auto",
+    "n_estimators": 200,
+    "n_jobs": 1,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+   },
+   "threshold": 0.5495071949642559,
+   "thresholdMethod": "maximum F1 on the validation partition",
+   "scoreDefinition": "Isolation Forest anomaly score (Liu et al.) = −score_samples; not a probability",
+   "trainedAt": "2026-12-01T23:28:29.738677+00:00",
+   "trainingSeconds": 0.503,
+   "trainingDataset": {
+    "dir": "ds",
+    "seed": 21,
+    "mode": "small",
+    "generatorVersion": "synth-gen-1.1",
+    "featuresSha256": "e4842a996aba6ae35acd85ccc47d99d7b746193d0fcd1ce41651b8241b108c71"
+   },
+   "split": {
+    "train": 181,
+    "validation": 108,
+    "test": 128
+   },
+   "splitPositives": {
+    "train": 5,
+    "validation": 3,
+    "test": 8
+   },
+   "splitMethod": "GroupShuffleSplit by organisation, seed 42 (60/20/20)",
+   "artifactSha256": "a7d6884810e43c61dae0afe57da46a89f1cae1564fcce4302e5fb7247440be67",
+   "dependencies": {
+    "python": "3.13.16",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "joblib": "1.6.0"
+   },
+   "featureVersion": "features-1.1"
+  },
+  "pharmacy_week": {
+   "kind": "pharmacy_week",
+   "label": "Pharmacy dispensing activity (trailing 7 days)",
+   "active": "pharmacy_week-if-20261201-232835-eab9",
+   "previous": null,
+   "features": [
+    {
+     "name": "log_units_7d",
+     "definition": "log(1 + units dispensed in the last 7 days)",
+     "unit": "log units",
+     "source": "dispensing",
+     "missingPolicy": "0 is a real value",
+     "interpretation": "volume"
+    },
+    {
+     "name": "tx_7d",
+     "definition": "dispensing transactions in the last 7 days",
+     "unit": "count",
+     "source": "dispensing",
+     "missingPolicy": "0 is a real value",
+     "interpretation": ""
+    },
+    {
+     "name": "mean_units_tx",
+     "definition": "mean units per transaction in the last 7 days",
+     "unit": "units",
+     "source": "dispensing",
+     "missingPolicy": "missing if no transaction",
+     "interpretation": ""
+    },
+    {
+     "name": "max_units_tx",
+     "definition": "largest single transaction in the last 7 days",
+     "unit": "units",
+     "source": "dispensing",
+     "missingPolicy": "missing if no transaction",
+     "interpretation": ""
+    },
+    {
+     "name": "relative_week",
+     "definition": "units in the last 7 days ÷ mean weekly units of the 4 weeks before",
+     "unit": "ratio",
+     "source": "dispensing",
+     "missingPolicy": "missing without earlier activity",
+     "interpretation": "compares a pharmacy with itself"
+    },
+    {
+     "name": "dispensed_vs_received_28d",
+     "definition": "units dispensed ÷ units received in the last 28 days (capped at 10)",
+     "unit": "ratio",
+     "source": "dispensing + receipts",
+     "missingPolicy": "missing if nothing was received or dispensed",
+     "interpretation": "dispensing more than was delivered"
+    },
+    {
+     "name": "blocked_attempts_7d",
+     "definition": "dispensing attempts refused by the prescription rules in the last 7 days",
+     "unit": "count",
+     "source": "alerts (category prescription)",
+     "missingPolicy": "missing if not recorded",
+     "interpretation": ""
+    },
+    {
+     "name": "stock_discrepancy_ratio",
+     "definition": "cartons whose original ≠ remaining + dispensed ÷ cartons held",
+     "unit": "fraction",
+     "source": "packages",
+     "missingPolicy": "missing if no cartons held",
+     "interpretation": "quantity conservation"
+    },
+    {
+     "name": "holds_28d",
+     "definition": "cartons put on quality hold in the last 28 days",
+     "unit": "count",
+     "source": "packages",
+     "missingPolicy": "0 is a real value",
+     "interpretation": ""
+    }
+   ],
+   "algorithm": "sklearn.ensemble.IsolationForest",
+   "params": {
+    "bootstrap": false,
+    "contamination": "auto",
+    "max_features": 1.0,
+    "max_samples": "auto",
+    "n_estimators": 200,
+    "n_jobs": 1,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+   },
+   "threshold": 0.5657805307754931,
+   "thresholdMethod": "maximum F1 on the validation partition",
+   "scoreDefinition": "Isolation Forest anomaly score (Liu et al.) = −score_samples; not a probability",
+   "trainedAt": "2026-12-01T23:28:35.305898+00:00",
+   "trainingSeconds": 0.513,
+   "trainingDataset": {
+    "dir": "ds",
+    "seed": 21,
+    "mode": "small",
+    "generatorVersion": "synth-gen-1.1",
+    "featuresSha256": "031632323d55e104439e08542ad96f6f03c8dec9bec183d025fd421b49fc01bf"
+   },
+   "split": {
+    "train": 96,
+    "validation": 32,
+    "test": 40
+   },
+   "splitPositives": {
+    "train": 6,
+    "validation": 3,
+    "test": 3
+   },
+   "splitMethod": "GroupShuffleSplit by organisation, seed 42 (60/20/20)",
+   "artifactSha256": "2e5c3013af91c8ee227412d84b86a8e09506755889b4266134ab976b75d54f32",
+   "dependencies": {
+    "python": "3.13.16",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "joblib": "1.6.0"
+   },
+   "featureVersion": "features-1.1"
+  }
+ },
+ "note": "Synthetic-data evaluation; it does not establish real-world effectiveness and the models do not detect real pharmaceutical fraud."
+}

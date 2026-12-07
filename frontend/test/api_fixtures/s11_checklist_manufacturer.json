@@ -1,0 +1,44 @@
+{
+ "role": "manufacturer",
+ "items": [
+  {
+   "key": "profile",
+   "label": "Organisation profile approved",
+   "done": true,
+   "route": "/manufacturer/dashboard",
+   "hint": "The demo regulator approves the account application."
+  },
+  {
+   "key": "facility",
+   "label": "Facility details (state, capacity, storage)",
+   "done": true,
+   "route": "/manufacturer/partners",
+   "hint": "Check or edit your facility under Trading partners → My facility."
+  },
+  {
+   "key": "documents",
+   "label": "Applicable documents uploaded",
+   "done": true,
+   "route": "/manufacturer/documents",
+   "hint": "Upload your fictional licence / certificate samples."
+  },
+  {
+   "key": "products",
+   "label": "At least one active product",
+   "done": true,
+   "route": "/manufacturer/products",
+   "hint": "Create a fictional product and activate it."
+  },
+  {
+   "key": "links",
+   "label": "Authorised trading partners (warehouse)",
+   "done": true,
+   "route": "/manufacturer/partners",
+   "hint": "Request a relationship; the partner accepts and the demo regulator authorises it."
+  }
+ ],
+ "done": 5,
+ "total": 5,
+ "complete": true,
+ "next": null
+}

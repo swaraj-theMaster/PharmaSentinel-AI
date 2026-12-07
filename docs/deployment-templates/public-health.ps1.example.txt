@@ -1,0 +1,26 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Stage 13 Phase D: health + exposure check of the local public stack (read-only requests).
+#   scripts\public-health.ps1 [-GatewayUrl http://127.0.0.1:8088]
+param([string]$GatewayUrl = 'http://127.0.0.1:8088')
+$ok = $true
+function Check($name, [scriptblock]$test) {
+  try { if (& $test) { Write-Host "[ok]   $name" -ForegroundColor Green } else { Write-Host "[FAIL] $name" -ForegroundColor Red; $script:ok = $false } }
+  catch { Write-Host "[FAIL] $name ($($_.Exception.Message))" -ForegroundColor Red; $script:ok = $false }
+}
+function Status($url, $method = 'GET') {
+  try { (Invoke-WebRequest -Uri $url -Method $method -UseBasicParsing -TimeoutSec 10).StatusCode }
+  catch { if ($_.Exception.Response) { [int]$_.Exception.Response.StatusCode } else { -1 } }
+}
+Check 'gateway /healthz answers'                 { (Status "$GatewayUrl/healthz") -eq 200 }
+Check 'API reachable through gateway (401 without login)' { (Status "$GatewayUrl/api/v1/me") -eq 401 }
+Check '/docs blocked at gateway'                 { (Status "$GatewayUrl/docs") -eq 404 }
+Check '/openapi.json blocked at gateway'         { (Status "$GatewayUrl/openapi.json") -eq 404 }
+Check '/internal/quiesce blocked at gateway'     { (Status "$GatewayUrl/internal/quiesce" 'POST') -eq 404 }
+Check 'encoded traversal refused'                { (Status "$GatewayUrl/api/v1/%2e%2e/docs") -in 400, 404 }
+Check 'quota diagnostics not public'             { (Status "$GatewayUrl/api/v1/system/quota") -eq 404 }
+Check 'FastAPI bound to loopback only'           {
+  -not (Get-NetTCPConnection -State Listen -LocalPort 8000 -ErrorAction SilentlyContinue | Where-Object { $_.LocalAddress -notin '127.0.0.1', '::1' }) }
+Check 'Besu RPC/P2P not on public interfaces'   {
+  -not (Get-NetTCPConnection -State Listen -ErrorAction SilentlyContinue | Where-Object { ($_.LocalPort -in 8545..8548 -or $_.LocalPort -in 30303..30306) -and $_.LocalAddress -notin '127.0.0.1', '::1' }) }
+if (-not $ok) { exit 1 }

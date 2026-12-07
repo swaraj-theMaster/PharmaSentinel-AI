@@ -1,0 +1,20 @@
+{
+ "id": "ALT-02",
+ "title": "Humidity above illustrative limit in ambient store",
+ "description": "Simulated sensor DEV-W01-AMB reports 63 % RH; the illustrative limit for this storage profile is 60 % RH.",
+ "category": "storage",
+ "severity": "medium",
+ "status": "acknowledged",
+ "entityType": "facility",
+ "entityId": "FAC-W01",
+ "organizationIds": [
+  "ORG-W01"
+ ],
+ "driverIds": [],
+ "stateCode": "MH",
+ "raisedAt": "2026-11-28T03:50:00Z",
+ "dedupeKey": "storage:DEV-W01-AMB:humidity",
+ "conditionEndedAt": null,
+ "journeyId": null,
+ "ruleBased": null
+}

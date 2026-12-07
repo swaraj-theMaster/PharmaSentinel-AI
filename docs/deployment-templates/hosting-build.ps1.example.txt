@@ -1,0 +1,58 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Stage 13 Phase D: build the CLOUD Flutter web release, scan it, stage it for Firebase Hosting (no deploy).
+#   scripts\hosting-build.ps1 -ApiBaseUrl https://<public-api-host>/api/v1
+#   scripts\hosting-build.ps1 -TestBuild        (isolated acceptance: demo project + localhost API, never deployable)
+# Output: frontend\build\web-cloud (never build\web, which may be served), staged copy in firebase\hosting-public.
+param([string]$ApiBaseUrl = '', [switch]$TestBuild)
+$ErrorActionPreference = 'Stop'
+$Root = Split-Path -Parent $PSScriptRoot
+$Python = Join-Path $Root 'backend\.venv\Scripts\python.exe'
+$Out = Join-Path $Root 'frontend\build\web-cloud'
+$Stage = Join-Path $Root 'firebase\hosting-public'
+# Flutter needs an engine version; when git is unavailable use the engine that is already installed.
+$stamp = 'C:\development\flutter\bin\cache\engine.stamp'
+if (-not (Get-Command git -ErrorAction SilentlyContinue) -and (Test-Path $stamp)) {
+  $env:FLUTTER_PREBUILT_ENGINE_VERSION = (Get-Content $stamp -Raw).Trim()
+}
+
+if ($TestBuild) {
+  $defs = @('--dart-define=APP_MODE=api', '--dart-define=APP_ENV=cloud', '--dart-define=API_BASE_URL=http://127.0.0.1:18000/api/v1',
+            '--dart-define=FIREBASE_PROJECT_ID=demo-s13-hosting', '--dart-define=FIREBASE_WEB_API_KEY=test-only-not-a-key',
+            '--dart-define=FIREBASE_APP_ID=REPLACE_WITH_FIREBASE_APP_ID', '--dart-define=FIREBASE_MESSAGING_SENDER_ID=000')
+  $Out = Join-Path $Root 'frontend\build\web-cloud-test'
+  $expect = 'demo-s13-hosting'
+} else {
+  if ($ApiBaseUrl -notmatch '^https://[A-Za-z0-9.-]+(:\d+)?/api/v1$') { throw 'ApiBaseUrl must be https://<host>/api/v1 (the real public API address).' }
+  $cfg = Get-Content 'C:\Users\YOUR_WINDOWS_USER\PharmaSentinelPrivate\config\web-cloud.json' -Raw | ConvertFrom-Json
+  if ($cfg.FIREBASE_PROJECT_ID -ne 'your-firebase-project-id') { throw 'web-cloud.json is not for your-firebase-project-id' }
+  $defs = @('--dart-define=APP_MODE=api', '--dart-define=APP_ENV=cloud', "--dart-define=API_BASE_URL=$ApiBaseUrl",
+            '--dart-define=REFRESH_SECONDS=120')
+  foreach ($k in 'FIREBASE_PROJECT_ID', 'FIREBASE_WEB_API_KEY', 'FIREBASE_AUTH_DOMAIN', 'FIREBASE_DATABASE_URL',
+                 'FIREBASE_MESSAGING_SENDER_ID', 'FIREBASE_APP_ID') { $defs += "--dart-define=$k=$($cfg.$k)" }
+  $expect = 'your-firebase-project-id'
+}
+
+Push-Location (Join-Path $Root 'frontend')
+try {
+  if (Test-Path $Out) { Remove-Item $Out -Recurse -Force }
+  $old = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
+  flutter build web --release --no-web-resources-cdn --pwa-strategy=none -o $Out @defs
+  $code = $LASTEXITCODE; $ErrorActionPreference = $old
+  if ($code) { throw "flutter build failed ($code)" }
+} finally { Pop-Location }
+
+$report = Join-Path $Out '.bundle-scan.json'
+& $Python (Join-Path $PSScriptRoot 'web_bundle_scan.py') $Out --expect-project $expect --json $report
+if ($LASTEXITCODE) { throw 'Bundle scan FAILED - nothing was staged.' }
+if (-not $TestBuild) {
+  if (Test-Path $Stage) { Remove-Item $Stage -Recurse -Force }
+  Copy-Item $Out $Stage -Recurse
+  $origin = ([Uri]$ApiBaseUrl).GetLeftPart([UriPartial]::Authority)
+  $hosting = Join-Path $Root 'firebase\firebase.hosting.json'
+  $staged = Join-Path $Root 'firebase\firebase.hosting.staged.json'
+  (Get-Content $hosting -Raw).Replace('__API_ORIGIN__', $origin) | Set-Content -Encoding utf8 $staged
+  Write-Host "[ok] Staged for Hosting in $Stage (NOT deployed)." -ForegroundColor Green
+} else {
+  Write-Host "[ok] Test build + scan passed: $Out (never deployable)." -ForegroundColor Green
+}

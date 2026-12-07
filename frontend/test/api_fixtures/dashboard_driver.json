@@ -1,0 +1,55 @@
+{
+ "kpis": [
+  {
+   "id": "capacity",
+   "label": "Truck capacity",
+   "value": "4",
+   "caption": "Standardized cartons",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "load",
+   "label": "Current load",
+   "value": "4",
+   "caption": "Cartons on board",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "open_requests",
+   "label": "Open transport requests",
+   "value": "0",
+   "caption": "You can accept these now",
+   "emphasis": "neutral"
+  },
+  {
+   "id": "completed",
+   "label": "Completed deliveries",
+   "value": "2",
+   "caption": "All time",
+   "emphasis": "good"
+  },
+  {
+   "id": "alerts",
+   "label": "Open alerts",
+   "value": "1",
+   "caption": "Linked to your journeys",
+   "emphasis": "attention"
+  }
+ ],
+ "chartTitle": "Cartons carried per journey",
+ "chartUnit": "cartons",
+ "chart": [
+  {
+   "label": "SHP-05 Â· 10 Jan 2026",
+   "value": 4
+  },
+  {
+   "label": "SHP-06 Â· 10 Nov 2026",
+   "value": 1
+  },
+  {
+   "label": "SHP-01 Â· in progress",
+   "value": 4
+  }
+ ]
+}

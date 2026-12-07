@@ -1,0 +1,65 @@
+[
+ {
+  "id": "ORG-M01",
+  "name": "Sentinel Demo Pharmaceuticals",
+  "type": "manufacturer",
+  "registrationRef": "DEMO-MFG-0101",
+  "stateCode": "MH",
+  "city": "Pune",
+  "status": "active"
+ },
+ {
+  "id": "ORG-W01",
+  "name": "Western Demo Storage Hub",
+  "type": "warehouse",
+  "registrationRef": "DEMO-WH-0201",
+  "stateCode": "MH",
+  "city": "Bhiwandi",
+  "status": "active"
+ },
+ {
+  "id": "ORG-D01",
+  "name": "Deccan Demo Distributors",
+  "type": "distributor",
+  "registrationRef": "DEMO-WS-0301",
+  "stateCode": "KA",
+  "city": "Bengaluru",
+  "status": "active"
+ },
+ {
+  "id": "ORG-P01",
+  "name": "Demo Community Pharmacy",
+  "type": "pharmacy",
+  "registrationRef": "DEMO-RT-0401",
+  "stateCode": "KA",
+  "city": "Mysuru",
+  "status": "active"
+ },
+ {
+  "id": "ORG-M02",
+  "name": "Gujarat Demo Formulations",
+  "type": "manufacturer",
+  "registrationRef": "DEMO-MFG-0102",
+  "stateCode": "GJ",
+  "city": "Ahmedabad",
+  "status": "active"
+ },
+ {
+  "id": "ORG-D02",
+  "name": "Coromandel Demo Distributors",
+  "type": "distributor",
+  "registrationRef": "DEMO-WS-0302",
+  "stateCode": "TN",
+  "city": "Chennai",
+  "status": "active"
+ },
+ {
+  "id": "ORG-P02",
+  "name": "Capital Demo Pharmacy",
+  "type": "pharmacy",
+  "registrationRef": "DEMO-RT-0402",
+  "stateCode": "DL",
+  "city": "New Delhi",
+  "status": "pending"
+ }
+]

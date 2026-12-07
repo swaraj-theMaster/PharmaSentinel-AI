@@ -1,0 +1,12 @@
+rules_version = '2';
+
+// Stage 3: Cloud Storage is configured and connection-tested only (document
+// upload and OCR arrive in Stage 9). All direct client access is denied; the
+// backend (Admin SDK) is the only writer.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

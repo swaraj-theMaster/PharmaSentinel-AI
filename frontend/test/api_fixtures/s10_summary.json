@@ -1,0 +1,102 @@
+{
+ "cards": [
+  {
+   "key": "registeredOrganizations",
+   "label": "Registered organisations",
+   "value": 8,
+   "link": "/regulator/organizations"
+  },
+  {
+   "key": "activeShipments",
+   "label": "Active shipments",
+   "value": 2,
+   "link": "/regulator/transport"
+  },
+  {
+   "key": "activeTrucks",
+   "label": "Active simulated trucks",
+   "value": 1,
+   "link": "/regulator/transport"
+  },
+  {
+   "key": "openOperationalAlerts",
+   "label": "Open operational alerts",
+   "value": 14,
+   "link": "/regulator/triage?source=alert"
+  },
+  {
+   "key": "mlFindings",
+   "label": "Statistical anomaly findings (open)",
+   "value": 2,
+   "link": "/regulator/triage?type=ml_anomaly"
+  },
+  {
+   "key": "ocrMismatches",
+   "label": "OCR registry mismatches (open)",
+   "value": 1,
+   "link": "/regulator/triage?type=ocr_registry"
+  },
+  {
+   "key": "graphFindings",
+   "label": "Graph findings (open)",
+   "value": 0,
+   "link": "/regulator/triage?type=graph_flow"
+  },
+  {
+   "key": "integrityDiscrepancies",
+   "label": "Blockchain integrity discrepancies (open)",
+   "value": 1,
+   "link": "/regulator/triage?type=blockchain_integrity"
+  },
+  {
+   "key": "priorityReviewOrganizations",
+   "label": "Organisations needing priority review",
+   "value": 1,
+   "link": "/regulator/compliance"
+  },
+  {
+   "key": "openCases",
+   "label": "Open investigation cases",
+   "value": 0,
+   "link": "/regulator/investigations?status=active"
+  },
+  {
+   "key": "casesAwaitingResponse",
+   "label": "Clarifications awaiting a response",
+   "value": 0,
+   "link": "/regulator/investigations?status=awaiting_clarification"
+  },
+  {
+   "key": "resolvedCases",
+   "label": "Resolved / closed cases",
+   "value": 0,
+   "link": "/regulator/investigations?status=resolved"
+  },
+  {
+   "key": "heldCartons",
+   "label": "Cartons on quality hold",
+   "value": 4,
+   "link": "/regulator/holds"
+  },
+  {
+   "key": "unresolvedDiscrepancies",
+   "label": "Unresolved delivery discrepancies",
+   "value": 0,
+   "link": "/regulator/triage?type=scan_mismatch"
+  }
+ ],
+ "computedAt": "2026-12-01T23:28:44.331Z",
+ "dataLoadedAt": "2026-12-01T23:28:44.305Z",
+ "jobs": {
+  "pending": 6,
+  "processing": 0,
+  "retry": 0,
+  "failed": 0,
+  "completed": 0
+ },
+ "coverage": {
+  "limitPerCollection": 2000,
+  "truncated": []
+ },
+ "label": "Academic demo surveillance centre – fictional records; not an official CDSCO system."
+}

@@ -1,0 +1,5 @@
+{
+ "code": "unauthenticated",
+ "message": "Sign in first: this request has no Authorization header.",
+ "correlationId": "req-648cc9ee0b34"
+}

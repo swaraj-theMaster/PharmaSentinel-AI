@@ -1,0 +1,306 @@
+{
+ "organizationId": "ORG-W01",
+ "policies": [
+  "demo-compliance-1.0",
+  "demo-compliance-1.1"
+ ],
+ "latest": {
+  "demo-compliance-1.0": {
+   "evidenceCoverage": 1.0,
+   "weightsNote": "Weights of not-applicable or insufficient components are redistributed proportionally over the assessed components (weightUsed).",
+   "role": "warehouse",
+   "periodDays": 90,
+   "components": [
+    {
+     "component": "documents",
+     "score": 100.0,
+     "weight": 30,
+     "status": "confirmed_compliant",
+     "evidence": 1,
+     "label": "Document compliance",
+     "notes": [
+      "DOC-03 (warehouse_licence): no OCR assessment yet – judged on its review status only."
+     ],
+     "weightUsed": 30.0,
+     "inputs": {
+      "requiredTypes": [
+       "warehouse_licence"
+      ]
+     },
+     "deductions": []
+    },
+    {
+     "component": "inventory_custody",
+     "score": 100.0,
+     "weight": 25,
+     "status": "confirmed_compliant",
+     "evidence": 16,
+     "label": "Inventory & custody",
+     "notes": [],
+     "weightUsed": 25.0,
+     "inputs": {
+      "receiptsInPeriod": 2,
+      "cartonsHeld": 14
+     },
+     "deductions": []
+    },
+    {
+     "component": "transport_storage",
+     "score": 70.0,
+     "weight": 20,
+     "status": "violations_found",
+     "evidence": 3,
+     "label": "Transportation & storage",
+     "notes": [
+      "Route deviations are attributed to the driver, not to the organisation (no deduction)."
+     ],
+     "weightUsed": 20.0,
+     "inputs": {
+      "journeysAsReceiver": 0,
+      "facilitySensors": 2,
+      "journeysAsSender": 1
+     },
+     "deductions": [
+      {
+       "points": 15,
+       "refs": [
+        "ALT-02"
+       ],
+       "reason": "Humidity above illustrative limit in ambient store (ALT-02) – FAC-W01"
+      },
+      {
+       "points": 15,
+       "refs": [
+        "ALT-15"
+       ],
+       "reason": "Temperature excursion (simulated sensor) (ALT-15) – SHP-08"
+      }
+     ]
+    },
+    {
+     "component": "blockchain_integrity",
+     "score": 100.0,
+     "weight": 15,
+     "status": "confirmed_compliant",
+     "evidence": 6,
+     "label": "Blockchain integrity",
+     "notes": [
+      "No cached integrity verification covering this organisation – event statuses only."
+     ],
+     "weightUsed": 15.0,
+     "inputs": {
+      "pending": 0,
+      "failed": 0,
+      "mismatch": 0,
+      "confirmed": 6
+     },
+     "deductions": []
+    },
+    {
+     "component": "role_specific",
+     "score": 100.0,
+     "weight": 10,
+     "status": "confirmed_compliant",
+     "evidence": 7,
+     "label": "Role-specific transactions",
+     "notes": [
+      "Evidence: shipments sent and received in the period."
+     ],
+     "weightUsed": 10.0,
+     "inputs": {
+      "outgoing": 3,
+      "graphFindings": 0,
+      "lateReceipts": 0,
+      "incoming": 4
+     },
+     "deductions": []
+    }
+   ],
+   "trigger": "manual",
+   "assessedAt": "2026-12-01T23:28:47.032Z",
+   "priorityReview": false,
+   "band": "higher_demo_compliance",
+   "priorityFlags": [],
+   "id": "ORG-W01__20261201232847",
+   "policyVersion": "demo-compliance-1.0",
+   "differencesFromPrevious": [
+    "First assessment of this organisation with this policy."
+   ],
+   "reliability": "reliable",
+   "overallScore": 94.0,
+   "organizationId": "ORG-W01",
+   "disclaimer": "Academic prototype policy with illustrative weights – not real government criteria. A low score never suspends an account automatically.",
+   "previousAssessmentId": null
+  },
+  "demo-compliance-1.1": {
+   "evidenceCoverage": 1.0,
+   "weightsNote": "Weights of not-applicable or insufficient components are redistributed proportionally over the assessed components (weightUsed). Policy 1.1 keeps the 1.0 weights.",
+   "role": "warehouse",
+   "periodDays": 90,
+   "components": [
+    {
+     "component": "documents",
+     "score": 100.0,
+     "weight": 30,
+     "status": "confirmed_compliant",
+     "evidence": 1,
+     "label": "Document compliance",
+     "notes": [
+      "DOC-03 (warehouse_licence): no OCR assessment yet – judged on its review status only."
+     ],
+     "weightUsed": 30.0,
+     "inputs": {
+      "requiredTypes": [
+       "warehouse_licence"
+      ]
+     },
+     "deductions": []
+    },
+    {
+     "component": "inventory_custody",
+     "score": 100.0,
+     "weight": 25,
+     "status": "confirmed_compliant",
+     "evidence": 16,
+     "label": "Inventory & custody",
+     "notes": [],
+     "weightUsed": 25.0,
+     "inputs": {
+      "receiptsInPeriod": 2,
+      "cartonsHeld": 14
+     },
+     "deductions": []
+    },
+    {
+     "component": "transport_storage",
+     "score": 70.0,
+     "weight": 20,
+     "status": "violations_found",
+     "evidence": 3,
+     "label": "Transportation & storage",
+     "notes": [
+      "Route deviations are attributed to the driver, not to the organisation (no deduction)."
+     ],
+     "weightUsed": 20.0,
+     "inputs": {
+      "journeysAsReceiver": 0,
+      "facilitySensors": 2,
+      "journeysAsSender": 1
+     },
+     "deductions": [
+      {
+       "points": 15,
+       "refs": [
+        "ALT-02"
+       ],
+       "reason": "Humidity above illustrative limit in ambient store (ALT-02) – FAC-W01"
+      },
+      {
+       "points": 15,
+       "refs": [
+        "ALT-15"
+       ],
+       "reason": "Temperature excursion (simulated sensor) (ALT-15) – SHP-08"
+      }
+     ]
+    },
+    {
+     "component": "blockchain_integrity",
+     "score": 100.0,
+     "weight": 15,
+     "status": "confirmed_compliant",
+     "evidence": 6,
+     "label": "Blockchain integrity",
+     "notes": [
+      "No cached integrity verification covering this organisation – event statuses only."
+     ],
+     "weightUsed": 15.0,
+     "inputs": {
+      "pending": 0,
+      "failed": 0,
+      "mismatch": 0,
+      "confirmed": 6
+     },
+     "deductions": []
+    },
+    {
+     "component": "role_specific",
+     "score": 100.0,
+     "weight": 10,
+     "status": "confirmed_compliant",
+     "evidence": 7,
+     "label": "Role-specific transactions",
+     "notes": [
+      "Evidence: shipments sent and received in the period."
+     ],
+     "weightUsed": 10.0,
+     "inputs": {
+      "outgoing": 3,
+      "graphFindings": 0,
+      "lateReceipts": 0,
+      "incoming": 4
+     },
+     "deductions": []
+    }
+   ],
+   "reviewAdjustments": [],
+   "trigger": "manual",
+   "assessedAt": "2026-12-01T23:28:47.150Z",
+   "priorityReview": false,
+   "band": "higher_demo_compliance",
+   "priorityFlags": [],
+   "id": "ORG-W01__20261201232847__p11",
+   "policyVersion": "demo-compliance-1.1",
+   "differencesFromPrevious": [
+    "First assessment of this organisation with this policy."
+   ],
+   "reliability": "reliable",
+   "overallScore": 94.0,
+   "organizationId": "ORG-W01",
+   "disclaimer": "Academic prototype policy with illustrative weights – not real government criteria. A low score never suspends an account automatically.",
+   "previousAssessmentId": null
+  }
+ },
+ "differences": [
+  "Different policy: demo-compliance-1.0 → demo-compliance-1.1."
+ ],
+ "history": [
+  {
+   "id": "ORG-W01__20261201232847",
+   "policyVersion": "demo-compliance-1.0",
+   "assessedAt": "2026-12-01T23:28:47.032Z",
+   "overallScore": 94.0,
+   "band": "higher_demo_compliance",
+   "reliability": "reliable",
+   "evidenceCoverage": 1.0,
+   "priorityReview": false,
+   "trigger": "manual",
+   "differencesFromPrevious": [
+    "First assessment of this organisation with this policy."
+   ]
+  },
+  {
+   "id": "ORG-W01__20261201232847__p11",
+   "policyVersion": "demo-compliance-1.1",
+   "assessedAt": "2026-12-01T23:28:47.150Z",
+   "overallScore": 94.0,
+   "band": "higher_demo_compliance",
+   "reliability": "reliable",
+   "evidenceCoverage": 1.0,
+   "priorityReview": false,
+   "trigger": "manual",
+   "differencesFromPrevious": [
+    "First assessment of this organisation with this policy."
+   ]
+  }
+ ],
+ "classifications": {
+  "confirmed_evidence": "Confirmed evidence",
+  "false_alarm": "False alarm established after review",
+  "duplicate_incident": "Duplicate of another counted incident",
+  "normal_explanation": "Reviewed statistical anomaly with a normal explanation",
+  "confirmed_violation_corrected": "Confirmed violation – corrective action recorded",
+  "infrastructure_interruption": "Infrastructure interruption (not the organisation's conduct)",
+  "insufficient_evidence": "Insufficient evidence to decide"
+ }
+}

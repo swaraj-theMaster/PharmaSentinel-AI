@@ -1,0 +1,69 @@
+{
+ "patient": {
+  "id": "PAT-0001",
+  "displayName": "Asha Demo (demo)",
+  "pharmacyOrgId": "ORG-P01",
+  "referralIds": [
+   "REF-0001"
+  ],
+  "status": "active",
+  "createdAt": "2026-10-19T04:30:00+00:00",
+  "createdBy": "seed",
+  "updatedAt": "2026-10-19T04:30:00+00:00",
+  "patientRef": "PREF-E510C65E2E",
+  "synthetic": true
+ },
+ "referrals": [
+  {
+   "id": "REF-0001",
+   "patientId": "PAT-0001",
+   "issuerRef": "Fictional Mysuru Clinic",
+   "issuedAt": "2026-10-19T04:30:00+00:00",
+   "status": "active",
+   "pharmacyOrgId": "ORG-P01",
+   "synthetic": true
+  }
+ ],
+ "prescriptions": [
+  {
+   "id": "RX-01",
+   "patientId": "PAT-0001",
+   "referralId": "REF-0001",
+   "prescriberRef": "DEMO-PRESCRIBER-001",
+   "productId": "PRD-01",
+   "authorizedUnits": 30,
+   "dispensedUnits": 18,
+   "issuedAt": "2026-10-29T04:30:00+00:00",
+   "validUntil": "2027-05-27T04:30:00+00:00",
+   "status": "active",
+   "dosageText": "Dosage text copied from the fictional prescription (demo only - not advice).",
+   "pharmacyOrgId": "ORG-P01",
+   "synthetic": true,
+   "caseLabel": "valid - partly used",
+   "remainingUnits": 12,
+   "productName": "Tramadol HCl 50 mg tablets",
+   "eligibility": "valid"
+  },
+  {
+   "id": "RX-04",
+   "patientId": "PAT-0001",
+   "referralId": "REF-0001",
+   "prescriberRef": "DEMO-PRESCRIBER-001",
+   "productId": "PRD-01",
+   "authorizedUnits": 40,
+   "dispensedUnits": 0,
+   "issuedAt": "2026-10-29T04:30:00+00:00",
+   "validUntil": "2026-11-18T04:30:00+00:00",
+   "status": "active",
+   "dosageText": "Dosage text copied from the fictional prescription (demo only - not advice).",
+   "pharmacyOrgId": "ORG-P01",
+   "synthetic": true,
+   "caseLabel": "expired",
+   "remainingUnits": 40,
+   "productName": "Tramadol HCl 50 mg tablets",
+   "eligibility": "expired"
+  }
+ ],
+ "dispensing": [],
+ "note": "Fictional demo record – not a real person. No medical history or contact details are stored."
+}

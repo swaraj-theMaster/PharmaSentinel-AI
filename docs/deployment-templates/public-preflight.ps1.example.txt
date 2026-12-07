@@ -1,0 +1,53 @@
+# REFERENCE ONLY: owner-specific deployment example, NOT an executable setup script.
+# Review and configure your own project, identity, paths, ledger and approvals before adapting.
+# Stage 13 Phase D: read-only checks BEFORE starting the public stack. Changes nothing, starts nothing.
+#   scripts\public-preflight.ps1
+$ErrorActionPreference = 'Stop'
+$Root = Split-Path -Parent $PSScriptRoot
+$Priv = 'C:\Users\YOUR_WINDOWS_USER\PharmaSentinelPrivate'
+$bad = @(); $warn = @()
+
+function Test-Listen($port) { [bool](Get-NetTCPConnection -State Listen -LocalPort $port -ErrorAction SilentlyContinue) }
+
+# 1. nothing already running (no duplicate writers / stale processes)
+foreach ($p in 7357, 7358, 8000, 8088, 8545, 8546, 8547, 8548, 8080, 9099, 9000, 18000, 18080) {
+  if (Test-Listen $p) { $bad += "port $p is already in use - stop the old process first (scripts\stop-public.ps1)" }
+}
+# 2. private files present (contents are never printed)
+foreach ($f in 'chain_writer_authority.json', 'config\web-cloud.json') {
+  if (-not (Test-Path (Join-Path $Priv $f))) { $bad += "missing private file: $f" }
+}
+if (-not (Get-ChildItem $Priv -Filter 'pharmasentinel-ai-firebase-adminsdk-*.json' -ErrorAction SilentlyContinue)) {
+  $bad += 'missing Firebase Admin service-account key (private folder)'
+}
+# 3. authority file matches the operational chain + project (field check only)
+try {
+  $a = Get-Content (Join-Path $Priv 'chain_writer_authority.json') -Raw | ConvertFrom-Json
+  if ($a.chainId -ne 2026118 -or $a.authorizedProjectId -ne 'your-firebase-project-id' -or $a.authorizedEnv -ne 'production') {
+    $bad += 'writer authority file does not match chain 2026118 / your-firebase-project-id / production'
+  }
+  $m = Get-Content (Join-Path $Root 'blockchain\deployment\besu-local.json') -Raw | ConvertFrom-Json
+  if ($m.contractAddress.ToLower() -ne $a.ledgerContract.ToLower()) { $bad += 'ledger manifest differs from the writer authority' }
+} catch { $bad += "authority / manifest check failed: $($_.Exception.Message)" }
+# 4. last validator shutdown state (Phase B found an unclean stop)
+foreach ($n in 1..4) {
+  $sf = Join-Path $Root "blockchain\network-data\node$n\supervisor.json"
+  if (Test-Path $sf) {
+    $s = Get-Content $sf -Raw | ConvertFrom-Json
+    if (-not ($s.status -eq 'stopped' -and $s.graceful)) { $warn += "node$n last stop was not graceful (status '$($s.status)')" }
+  }
+}
+# 5. disk + memory
+$free = [math]::Round((Get-PSDrive C).Free / 1GB, 1)
+if ($free -lt 5) { $bad += "only $free GB free on C:" }
+$mem = [math]::Round((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory / 1MB, 1)
+if ($mem -lt 2.5) { $warn += "only $mem GB free RAM" }
+# 6. public build present + scanned
+$scan = Join-Path $Root 'firebase\hosting-public\.bundle-scan.json'
+if (-not (Test-Path $scan)) { $warn += 'no scanned Hosting build yet (scripts\hosting-build.ps1)' }
+
+Write-Host "Free disk: $free GB, free RAM: $mem GB"
+foreach ($w in $warn) { Write-Host "[warn] $w" -ForegroundColor Yellow }
+foreach ($b in $bad) { Write-Host "[FAIL] $b" -ForegroundColor Red }
+if ($bad.Count) { exit 1 }
+Write-Host '[ok] Preflight passed (nothing was started or changed).' -ForegroundColor Green

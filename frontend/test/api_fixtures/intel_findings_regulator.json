@@ -1,0 +1,166 @@
+{
+ "items": [
+  {
+   "severityRationale": "Academic compliance policy: priority-review band or a separate priority flag.",
+   "explanation": "Overall 76.88 (needs_attention). A blockchain-backed integrity mismatch is open – priority review regardless of the overall score. Academic prototype policy with illustrative weights – not real government criteria. A low score never suspends an account automatically.",
+   "evidence": {
+    "assessmentId": "ORG-M01__20261201232843__p11",
+    "overallScore": 76.88,
+    "flags": [
+     {
+      "flag": "confirmed_integrity_mismatch",
+      "refs": [
+       "ALT-16"
+      ],
+      "text": "A blockchain-backed integrity mismatch is open – priority review regardless of the overall score."
+     }
+    ]
+   },
+   "entityId": "ORG-M01",
+   "title": "Compliance priority review – ORG-M01",
+   "organizationIds": [
+    "ORG-M01"
+   ],
+   "alertId": "ALT-20",
+   "dedupeKey": "compliance:ORG-M01:demo-compliance-1.1:needs_attention:confirmed_integrity_mismatch",
+   "kind": "compliance_warning",
+   "version": "demo-compliance-1.1",
+   "automaticAction": "none (human review only)",
+   "assessedAt": "2026-12-01T23:28:43.616355+00:00",
+   "refs": [
+    "ALT-16"
+   ],
+   "id": "FND-E96BB7CB1A3583B3",
+   "reviewStatus": "open",
+   "entityType": "organization",
+   "reviewHistory": [],
+   "severity": "high"
+  },
+  {
+   "severityRationale": "Statistical outlier compared with the training data – a prompt for human review, not evidence.",
+   "explanation": "Isolation Forest score 0.6569 ≥ threshold 0.5658 (model pharmacy_week-if-20261201-232835-eab9). dispensing attempts refused by the prescription rules in the last 7 days is 1.0 – inside the usual training range 0.0–1.0 but different from the typical value 0.0 (score drops by 0.0766 if it were typical). mean units per transaction in the last 7 days is 5.5 – below the usual training range 9.0–15.4333 (score drops by 0.0515 if it were typical). largest single transaction in the last 7 days is 6.0 – below the usual training range 11.0–21.3 (score drops by 0.0375 if it were typical). A statistical anomaly is a reason for human review, not proof of misconduct.",
+   "evidence": {
+    "ruleFlags": [
+     "blocked dispensing attempt rule (Stage 7)"
+    ],
+    "assessmentId": "pharmacy_week__ORG-P01@2026-12-01__pharmacy_week-if-20261201-232835-eab9__explain-1.1__2f2bffa80f41",
+    "reasons": [
+     "dispensing attempts refused by the prescription rules in the last 7 days is 1.0 – inside the usual training range 0.0–1.0 but different from the typical value 0.0 (score drops by 0.0766 if it were typical).",
+     "mean units per transaction in the last 7 days is 5.5 – below the usual training range 9.0–15.4333 (score drops by 0.0515 if it were typical).",
+     "largest single transaction in the last 7 days is 6.0 – below the usual training range 11.0–21.3 (score drops by 0.0375 if it were typical).",
+     "log(1 + units dispensed in the last 7 days) is 2.4849 – inside the usual training range 0.0–4.654 but different from the typical value 3.7727 (score drops by 0.0213 if it were typical)."
+    ],
+    "evidenceCoverage": 1.0,
+    "score": 0.6569,
+    "threshold": 0.5658
+   },
+   "entityId": "ORG-P01@2026-12-01",
+   "title": "Statistical anomaly – pharmacy week ORG-P01@2026-12-01",
+   "organizationIds": [
+    "ORG-P01"
+   ],
+   "alertId": "ALT-19",
+   "dedupeKey": "ml:pharmacy_week:ORG-P01@2026-12-01:pharmacy_week-if-20261201-232835-eab9",
+   "kind": "ml_anomaly",
+   "version": "pharmacy_week-if-20261201-232835-eab9",
+   "automaticAction": "none (human review only)",
+   "assessedAt": "2026-12-01T23:28:42.183449+00:00",
+   "refs": [
+    "ORG-P01"
+   ],
+   "id": "FND-2AD52BF570123345",
+   "reviewStatus": "open",
+   "entityType": "pharmacy_week",
+   "reviewHistory": [],
+   "severity": "medium"
+  },
+  {
+   "severityRationale": "Statistical outlier compared with the training data – a prompt for human review, not evidence.",
+   "explanation": "Isolation Forest score 0.6575 ≥ threshold 0.4429 (model shipment-if-20261201-232824-0f7f). share of truck sensor readings outside the product temperature range is 0.4167 – above the usual training range 0.0–0.04 (score drops by 0.1026 if it were typical). longest run of consecutive out-of-range temperature readings is 5.0 – above the usual training range 0.0–1.0 (score drops by 0.0494 if it were typical). largest distance outside the temperature range ÷ range width is 0.346 – above the usual training range 0.0–0.142 (score drops by 0.0473 if it were typical). A statistical anomaly is a reason for human review, not proof of misconduct.",
+   "evidence": {
+    "ruleFlags": [
+     "excursion rule: 3 consecutive readings (Stage 6)"
+    ],
+    "assessmentId": "shipment__SHP-08__shipment-if-20261201-232824-0f7f__explain-1.1__9ec8fd62587e",
+    "reasons": [
+     "share of truck sensor readings outside the product temperature range is 0.4167 – above the usual training range 0.0–0.04 (score drops by 0.1026 if it were typical).",
+     "longest run of consecutive out-of-range temperature readings is 5.0 – above the usual training range 0.0–1.0 (score drops by 0.0494 if it were typical).",
+     "largest distance outside the temperature range ÷ range width is 0.346 – above the usual training range 0.0–0.142 (score drops by 0.0473 if it were typical).",
+     "rejected scan attempts ÷ all scan attempts (pickup + delivery) is 0.3333 – inside the usual training range 0.0–0.3333 but different from the typical value 0.0 (score drops by 0.0309 if it were typical)."
+    ],
+    "evidenceCoverage": 1.0,
+    "score": 0.6575,
+    "threshold": 0.4429
+   },
+   "entityId": "SHP-08",
+   "title": "Statistical anomaly – shipment SHP-08",
+   "organizationIds": [
+    "ORG-D01",
+    "ORG-W01"
+   ],
+   "alertId": "ALT-18",
+   "dedupeKey": "ml:shipment:SHP-08:shipment-if-20261201-232824-0f7f",
+   "kind": "ml_anomaly",
+   "version": "shipment-if-20261201-232824-0f7f",
+   "automaticAction": "none (human review only)",
+   "assessedAt": "2026-12-01T23:28:41.812713+00:00",
+   "refs": [
+    "JRN-04",
+    "PKG-007",
+    "PKG-008",
+    "PKG-009",
+    "PKG-010",
+    "SHP-08"
+   ],
+   "id": "FND-6A764B326C6A5A47",
+   "reviewStatus": "open",
+   "entityType": "shipment",
+   "reviewHistory": [],
+   "severity": "medium"
+  },
+  {
+   "severityRationale": "OCR of the uploaded file disagrees with the synthetic academic registry or the upload details.",
+   "explanation": "Unknown reference – not in the synthetic registry. Reference DEMO-GMP-0193 is not in the synthetic registry (exact match on the normalised number; no automatic correction is attempted). The page also differs from the details entered at upload. Synthetic academic registry only – not a CDSCO or any official verification.",
+   "evidence": {
+    "assessmentId": "DOC-13__v2__544484f03185__ocr-config-1.0",
+    "outcome": "unknown_reference",
+    "comparisons": [
+     {
+      "matches": false,
+      "field": "referenceNumber",
+      "source": "upload details",
+      "extracted": "DEMO-GMP-0193",
+      "expected": "DEMO-GMP-0103"
+     },
+     {
+      "matches": true,
+      "field": "expiryDate",
+      "source": "upload details",
+      "extracted": "2029-01-14",
+      "expected": "2029-01-14"
+     }
+    ]
+   },
+   "entityId": "DOC-13",
+   "title": "OCR registry mismatch – DOC-13",
+   "organizationIds": [
+    "ORG-M01"
+   ],
+   "alertId": "ALT-17",
+   "dedupeKey": "ocr:DOC-13__v2__544484f03185__ocr-config-1.0",
+   "kind": "ocr_registry",
+   "version": "ocr-assessment-1.0",
+   "automaticAction": "none (human review only)",
+   "assessedAt": "2026-12-01T23:28:41.420871+00:00",
+   "refs": [
+    "DOC-13"
+   ],
+   "id": "FND-091A7D9AC7F8430C",
+   "reviewStatus": "open",
+   "entityType": "document",
+   "reviewHistory": [],
+   "severity": "medium"
+  }
+ ],
+ "next": null
+}

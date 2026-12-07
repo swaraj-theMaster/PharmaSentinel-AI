@@ -1,0 +1,290 @@
+{
+ "user": {
+  "uid": "DCbox0BpMaImwcKSSELXSdOZwCC5",
+  "role": "manufacturer",
+  "displayName": "Fixture Applicant (demo)",
+  "email": "fixture.maker@demo.example",
+  "status": "pending",
+  "organizationId": "ORG-M03",
+  "driverId": null,
+  "phone": null,
+  "isDemoAccount": false
+ },
+ "application": {
+  "uid": "DCbox0BpMaImwcKSSELXSdOZwCC5",
+  "id": "APP-01",
+  "role": "manufacturer",
+  "status": "draft",
+  "statusLabel": "Not submitted yet",
+  "applicantName": "Fixture Applicant (demo)",
+  "email": "fixture.maker@demo.example",
+  "organizationId": "ORG-M03",
+  "facilityId": "FAC-M03",
+  "driverId": null,
+  "truckId": null,
+  "details": {
+   "organizationName": "Fixture Demo Labs",
+   "registrationRef": "DEMO-MFG-0901",
+   "stateCode": "MH",
+   "city": "Nashik",
+   "facilityName": "Nashik Plant",
+   "capacityCartons": 300
+  },
+  "createdAt": "2026-11-28T04:30:25Z",
+  "updatedAt": "2026-11-28T04:30:26Z",
+  "submittedAt": null,
+  "decidedAt": null,
+  "decidedBy": null,
+  "decidedByLabel": null,
+  "decisionRemarks": null,
+  "submissionCount": 0,
+  "history": [
+   {
+    "at": "2026-11-28T04:30:25Z",
+    "action": "registered",
+    "by": "DCbox0BpMaImwcKSSELXSdOZwCC5",
+    "byLabel": "Fixture Applicant (demo)",
+    "remarks": null
+   },
+   {
+    "at": "2026-11-28T04:30:26Z",
+    "action": "details_saved",
+    "by": "DCbox0BpMaImwcKSSELXSdOZwCC5",
+    "byLabel": "Fixture Applicant (demo)",
+    "remarks": null
+   }
+  ],
+  "accountStatus": null,
+  "ownerName": null,
+  "requiredDocuments": null,
+  "acceptedDocuments": null,
+  "documentsToReview": null
+ },
+ "applicationStatus": "draft",
+ "applicationLabel": "Not submitted yet",
+ "organization": {
+  "id": "ORG-M03",
+  "name": "Fixture Demo Labs",
+  "type": "manufacturer",
+  "registrationRef": "DEMO-MFG-0901",
+  "stateCode": "MH",
+  "city": "Nashik",
+  "status": "pending"
+ },
+ "facility": {
+  "id": "FAC-M03",
+  "organizationId": "ORG-M03",
+  "name": "Nashik Plant",
+  "stateCode": "MH",
+  "city": "Nashik",
+  "capacityCartons": 300
+ },
+ "driver": null,
+ "truck": null,
+ "registrationDetails": {
+  "location": "Nashik, MH",
+  "organization": "Fixture Demo Labs"
+ },
+ "documentTypes": [
+  {
+   "code": "gmp_certificate",
+   "label": "GMP certificate",
+   "required": true,
+   "roles": []
+  },
+  {
+   "code": "manufacturing_licence",
+   "label": "Manufacturing licence",
+   "required": true,
+   "roles": []
+  },
+  {
+   "code": "facility_document",
+   "label": "Facility / organisation document",
+   "required": false,
+   "roles": []
+  }
+ ],
+ "checklist": [
+  {
+   "typeCode": "gmp_certificate",
+   "label": "GMP certificate",
+   "required": true,
+   "state": "missing",
+   "uploaded": false,
+   "accepted": false,
+   "document": null
+  },
+  {
+   "typeCode": "manufacturing_licence",
+   "label": "Manufacturing licence",
+   "required": true,
+   "state": "missing",
+   "uploaded": false,
+   "accepted": false,
+   "document": null
+  },
+  {
+   "typeCode": "facility_document",
+   "label": "Facility / organisation document",
+   "required": false,
+   "state": "missing",
+   "uploaded": false,
+   "accepted": false,
+   "document": null
+  }
+ ],
+ "documents": [],
+ "canEdit": true,
+ "canSubmit": false,
+ "missing": [
+  "Upload your GMP certificate.",
+  "Upload your Manufacturing licence."
+ ],
+ "states": [
+  {
+   "code": "AP",
+   "name": "Andhra Pradesh"
+  },
+  {
+   "code": "AR",
+   "name": "Arunachal Pradesh"
+  },
+  {
+   "code": "AS",
+   "name": "Assam"
+  },
+  {
+   "code": "BR",
+   "name": "Bihar"
+  },
+  {
+   "code": "CG",
+   "name": "Chhattisgarh"
+  },
+  {
+   "code": "GA",
+   "name": "Goa"
+  },
+  {
+   "code": "GJ",
+   "name": "Gujarat"
+  },
+  {
+   "code": "HR",
+   "name": "Haryana"
+  },
+  {
+   "code": "HP",
+   "name": "Himachal Pradesh"
+  },
+  {
+   "code": "JH",
+   "name": "Jharkhand"
+  },
+  {
+   "code": "KA",
+   "name": "Karnataka"
+  },
+  {
+   "code": "KL",
+   "name": "Kerala"
+  },
+  {
+   "code": "MP",
+   "name": "Madhya Pradesh"
+  },
+  {
+   "code": "MH",
+   "name": "Maharashtra"
+  },
+  {
+   "code": "MN",
+   "name": "Manipur"
+  },
+  {
+   "code": "ML",
+   "name": "Meghalaya"
+  },
+  {
+   "code": "MZ",
+   "name": "Mizoram"
+  },
+  {
+   "code": "NL",
+   "name": "Nagaland"
+  },
+  {
+   "code": "OD",
+   "name": "Odisha"
+  },
+  {
+   "code": "PB",
+   "name": "Punjab"
+  },
+  {
+   "code": "RJ",
+   "name": "Rajasthan"
+  },
+  {
+   "code": "SK",
+   "name": "Sikkim"
+  },
+  {
+   "code": "TN",
+   "name": "Tamil Nadu"
+  },
+  {
+   "code": "TG",
+   "name": "Telangana"
+  },
+  {
+   "code": "TR",
+   "name": "Tripura"
+  },
+  {
+   "code": "UP",
+   "name": "Uttar Pradesh"
+  },
+  {
+   "code": "UK",
+   "name": "Uttarakhand"
+  },
+  {
+   "code": "WB",
+   "name": "West Bengal"
+  },
+  {
+   "code": "AN",
+   "name": "Andaman and Nicobar Islands"
+  },
+  {
+   "code": "CH",
+   "name": "Chandigarh"
+  },
+  {
+   "code": "DH",
+   "name": "Dadra and Nagar Haveli and Daman and Diu"
+  },
+  {
+   "code": "DL",
+   "name": "Delhi"
+  },
+  {
+   "code": "JK",
+   "name": "Jammu and Kashmir"
+  },
+  {
+   "code": "LA",
+   "name": "Ladakh"
+  },
+  {
+   "code": "LD",
+   "name": "Lakshadweep"
+  },
+  {
+   "code": "PY",
+   "name": "Puducherry"
+  }
+ ]
+}

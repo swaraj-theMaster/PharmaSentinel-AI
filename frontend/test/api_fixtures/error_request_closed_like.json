@@ -1,0 +1,5 @@
+{
+ "code": "request_closed",
+ "message": "All cartons in this request have already been allocated to other drivers. Nothing was assigned to you.",
+ "correlationId": "req-585dbe8ad6b6"
+}

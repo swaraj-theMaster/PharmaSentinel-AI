@@ -1,0 +1,72 @@
+[
+ {
+  "id": "PAT-0001",
+  "displayName": "Asha Demo (demo)",
+  "pharmacyOrgId": "ORG-P01",
+  "referralIds": [
+   "REF-0001"
+  ],
+  "status": "active",
+  "createdAt": "2026-10-19T04:30:00+00:00",
+  "createdBy": "seed",
+  "updatedAt": "2026-10-19T04:30:00+00:00",
+  "patientRef": "PREF-E510C65E2E",
+  "synthetic": true
+ },
+ {
+  "id": "PAT-0002",
+  "displayName": "Ravi Sample (demo)",
+  "pharmacyOrgId": "ORG-P01",
+  "referralIds": [
+   "REF-0002"
+  ],
+  "status": "active",
+  "createdAt": "2026-10-19T04:30:00+00:00",
+  "createdBy": "seed",
+  "updatedAt": "2026-10-19T04:30:00+00:00",
+  "patientRef": "PREF-1745AA587D",
+  "synthetic": true
+ },
+ {
+  "id": "PAT-0003",
+  "displayName": "Neha Fictional (demo)",
+  "pharmacyOrgId": "ORG-P01",
+  "referralIds": [
+   "REF-0003"
+  ],
+  "status": "active",
+  "createdAt": "2026-10-19T04:30:00+00:00",
+  "createdBy": "seed",
+  "updatedAt": "2026-10-19T04:30:00+00:00",
+  "patientRef": "PREF-1E4A645A4F",
+  "synthetic": true
+ },
+ {
+  "id": "PAT-0004",
+  "displayName": "Kiran Testcase (demo)",
+  "pharmacyOrgId": "ORG-P01",
+  "referralIds": [
+   "REF-0004"
+  ],
+  "status": "active",
+  "createdAt": "2026-10-19T04:30:00+00:00",
+  "createdBy": "seed",
+  "updatedAt": "2026-10-19T04:30:00+00:00",
+  "patientRef": "PREF-C8DDE94F4B",
+  "synthetic": true
+ },
+ {
+  "id": "PAT-0005",
+  "displayName": "Meera Example (demo)",
+  "pharmacyOrgId": "ORG-P01",
+  "referralIds": [
+   "REF-0005"
+  ],
+  "status": "active",
+  "createdAt": "2026-10-19T04:30:00+00:00",
+  "createdBy": "seed",
+  "updatedAt": "2026-10-19T04:30:00+00:00",
+  "patientRef": "PREF-B79CD465FA",
+  "synthetic": true
+ }
+]

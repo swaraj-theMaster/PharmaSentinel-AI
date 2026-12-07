@@ -1,0 +1,211 @@
+[
+ {
+  "id": "ALT-01",
+  "title": "Shipment SHP-01 is running behind the demo schedule",
+  "description": "The simulated truck TRK-01 is about 20 minutes behind its planned progress on route RTE-01.",
+  "category": "delay",
+  "severity": "medium",
+  "status": "open",
+  "entityType": "shipment",
+  "entityId": "SHP-01",
+  "organizationIds": [
+   "ORG-W01",
+   "ORG-D01",
+   "ORG-M01"
+  ],
+  "driverIds": [
+   "DRV-01"
+  ],
+  "stateCode": "MH",
+  "raisedAt": "2026-11-28T04:05:00Z",
+  "dedupeKey": "delay:SHP-01",
+  "conditionEndedAt": null,
+  "journeyId": null,
+  "ruleBased": null
+ },
+ {
+  "id": "ALT-05",
+  "title": "Sensor DEV-D01-AMB has not reported recently",
+  "description": "No simulated heartbeat for 48 minutes. The last known value is kept; the device is marked stale.",
+  "category": "device",
+  "severity": "low",
+  "status": "acknowledged",
+  "entityType": "device",
+  "entityId": "DEV-D01-AMB",
+  "organizationIds": [
+   "ORG-D01"
+  ],
+  "driverIds": [],
+  "stateCode": "KA",
+  "raisedAt": "2026-11-28T03:57:00Z",
+  "dedupeKey": "stale:DEV-D01-AMB",
+  "conditionEndedAt": null,
+  "journeyId": null,
+  "ruleBased": null
+ },
+ {
+  "id": "ALT-02",
+  "title": "Humidity above illustrative limit in ambient store",
+  "description": "Simulated sensor DEV-W01-AMB reports 63 % RH; the illustrative limit for this storage profile is 60 % RH.",
+  "category": "storage",
+  "severity": "medium",
+  "status": "open",
+  "entityType": "facility",
+  "entityId": "FAC-W01",
+  "organizationIds": [
+   "ORG-W01"
+  ],
+  "driverIds": [],
+  "stateCode": "MH",
+  "raisedAt": "2026-11-28T03:50:00Z",
+  "dedupeKey": "storage:DEV-W01-AMB:humidity",
+  "conditionEndedAt": null,
+  "journeyId": null,
+  "ruleBased": null
+ },
+ {
+  "id": "ALT-08",
+  "title": "Dispensing blocked: quantity exceeds prescription",
+  "description": "A requested quantity was larger than the remaining authorised amount on a fictional prescription. Dispensing was blocked. Patient details are restricted.",
+  "category": "prescription",
+  "severity": "high",
+  "status": "open",
+  "entityType": "prescription",
+  "entityId": "RX-03",
+  "organizationIds": [
+   "ORG-P01"
+  ],
+  "driverIds": [],
+  "stateCode": "KA",
+  "raisedAt": "2026-11-28T01:30:00Z",
+  "dedupeKey": "rx_quantity:RX-03",
+  "conditionEndedAt": null,
+  "journeyId": null,
+  "ruleBased": null
+ },
+ {
+  "id": "ALT-04",
+  "title": "Batch BAT-03 has not been dispatched",
+  "description": "Batch ALP-2611-C was created 6 days ago and has not been sent to a warehouse yet.",
+  "category": "pending_dispatch",
+  "severity": "low",
+  "status": "open",
+  "entityType": "batch",
+  "entityId": "BAT-03",
+  "organizationIds": [
+   "ORG-M01"
+  ],
+  "driverIds": [],
+  "stateCode": "MH",
+  "raisedAt": "2026-11-27T20:30:00Z",
+  "dedupeKey": "pending_dispatch:BAT-03",
+  "conditionEndedAt": null,
+  "journeyId": null,
+  "ruleBased": null
+ },
+ {
+  "id": "ALT-03",
+  "title": "Batch BAT-04 expires within 60 days",
+  "description": "Batch TRM-2512-Z expires on 20 Jan 2027. Prefer it first when selecting stock (FEFO).",
+  "category": "expiry",
+  "severity": "low",
+  "status": "open",
+  "entityType": "batch",
+  "entityId": "BAT-04",
+  "organizationIds": [
+   "ORG-D01",
+   "ORG-P01",
+   "ORG-M01"
+  ],
+  "driverIds": [],
+  "stateCode": "KA",
+  "raisedAt": "2026-11-27T04:30:00Z",
+  "dedupeKey": "expiry:BAT-04",
+  "conditionEndedAt": null,
+  "journeyId": null,
+  "ruleBased": null
+ },
+ {
+  "id": "ALT-06",
+  "title": "Licence for Gujarat Demo Formulations expires in 20 days",
+  "description": "Demo manufacturing licence DEMO-MFG-LIC-0102 expires soon. Renewal evidence has not been submitted.",
+  "category": "certificate",
+  "severity": "medium",
+  "status": "open",
+  "entityType": "document",
+  "entityId": "DOC-06",
+  "organizationIds": [
+   "ORG-M02"
+  ],
+  "driverIds": [],
+  "stateCode": "GJ",
+  "raisedAt": "2026-11-26T04:30:00Z",
+  "dedupeKey": "certificate:DOC-06",
+  "conditionEndedAt": null,
+  "journeyId": null,
+  "ruleBased": null
+ },
+ {
+  "id": "ALT-10",
+  "title": "Pharmacy registration awaiting documents",
+  "description": "Capital Demo Pharmacy registered but has not uploaded its retail licence.",
+  "category": "certificate",
+  "severity": "low",
+  "status": "open",
+  "entityType": "organization",
+  "entityId": "ORG-P02",
+  "organizationIds": [
+   "ORG-P02"
+  ],
+  "driverIds": [],
+  "stateCode": "DL",
+  "raisedAt": "2026-11-25T04:30:00Z",
+  "dedupeKey": "certificate:ORG-P02",
+  "conditionEndedAt": null,
+  "journeyId": null,
+  "ruleBased": null
+ },
+ {
+  "id": "ALT-09",
+  "title": "Route deviation reported for a Chennai delivery",
+  "description": "A simulated truck left its planned route for 6 minutes before returning. Flags are not proof of misconduct.",
+  "category": "route_deviation",
+  "severity": "medium",
+  "status": "resolved",
+  "entityType": "shipment",
+  "entityId": "SHP-D02-07",
+  "organizationIds": [
+   "ORG-D02"
+  ],
+  "driverIds": [],
+  "stateCode": "TN",
+  "raisedAt": "2026-11-23T04:30:00Z",
+  "dedupeKey": "route:SHP-D02-07",
+  "conditionEndedAt": null,
+  "journeyId": null,
+  "ruleBased": null
+ },
+ {
+  "id": "ALT-07",
+  "title": "Duplicate carton scan rejected during receipt",
+  "description": "During receipt of SHP-05 carton PKG-025 was scanned twice; the duplicate was rejected and stock was counted once.",
+  "category": "scan_mismatch",
+  "severity": "low",
+  "status": "resolved",
+  "entityType": "shipment",
+  "entityId": "SHP-05",
+  "organizationIds": [
+   "ORG-W01",
+   "ORG-D01"
+  ],
+  "driverIds": [
+   "DRV-01"
+  ],
+  "stateCode": "KA",
+  "raisedAt": "2026-01-10T09:00:00Z",
+  "dedupeKey": "scan:SHP-05:PKG-025",
+  "conditionEndedAt": null,
+  "journeyId": null,
+  "ruleBased": null
+ }
+]

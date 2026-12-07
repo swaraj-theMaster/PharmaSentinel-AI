@@ -1,0 +1,150 @@
+{
+ "severityRationale": "OCR of the uploaded file disagrees with the synthetic academic registry or the upload details.",
+ "explanation": "Unknown reference – not in the synthetic registry. Reference DEMO-GMP-0193 is not in the synthetic registry (exact match on the normalised number; no automatic correction is attempted). The page also differs from the details entered at upload. Synthetic academic registry only – not a CDSCO or any official verification.",
+ "evidence": {
+  "assessmentId": "DOC-13__v2__544484f03185__ocr-config-1.0",
+  "outcome": "unknown_reference",
+  "comparisons": [
+   {
+    "matches": false,
+    "field": "referenceNumber",
+    "source": "upload details",
+    "extracted": "DEMO-GMP-0193",
+    "expected": "DEMO-GMP-0103"
+   },
+   {
+    "matches": true,
+    "field": "expiryDate",
+    "source": "upload details",
+    "extracted": "2029-01-14",
+    "expected": "2029-01-14"
+   }
+  ]
+ },
+ "entityId": "DOC-13",
+ "title": "OCR registry mismatch – DOC-13",
+ "organizationIds": [
+  "ORG-M01"
+ ],
+ "alertId": "ALT-17",
+ "dedupeKey": "ocr:DOC-13__v2__544484f03185__ocr-config-1.0",
+ "kind": "ocr_registry",
+ "version": "ocr-assessment-1.0",
+ "automaticAction": "none (human review only)",
+ "assessedAt": "2026-12-01T23:28:41.420871+00:00",
+ "refs": [
+  "DOC-13"
+ ],
+ "id": "FND-091A7D9AC7F8430C",
+ "reviewStatus": "open",
+ "entityType": "document",
+ "reviewHistory": [],
+ "severity": "medium",
+ "ocr": {
+  "documentId": "DOC-13",
+  "textExcerpt": "ACADEMIC GMP INSPECTION OFFICE (FICTIONAL)\nGood Manufacturing Practice Certificate\nSAMPLE — ACADEMIC DEMO — NOT VALID FOR OFFICIAL USE\nReference number DEMO-GMP-0193\nIssued to Fictional Demo Labs\nHolder reference applicant\nIssuing authority Academic GMP Inspection Office (fictional)\nDate of issue 15 Jan 2026\nValid until 14 Jan 2029\nThis is a synthetic document generated for testing the PharmaSentinel Al academic prototype.\nIt contains fictional names and references only. It has no seal and no signature and must not\nbe used for any official purpose. Variant: valid.\nSAMPLE — ACADEMIC DEMO — NOT VALID FOR OFFICIAL USE",
+  "seconds": 1.87,
+  "typeCode": "gmp_certificate",
+  "state": "completed",
+  "steps": [
+   "none needed (clean page)"
+  ],
+  "completedAt": "2026-12-01T23:28:41.375208+00:00",
+  "meanConfidence": 94.8,
+  "fileSha256": "544484f031852c38483682e76891fd4ffc71f01a4ce8ade5fe9392d290a2e3d8",
+  "error": null,
+  "fields": {
+   "issuingAuthority": {
+    "method": "label pattern",
+    "raw": "Academic GMP Inspection Office (fictional)",
+    "confidence": 95.6,
+    "normalized": "Academic GMP Inspection Office (fictional)"
+   },
+   "expiryDate": {
+    "method": "label pattern",
+    "raw": "14 Jan 2029",
+    "confidence": 94.7,
+    "normalized": "2029-01-14"
+   },
+   "holderReference": {
+    "method": "label pattern",
+    "raw": "applicant",
+    "confidence": 96.0,
+    "normalized": "applicant"
+   },
+   "documentTitle": {
+    "method": "known fictional title list",
+    "raw": "Good Manufacturing Practice Certificate",
+    "confidence": null,
+    "normalized": "gmp_certificate"
+   },
+   "holderName": {
+    "method": "label pattern",
+    "raw": "Fictional Demo Labs",
+    "confidence": 96.2,
+    "normalized": "Fictional Demo Labs"
+   },
+   "referenceNumber": {
+    "method": "label pattern",
+    "raw": "DEMO-GMP-0193",
+    "confidence": 84.3,
+    "normalized": "DEMO-GMP-0193"
+   },
+   "issueDate": {
+    "method": "label pattern",
+    "raw": "15 Jan 2026",
+    "confidence": 95.3,
+    "normalized": "2026-01-15"
+   }
+  },
+  "assessment": {
+   "ruleVersion": "ocr-assessment-1.0",
+   "outcome": "unknown_reference",
+   "registryEntryId": null,
+   "label": "Unknown reference – not in the synthetic registry.",
+   "officialVerification": false,
+   "reasons": [
+    "Reference DEMO-GMP-0193 is not in the synthetic registry (exact match on the normalised number; no automatic correction is attempted).",
+    "The page also differs from the details entered at upload."
+   ],
+   "disclaimer": "Synthetic academic registry only – not a CDSCO or any official verification.",
+   "reviewRequired": true,
+   "comparisons": [
+    {
+     "matches": false,
+     "field": "referenceNumber",
+     "source": "upload details",
+     "extracted": "DEMO-GMP-0193",
+     "expected": "DEMO-GMP-0103"
+    },
+    {
+     "matches": true,
+     "field": "expiryDate",
+     "source": "upload details",
+     "extracted": "2029-01-14",
+     "expected": "2029-01-14"
+    }
+   ]
+  },
+  "configVersion": "ocr-config-1.0",
+  "pages": 1,
+  "id": "DOC-13__v2__544484f03185__ocr-config-1.0",
+  "ownerId": "ORG-M01",
+  "quality": [
+   {
+    "width": 1654,
+    "contrast": 220.0,
+    "sharpness": 1826.5,
+    "skewDeg": 0.0,
+    "noise": 0.25,
+    "height": 2339
+   }
+  ],
+  "attempts": 1,
+  "documentVersion": 2,
+  "engine": "tesseract 5.4.0.20240606",
+  "createdAt": "2026-12-01T23:28:39.509925+00:00",
+  "startedAt": "2026-12-01T23:28:39.533544+00:00",
+  "preprocessingProfile": "light"
+ }
+}

@@ -1,0 +1,529 @@
+{
+ "driver": {
+  "id": "DRV-01",
+  "userId": "USR-DRV01",
+  "displayName": "Imran Shaikh (demo)",
+  "demoLicenseRef": "DEMO-DL-0001",
+  "verificationStatus": "submitted",
+  "available": false,
+  "truckId": "TRK-01"
+ },
+ "truck": {
+  "id": "TRK-01",
+  "driverId": "DRV-01",
+  "registrationNo": "MH-12-DEMO-0001",
+  "vehicleType": "Insulated box truck",
+  "capacityCartons": 4,
+  "available": false,
+  "activeShipmentId": "SHP-01",
+  "refrigerated": true
+ },
+ "openRequests": [],
+ "active": {
+  "shipment": {
+   "id": "SHP-01",
+   "leg": "warehouse_to_distributor",
+   "sourceFacilityId": "FAC-W01",
+   "destinationFacilityId": "FAC-D01",
+   "status": "in_transit",
+   "packageIds": [
+    "PKG-001",
+    "PKG-002",
+    "PKG-003",
+    "PKG-004"
+   ],
+   "receivedPackageIds": [],
+   "orderId": "ORD-01",
+   "allocationId": "ALC-01",
+   "driverId": "DRV-01",
+   "truckId": "TRK-01",
+   "dispatchedAt": "2026-11-28T02:55:00Z",
+   "expectedAt": "2026-11-29T04:30:00Z",
+   "receivedAt": null,
+   "createdBy": null,
+   "pickupStartedAt": null,
+   "pickedUpAt": null,
+   "journeyId": null,
+   "arrivedAt": null,
+   "receivedBy": null,
+   "writtenOffPackageIds": null,
+   "lossCaseId": null
+  },
+  "source": {
+   "id": "FAC-W01",
+   "organizationId": "ORG-W01",
+   "name": "Bhiwandi Storage Hub",
+   "stateCode": "MH",
+   "city": "Bhiwandi",
+   "capacityCartons": 2000
+  },
+  "destination": {
+   "id": "FAC-D01",
+   "organizationId": "ORG-D01",
+   "name": "Bengaluru Depot",
+   "stateCode": "KA",
+   "city": "Bengaluru",
+   "capacityCartons": 800
+  },
+  "batchIds": [
+   "BAT-01"
+  ],
+  "driver": {
+   "id": "DRV-01",
+   "userId": "USR-DRV01",
+   "displayName": "Imran Shaikh (demo)",
+   "demoLicenseRef": "DEMO-DL-0001",
+   "verificationStatus": "submitted",
+   "available": false,
+   "truckId": "TRK-01"
+  },
+  "truck": {
+   "id": "TRK-01",
+   "driverId": "DRV-01",
+   "registrationNo": "MH-12-DEMO-0001",
+   "vehicleType": "Insulated box truck",
+   "capacityCartons": 4,
+   "available": false,
+   "activeShipmentId": "SHP-01",
+   "refrigerated": true
+  },
+  "journey": {
+   "id": "JRN-01",
+   "shipmentId": "SHP-01",
+   "routeId": "RTE-01",
+   "driverId": "DRV-01",
+   "truckId": "TRK-01",
+   "status": "moving",
+   "progressPct": 42.0,
+   "speedKph": 46.0,
+   "clockMultiplier": 1.0,
+   "trackingActive": true,
+   "offRoute": false,
+   "sequence": 128,
+   "updatedAt": "2026-11-28T04:28:00Z",
+   "startedAt": "2026-11-28T02:55:00Z",
+   "endedAt": null,
+   "allocationId": null,
+   "sourceFacilityId": null,
+   "destinationFacilityId": null,
+   "leg": null,
+   "pickedUpAt": null,
+   "simulated": null,
+   "simulatorVersion": null,
+   "arrivedAt": null,
+   "completedAt": null
+  }
+ },
+ "history": [
+  {
+   "shipment": {
+    "id": "SHP-06",
+    "leg": "distributor_to_pharmacy",
+    "sourceFacilityId": "FAC-D01",
+    "destinationFacilityId": "FAC-P01",
+    "status": "received",
+    "packageIds": [
+     "PKG-024"
+    ],
+    "receivedPackageIds": [
+     "PKG-024"
+    ],
+    "orderId": "ORD-02",
+    "allocationId": "ALC-03",
+    "driverId": "DRV-01",
+    "truckId": "TRK-01",
+    "dispatchedAt": "2026-11-10T00:30:00Z",
+    "expectedAt": null,
+    "receivedAt": "2026-11-10T04:30:00Z",
+    "createdBy": null,
+    "pickupStartedAt": null,
+    "pickedUpAt": null,
+    "journeyId": null,
+    "arrivedAt": null,
+    "receivedBy": null,
+    "writtenOffPackageIds": null,
+    "lossCaseId": null
+   },
+   "source": {
+    "id": "FAC-D01",
+    "organizationId": "ORG-D01",
+    "name": "Bengaluru Depot",
+    "stateCode": "KA",
+    "city": "Bengaluru",
+    "capacityCartons": 800
+   },
+   "destination": {
+    "id": "FAC-P01",
+    "organizationId": "ORG-P01",
+    "name": "Mysuru Store",
+    "stateCode": "KA",
+    "city": "Mysuru",
+    "capacityCartons": 60
+   },
+   "batchIds": [
+    "BAT-04"
+   ],
+   "driver": {
+    "id": "DRV-01",
+    "userId": "USR-DRV01",
+    "displayName": "Imran Shaikh (demo)",
+    "demoLicenseRef": "DEMO-DL-0001",
+    "verificationStatus": "submitted",
+    "available": false,
+    "truckId": "TRK-01"
+   },
+   "truck": {
+    "id": "TRK-01",
+    "driverId": "DRV-01",
+    "registrationNo": "MH-12-DEMO-0001",
+    "vehicleType": "Insulated box truck",
+    "capacityCartons": 4,
+    "available": false,
+    "activeShipmentId": "SHP-01",
+    "refrigerated": true
+   },
+   "journey": {
+    "id": "JRN-03",
+    "shipmentId": "SHP-06",
+    "routeId": "RTE-02",
+    "driverId": "DRV-01",
+    "truckId": "TRK-01",
+    "status": "completed",
+    "progressPct": 100.0,
+    "speedKph": 0.0,
+    "clockMultiplier": 1.0,
+    "trackingActive": false,
+    "offRoute": false,
+    "sequence": 96,
+    "updatedAt": "2026-11-10T04:30:00Z",
+    "startedAt": "2026-11-10T00:30:00Z",
+    "endedAt": "2026-11-10T04:30:00Z",
+    "allocationId": null,
+    "sourceFacilityId": null,
+    "destinationFacilityId": null,
+    "leg": null,
+    "pickedUpAt": null,
+    "simulated": null,
+    "simulatorVersion": null,
+    "arrivedAt": null,
+    "completedAt": null
+   }
+  },
+  {
+   "shipment": {
+    "id": "SHP-05",
+    "leg": "warehouse_to_distributor",
+    "sourceFacilityId": "FAC-W01",
+    "destinationFacilityId": "FAC-D01",
+    "status": "received",
+    "packageIds": [
+     "PKG-024",
+     "PKG-025",
+     "PKG-026",
+     "PKG-027"
+    ],
+    "receivedPackageIds": [
+     "PKG-024",
+     "PKG-025",
+     "PKG-026",
+     "PKG-027"
+    ],
+    "orderId": "ORD-04",
+    "allocationId": "ALC-02",
+    "driverId": "DRV-01",
+    "truckId": "TRK-01",
+    "dispatchedAt": "2026-01-08T05:00:00Z",
+    "expectedAt": null,
+    "receivedAt": "2026-01-10T09:00:00Z",
+    "createdBy": null,
+    "pickupStartedAt": null,
+    "pickedUpAt": null,
+    "journeyId": null,
+    "arrivedAt": null,
+    "receivedBy": null,
+    "writtenOffPackageIds": null,
+    "lossCaseId": null
+   },
+   "source": {
+    "id": "FAC-W01",
+    "organizationId": "ORG-W01",
+    "name": "Bhiwandi Storage Hub",
+    "stateCode": "MH",
+    "city": "Bhiwandi",
+    "capacityCartons": 2000
+   },
+   "destination": {
+    "id": "FAC-D01",
+    "organizationId": "ORG-D01",
+    "name": "Bengaluru Depot",
+    "stateCode": "KA",
+    "city": "Bengaluru",
+    "capacityCartons": 800
+   },
+   "batchIds": [
+    "BAT-04"
+   ],
+   "driver": {
+    "id": "DRV-01",
+    "userId": "USR-DRV01",
+    "displayName": "Imran Shaikh (demo)",
+    "demoLicenseRef": "DEMO-DL-0001",
+    "verificationStatus": "submitted",
+    "available": false,
+    "truckId": "TRK-01"
+   },
+   "truck": {
+    "id": "TRK-01",
+    "driverId": "DRV-01",
+    "registrationNo": "MH-12-DEMO-0001",
+    "vehicleType": "Insulated box truck",
+    "capacityCartons": 4,
+    "available": false,
+    "activeShipmentId": "SHP-01",
+    "refrigerated": true
+   },
+   "journey": {
+    "id": "JRN-02",
+    "shipmentId": "SHP-05",
+    "routeId": "RTE-01",
+    "driverId": "DRV-01",
+    "truckId": "TRK-01",
+    "status": "completed",
+    "progressPct": 100.0,
+    "speedKph": 0.0,
+    "clockMultiplier": 1.0,
+    "trackingActive": false,
+    "offRoute": false,
+    "sequence": 512,
+    "updatedAt": "2026-01-10T09:00:00Z",
+    "startedAt": "2026-01-08T05:00:00Z",
+    "endedAt": "2026-01-10T09:00:00Z",
+    "allocationId": null,
+    "sourceFacilityId": null,
+    "destinationFacilityId": null,
+    "leg": null,
+    "pickedUpAt": null,
+    "simulated": null,
+    "simulatorVersion": null,
+    "arrivedAt": null,
+    "completedAt": null
+   }
+  }
+ ],
+ "eligibility": {
+  "policyId": "demo_policy_v1",
+  "eligible": false,
+  "checks": [
+   {
+    "id": "account_active",
+    "label": "Driver account is active",
+    "passed": true,
+    "detail": "Active"
+   },
+   {
+    "id": "licence_on_file",
+    "label": "Driving licence on file",
+    "passed": true,
+    "detail": "DEMO-DL-0001 · Submitted. Not verified – accepted by the demo policy."
+   },
+   {
+    "id": "truck_free",
+    "label": "Truck has no active job",
+    "passed": false,
+    "detail": "Truck MH-12-DEMO-0001 already has an active job (SHP-01). One active job per driver and truck."
+   },
+   {
+    "id": "on_duty",
+    "label": "Available for work",
+    "passed": false,
+    "detail": "You are marked as off duty. Turn on \"Available for new requests\" in My truck."
+   }
+  ]
+ },
+ "manifest": [
+  {
+   "package": {
+    "id": "PKG-001",
+    "batchId": "BAT-01",
+    "qrId": "QR-PKG-001",
+    "initialUnits": 100,
+    "remainingUnits": 100,
+    "ownerOrgId": "ORG-W01",
+    "custodianType": "driver",
+    "custodianId": "DRV-01",
+    "state": "in_transit",
+    "dispensedUnits": null,
+    "openedAt": null,
+    "exhaustedAt": null,
+    "holdKind": null,
+    "holdReason": null,
+    "heldAt": null,
+    "holdShipmentId": null,
+    "holdAlertIds": [],
+    "holdDecision": null,
+    "holdReleasedAt": null,
+    "holdCaseId": null,
+    "qualityReviewFlag": null,
+    "writtenOffUnits": null,
+    "writtenOffAt": null,
+    "lossDisposition": null
+   },
+   "batch": {
+    "id": "BAT-01",
+    "productId": "PRD-01",
+    "manufacturerId": "ORG-M01",
+    "batchNumber": "TRM-2610-A",
+    "manufacturedAt": "2026-10-05T00:00:00Z",
+    "expiresAt": "2028-10-04T00:00:00Z",
+    "totalUnits": 1200,
+    "cartonCount": 12,
+    "status": "in_distribution",
+    "plannedWarehouseFacilityId": "FAC-W01",
+    "qrPayload": "BAT-01",
+    "ledgerStatus": "not_integrated",
+    "ledgerTxRef": null,
+    "createdAt": null,
+    "createdBy": null,
+    "productSpec": null
+   }
+  },
+  {
+   "package": {
+    "id": "PKG-002",
+    "batchId": "BAT-01",
+    "qrId": "QR-PKG-002",
+    "initialUnits": 100,
+    "remainingUnits": 100,
+    "ownerOrgId": "ORG-W01",
+    "custodianType": "driver",
+    "custodianId": "DRV-01",
+    "state": "in_transit",
+    "dispensedUnits": null,
+    "openedAt": null,
+    "exhaustedAt": null,
+    "holdKind": null,
+    "holdReason": null,
+    "heldAt": null,
+    "holdShipmentId": null,
+    "holdAlertIds": [],
+    "holdDecision": null,
+    "holdReleasedAt": null,
+    "holdCaseId": null,
+    "qualityReviewFlag": null,
+    "writtenOffUnits": null,
+    "writtenOffAt": null,
+    "lossDisposition": null
+   },
+   "batch": {
+    "id": "BAT-01",
+    "productId": "PRD-01",
+    "manufacturerId": "ORG-M01",
+    "batchNumber": "TRM-2610-A",
+    "manufacturedAt": "2026-10-05T00:00:00Z",
+    "expiresAt": "2028-10-04T00:00:00Z",
+    "totalUnits": 1200,
+    "cartonCount": 12,
+    "status": "in_distribution",
+    "plannedWarehouseFacilityId": "FAC-W01",
+    "qrPayload": "BAT-01",
+    "ledgerStatus": "not_integrated",
+    "ledgerTxRef": null,
+    "createdAt": null,
+    "createdBy": null,
+    "productSpec": null
+   }
+  },
+  {
+   "package": {
+    "id": "PKG-003",
+    "batchId": "BAT-01",
+    "qrId": "QR-PKG-003",
+    "initialUnits": 100,
+    "remainingUnits": 100,
+    "ownerOrgId": "ORG-W01",
+    "custodianType": "driver",
+    "custodianId": "DRV-01",
+    "state": "in_transit",
+    "dispensedUnits": null,
+    "openedAt": null,
+    "exhaustedAt": null,
+    "holdKind": null,
+    "holdReason": null,
+    "heldAt": null,
+    "holdShipmentId": null,
+    "holdAlertIds": [],
+    "holdDecision": null,
+    "holdReleasedAt": null,
+    "holdCaseId": null,
+    "qualityReviewFlag": null,
+    "writtenOffUnits": null,
+    "writtenOffAt": null,
+    "lossDisposition": null
+   },
+   "batch": {
+    "id": "BAT-01",
+    "productId": "PRD-01",
+    "manufacturerId": "ORG-M01",
+    "batchNumber": "TRM-2610-A",
+    "manufacturedAt": "2026-10-05T00:00:00Z",
+    "expiresAt": "2028-10-04T00:00:00Z",
+    "totalUnits": 1200,
+    "cartonCount": 12,
+    "status": "in_distribution",
+    "plannedWarehouseFacilityId": "FAC-W01",
+    "qrPayload": "BAT-01",
+    "ledgerStatus": "not_integrated",
+    "ledgerTxRef": null,
+    "createdAt": null,
+    "createdBy": null,
+    "productSpec": null
+   }
+  },
+  {
+   "package": {
+    "id": "PKG-004",
+    "batchId": "BAT-01",
+    "qrId": "QR-PKG-004",
+    "initialUnits": 100,
+    "remainingUnits": 100,
+    "ownerOrgId": "ORG-W01",
+    "custodianType": "driver",
+    "custodianId": "DRV-01",
+    "state": "in_transit",
+    "dispensedUnits": null,
+    "openedAt": null,
+    "exhaustedAt": null,
+    "holdKind": null,
+    "holdReason": null,
+    "heldAt": null,
+    "holdShipmentId": null,
+    "holdAlertIds": [],
+    "holdDecision": null,
+    "holdReleasedAt": null,
+    "holdCaseId": null,
+    "qualityReviewFlag": null,
+    "writtenOffUnits": null,
+    "writtenOffAt": null,
+    "lossDisposition": null
+   },
+   "batch": {
+    "id": "BAT-01",
+    "productId": "PRD-01",
+    "manufacturerId": "ORG-M01",
+    "batchNumber": "TRM-2610-A",
+    "manufacturedAt": "2026-10-05T00:00:00Z",
+    "expiresAt": "2028-10-04T00:00:00Z",
+    "totalUnits": 1200,
+    "cartonCount": 12,
+    "status": "in_distribution",
+    "plannedWarehouseFacilityId": "FAC-W01",
+    "qrPayload": "BAT-01",
+    "ledgerStatus": "not_integrated",
+    "ledgerTxRef": null,
+    "createdAt": null,
+    "createdBy": null,
+    "productSpec": null
+   }
+  }
+ ]
+}
